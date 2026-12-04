@@ -3986,6 +3986,7 @@ __metadata:
     "@react-native/babel-preset": "npm:0.86.2"
     "@react-native/jest-preset": "npm:0.86.2"
     "@types/jest": "npm:29.5.14"
+    "@types/node": "npm:24.7.0"
     "@types/react": "npm:19.2.18"
     jest: "npm:29.7.0"
     react: "npm:19.2.3"
@@ -4179,7 +4180,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:*":
+"@types/node@npm:*, @types/node@npm:24.7.0":
   version: 24.7.0
   resolution: "@types/node@npm:24.7.0"
   dependencies:

@@ -63,6 +63,29 @@ npx expo prebuild
 npx expo run:ios  # or npx expo run:android
 ```
 
+#### Enable OkHttp request tracing on Android
+
+Set `androidOkHttpInstrumentation` to `true` in the Splunk Expo config plugin options. Prebuild configures the OkHttp Gradle plugin in the generated Android Groovy build files. This adds tracing for requests that use OkHttp, including Expo's `fetch` and React Native's `XMLHttpRequest`.
+
+```json
+{
+  "expo": {
+    "plugins": [
+      ["@splunk/otel-react-native", { "androidOkHttpInstrumentation": true }]
+    ]
+  }
+}
+```
+
+Run prebuild and rebuild your Android development client. If you manage the OkHttp Gradle plugin yourself, use your existing setup with this option off.
+
+```bash
+npx expo prebuild --platform android
+npx expo run:android
+```
+
+After upgrading the Splunk SDK, run `npx expo prebuild --clean --platform android` to regenerate the Gradle setup with the matching OkHttp plugin version. Use the same command after turning off the option to remove the generated setup.
+
 ### For Bare React Native Projects
 
 1. Install the SDK:
@@ -113,7 +136,7 @@ dependencies {
 
 Ensure minSdkVersion is 24 or higher.
 
-The Maven repository is automatically configured. No additional setup required.
+The Maven repository for SDK dependencies is configured automatically. To trace requests on Android, add the Splunk Maven repository and the Gradle plugin classpath to `android/build.gradle`, then apply the plugin for your HTTP client in `android/app/build.gradle`. See the [Android HTTP instrumentation setup](https://help.splunk.com/en/splunk-observability-cloud/manage-data/new-splunk-rum-agents/instrument-react-native-agent-applications-for-splunk-rum/configure-the-splunk-rum-react-native-agent#http-instrumentation-module-android-only) and the [example Android project](https://github.com/signalfx/splunk-otel-react-native/tree/develop/example/android).
 
 ## Quick Start
 
@@ -190,6 +213,10 @@ import {
   <YourAppContent />
 </SplunkRumProvider>;
 ```
+
+The `modules` array overrides native defaults. On Android, crash reporting and network connectivity monitoring are enabled by default. `NetworkMonitorModuleConfiguration` controls connectivity events, and `NetworkInstrumentationModuleConfiguration` controls iOS `URLSession` request tracing.
+
+On Android, `OkHttp3AutoModuleConfiguration` defaults to enabled at runtime with no headers captured. Use this configuration to disable the module or customize header capture. Collecting OkHttp request spans requires the Gradle plugin described in the Android installation instructions above.
 
 ### Network Header Capture
 
