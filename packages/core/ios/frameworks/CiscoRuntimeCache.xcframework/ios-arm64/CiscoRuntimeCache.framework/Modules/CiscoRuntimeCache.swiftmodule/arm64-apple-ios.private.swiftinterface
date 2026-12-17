@@ -2,6 +2,7 @@
 // swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
 // swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CiscoRuntimeCache
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import CiscoCommon
 import CiscoLogger
 import Foundation
 import Swift
@@ -30,4 +31,38 @@ extension CiscoRuntimeCache::RuntimeCache : @preconcurrency Swift::CustomReflect
   public var customMirror: Swift::Mirror {
     get
   }
+}
+public class ObjectCache<T> {
+  public var name: Swift::String?
+  public var count: Swift::Int {
+    get
+  }
+  public var isEmpty: Swift::Bool {
+    get
+  }
+  public init(name: Swift::String? = nil, garbageCollectionCount: Swift::Int)
+  public func append(value: T?, for owner: Swift::AnyObject)
+  public func append(value: T?, for owner: Swift::AnyObject, with identifier: Swift::ObjectIdentifier)
+  public func append(item: CiscoRuntimeCache::ObjectCacheItem<T>, with identifier: Swift::ObjectIdentifier?)
+  public func reset()
+  public func value(for owner: Swift::AnyObject) -> T?
+  public func value(for identifier: Swift::ObjectIdentifier) -> T?
+  public func owner(for identifier: Swift::ObjectIdentifier) -> Swift::AnyObject?
+  public func readValue(for owner: Swift::AnyObject, orGenerate value: () -> T?) -> T?
+  public func requestGarbageCollection(force: Swift::Bool = false)
+  @objc deinit
+}
+extension CiscoRuntimeCache::ObjectCache : Swift::CustomReflectable {
+  public var customMirror: Swift::Mirror {
+    get
+  }
+}
+public class ObjectCacheItem<T> {
+  final public let owner: CiscoCommon::Weak<Swift::AnyObject>
+  public var value: T?
+  public var isGarbage: Swift::Bool {
+    get
+  }
+  public init(_ value: T? = nil, for owner: Swift::AnyObject)
+  @objc deinit
 }

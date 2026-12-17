@@ -879,6 +879,46 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "sequenceCompleted",
+            "printedName": "sequenceCompleted",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoInteractions.InteractionType.Type) -> CiscoInteractions.InteractionType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InteractionType",
+                    "printedName": "CiscoInteractions.InteractionType",
+                    "usr": "s:17CiscoInteractions15InteractionTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoInteractions.InteractionType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InteractionType",
+                        "printedName": "CiscoInteractions.InteractionType",
+                        "usr": "s:17CiscoInteractions15InteractionTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17CiscoInteractions15InteractionTypeO17sequenceCompletedyA2CmF",
+            "mangledName": "$s17CiscoInteractions15InteractionTypeO17sequenceCompletedyA2CmF",
+            "moduleName": "CiscoInteractions",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
             "kind": "Function",
             "name": "==",
             "printedName": "==(_:_:)",
@@ -2096,6 +2136,67 @@
           },
           {
             "kind": "Var",
+            "name": "sequenceIDs",
+            "printedName": "sequenceIDs",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Foundation.UUID]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UUID",
+                    "printedName": "Foundation.UUID",
+                    "usr": "s:10Foundation4UUIDV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoInteractions16InteractionEventV11sequenceIDsSay10Foundation4UUIDVGvp",
+            "mangledName": "$s17CiscoInteractions16InteractionEventV11sequenceIDsSay10Foundation4UUIDVGvp",
+            "moduleName": "CiscoInteractions",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Foundation.UUID]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UUID",
+                        "printedName": "Foundation.UUID",
+                        "usr": "s:10Foundation4UUIDV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoInteractions16InteractionEventV11sequenceIDsSay10Foundation4UUIDVGvg",
+                "mangledName": "$s17CiscoInteractions16InteractionEventV11sequenceIDsSay10Foundation4UUIDVGvg",
+                "moduleName": "CiscoInteractions",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "viewHierarchy",
             "printedName": "viewHierarchy",
             "children": [
@@ -2855,7 +2956,10 @@
             "declKind": "EnumElement",
             "usr": "s:17CiscoInteractions19GestureSamplingTypeO6scrollyA2CmF",
             "mangledName": "$s17CiscoInteractions19GestureSamplingTypeO6scrollyA2CmF",
-            "moduleName": "CiscoInteractions"
+            "moduleName": "CiscoInteractions",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2892,7 +2996,10 @@
             "declKind": "EnumElement",
             "usr": "s:17CiscoInteractions19GestureSamplingTypeO8rotationyA2CmF",
             "mangledName": "$s17CiscoInteractions19GestureSamplingTypeO8rotationyA2CmF",
-            "moduleName": "CiscoInteractions"
+            "moduleName": "CiscoInteractions",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2929,7 +3036,10 @@
             "declKind": "EnumElement",
             "usr": "s:17CiscoInteractions19GestureSamplingTypeO5pinchyA2CmF",
             "mangledName": "$s17CiscoInteractions19GestureSamplingTypeO5pinchyA2CmF",
-            "moduleName": "CiscoInteractions"
+            "moduleName": "CiscoInteractions",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2966,7 +3076,10 @@
             "declKind": "EnumElement",
             "usr": "s:17CiscoInteractions19GestureSamplingTypeO5hoveryA2CmF",
             "mangledName": "$s17CiscoInteractions19GestureSamplingTypeO5hoveryA2CmF",
-            "moduleName": "CiscoInteractions"
+            "moduleName": "CiscoInteractions",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Function",
@@ -3070,7 +3183,8 @@
         "mangledName": "$s17CiscoInteractions19GestureSamplingTypeO",
         "moduleName": "CiscoInteractions",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -4061,16 +4175,6 @@
         ]
       },
       {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "CiscoInteractions",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
         "kind": "TypeDecl",
         "name": "Interactions",
         "printedName": "Interactions",
@@ -4572,7 +4676,8 @@
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -4617,7 +4722,8 @@
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -4662,7 +4768,8 @@
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -4707,7 +4814,8 @@
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -4750,7 +4858,8 @@
             "mangledName": "$s17CiscoInteractions07DefaultB7SamplerVACycfc",
             "moduleName": "CiscoInteractions",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           }
@@ -5516,7 +5625,8 @@
         "genericSig": "<τ_0_0 where τ_0_0 : CiscoSwizzling.Swizzling>",
         "sugared_genericSig": "<SwizzlingProvider where SwizzlingProvider : CiscoSwizzling.Swizzling>",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -5568,114 +5678,135 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
       "kind": "IntegerLiteral",
-      "offset": 4199,
+      "offset": 6013,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
       "kind": "IntegerLiteral",
-      "offset": 4332,
+      "offset": 6146,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
       "kind": "IntegerLiteral",
-      "offset": 4372,
+      "offset": 6186,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
       "kind": "IntegerLiteral",
-      "offset": 5025,
+      "offset": 6839,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector+Touch.swift",
       "kind": "IntegerLiteral",
-      "offset": 5396,
+      "offset": 7210,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/Models\/Public\/InteractionEvent.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/Models\/Public\/InteractionEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1789,
+      "offset": 2380,
       "length": 66,
       "value": "\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-\""
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/Models\/Public\/InteractionEvent.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/Models\/Public\/InteractionEvent.swift",
+      "kind": "Array",
+      "offset": 3548,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/Models\/Public\/InteractionEvent.swift",
       "kind": "IntegerLiteral",
-      "offset": 4186,
+      "offset": 4958,
       "length": 2,
       "value": "21"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsDetector\/LazyGesturesEvaluator.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsDetector\/LazyGesturesEvaluator.swift",
       "kind": "Array",
-      "offset": 1444,
+      "offset": 2254,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsSampler\/DefaultInteractionsSampler.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsSampler\/DefaultInteractionsSampler.swift",
       "kind": "FloatLiteral",
-      "offset": 230,
+      "offset": 947,
       "length": 4,
       "value": "30.0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsSampler\/DefaultInteractionsSampler.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsSampler\/DefaultInteractionsSampler.swift",
       "kind": "FloatLiteral",
-      "offset": 283,
+      "offset": 1105,
       "length": 4,
       "value": "30.0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsSampler\/DefaultInteractionsSampler.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsSampler\/DefaultInteractionsSampler.swift",
       "kind": "FloatLiteral",
-      "offset": 333,
+      "offset": 1257,
       "length": 4,
       "value": "30.0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsSampler\/DefaultInteractionsSampler.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsSampler\/DefaultInteractionsSampler.swift",
       "kind": "FloatLiteral",
-      "offset": 383,
+      "offset": 1392,
       "length": 4,
       "value": "30.0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/Models\/Internal\/InteractionTouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/Models\/Internal\/InteractionTouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 153,
+      "offset": 689,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/Models\/Internal\/InteractionTouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/Models\/Internal\/InteractionTouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 159,
-      "length": 4,
+      "offset": 695,
+      "length": 5,
       "value": "9999"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/Models\/Internal\/InteractionTouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/Models\/Internal\/InteractionTouchData.swift",
       "kind": "Array",
-      "offset": 346,
+      "offset": 910,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/Models\/Internal\/InteractionTouchData.swift",
+      "kind": "BooleanLiteral",
+      "offset": 989,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/Models\/Internal\/InteractionTouchData.swift",
+      "kind": "Array",
+      "offset": 1381,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoInteractions\/Sources\/InteractionsDetector\/InteractionsDetector.swift",
       "kind": "Dictionary",
-      "offset": 637,
+      "offset": 1498,
       "length": 3,
       "value": "[]"
     }

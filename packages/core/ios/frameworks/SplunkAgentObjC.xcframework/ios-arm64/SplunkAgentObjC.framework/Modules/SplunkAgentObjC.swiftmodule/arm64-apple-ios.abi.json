@@ -7272,6 +7272,675 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "SessionReplayModuleInteractionCaptureObjC",
+        "printedName": "SessionReplayModuleInteractionCaptureObjC",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "keyboardEnabled",
+            "printedName": "keyboardEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(py)keyboardEnabled",
+            "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC15keyboardEnabledSbvp",
+            "moduleName": "SplunkAgentObjC",
+            "objc_name": "keyboardEnabled",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)isKeyboardEnabled",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC15keyboardEnabledSbvg",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "isKeyboardEnabled",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)setKeyboardEnabled:",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC15keyboardEnabledSbvs",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "setKeyboardEnabled:",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC15keyboardEnabledSbvM",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC15keyboardEnabledSbvM",
+                "moduleName": "SplunkAgentObjC",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "touchEnabled",
+            "printedName": "touchEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(py)touchEnabled",
+            "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12touchEnabledSbvp",
+            "moduleName": "SplunkAgentObjC",
+            "objc_name": "touchEnabled",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)isTouchEnabled",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12touchEnabledSbvg",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "isTouchEnabled",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)setTouchEnabled:",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12touchEnabledSbvs",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "setTouchEnabled:",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12touchEnabledSbvM",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12touchEnabledSbvM",
+                "moduleName": "SplunkAgentObjC",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "gestureEnabled",
+            "printedName": "gestureEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(py)gestureEnabled",
+            "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14gestureEnabledSbvp",
+            "moduleName": "SplunkAgentObjC",
+            "objc_name": "gestureEnabled",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)isGestureEnabled",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14gestureEnabledSbvg",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "isGestureEnabled",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)setGestureEnabled:",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14gestureEnabledSbvs",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "setGestureEnabled:",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14gestureEnabledSbvM",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14gestureEnabledSbvM",
+                "moduleName": "SplunkAgentObjC",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "focusEnabled",
+            "printedName": "focusEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(py)focusEnabled",
+            "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12focusEnabledSbvp",
+            "moduleName": "SplunkAgentObjC",
+            "objc_name": "focusEnabled",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)isFocusEnabled",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12focusEnabledSbvg",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "isFocusEnabled",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)setFocusEnabled:",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12focusEnabledSbvs",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "setFocusEnabled:",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12focusEnabledSbvM",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC12focusEnabledSbvM",
+                "moduleName": "SplunkAgentObjC",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "rageTapEnabled",
+            "printedName": "rageTapEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(py)rageTapEnabled",
+            "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14rageTapEnabledSbvp",
+            "moduleName": "SplunkAgentObjC",
+            "objc_name": "rageTapEnabled",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)isRageTapEnabled",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14rageTapEnabledSbvg",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "isRageTapEnabled",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)setRageTapEnabled:",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14rageTapEnabledSbvs",
+                "moduleName": "SplunkAgentObjC",
+                "objc_name": "setRageTapEnabled:",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14rageTapEnabledSbvM",
+                "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC14rageTapEnabledSbvM",
+                "moduleName": "SplunkAgentObjC",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "enableAll",
+            "printedName": "enableAll()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)enableAll",
+            "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC9enableAllyyF",
+            "moduleName": "SplunkAgentObjC",
+            "objc_name": "enableAll",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "disableAll",
+            "printedName": "disableAll()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)disableAll",
+            "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC10disableAllyyF",
+            "moduleName": "SplunkAgentObjC",
+            "objc_name": "disableAll",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SessionReplayModuleInteractionCaptureObjC",
+                "printedName": "SplunkAgentObjC.SessionReplayModuleInteractionCaptureObjC",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture(im)init",
+            "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CCACycfc",
+            "moduleName": "SplunkAgentObjC",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture",
+        "mangledName": "$s15SplunkAgentObjC037SessionReplayModuleInteractionCaptureC1CC",
+        "moduleName": "SplunkAgentObjC",
+        "objc_name": "SPLKSessionReplayModuleInteractionCapture",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SplunkAgentObjC",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SplunkAgent",
+        "printedName": "SplunkAgent",
+        "declKind": "Import",
+        "moduleName": "SplunkAgentObjC"
+      },
+      {
+        "kind": "TypeDecl",
         "name": "SessionReplayModuleObjC",
         "printedName": "SessionReplayModuleObjC",
         "children": [
@@ -7771,6 +8440,57 @@
         "name": "SessionReplayModulePreferencesObjC",
         "printedName": "SessionReplayModulePreferencesObjC",
         "children": [
+          {
+            "kind": "Var",
+            "name": "interactionCapture",
+            "printedName": "interactionCapture",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SessionReplayModuleInteractionCaptureObjC",
+                "printedName": "SplunkAgentObjC.SessionReplayModuleInteractionCaptureObjC",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModulePreferences(py)interactionCapture",
+            "mangledName": "$s15SplunkAgentObjC030SessionReplayModulePreferencesC1CC18interactionCaptureAA0def11InteractioniC1CCvp",
+            "moduleName": "SplunkAgentObjC",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SessionReplayModuleInteractionCaptureObjC",
+                    "printedName": "SplunkAgentObjC.SessionReplayModuleInteractionCaptureObjC",
+                    "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModuleInteractionCapture"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKSessionReplayModulePreferences(im)interactionCapture",
+                "mangledName": "$s15SplunkAgentObjC030SessionReplayModulePreferencesC1CC18interactionCaptureAA0def11InteractioniC1CCvg",
+                "moduleName": "SplunkAgentObjC",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
           {
             "kind": "Var",
             "name": "renderingMode",
@@ -15084,6 +15804,67 @@
             "funcSelfKind": "NonMutating"
           },
           {
+            "kind": "Function",
+            "name": "buildTestAgent",
+            "printedName": "buildTestAgent(with:sessionReplay:testNamed:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SplunkRumObjC",
+                "printedName": "SplunkAgentObjC.SplunkRumObjC",
+                "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKAgent"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SplunkAgentObjC.AgentConfigurationObjC?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AgentConfigurationObjC",
+                    "printedName": "SplunkAgentObjC.AgentConfigurationObjC",
+                    "usr": "c:@M@SplunkAgentObjC@objc(cs)SPLKAgentConfiguration"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SplunkAgentObjC@objc(cs)STSAgentTesting(cm)buildTestAgentWith:sessionReplay:testNamed:",
+            "mangledName": "$s15SplunkAgentObjC0b7TestingC1CC09buildTestB04with13sessionReplay9testNamedAA0a3RumC1CCAA0b13ConfigurationC1CCSg_SbSSSgtFZ",
+            "moduleName": "SplunkAgentObjC",
+            "static": true,
+            "objc_name": "buildTestAgentWith:sessionReplay:testNamed:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init()",
@@ -15681,196 +16462,196 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueObjC.swift",
       "kind": "StringLiteral",
       "offset": 7805,
       "length": 9,
       "value": "\"unknown\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueObjC.swift",
       "kind": "StringLiteral",
       "offset": 7981,
       "length": 45,
       "value": "\"SPLKAttributeValue<\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueObjC.swift",
       "kind": "StringLiteral",
       "offset": 8008,
       "length": 1,
       "value": "\">: \""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueObjC.swift",
       "kind": "StringLiteral",
       "offset": 8025,
       "length": 1,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueTypeObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueTypeObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 837,
       "length": 6,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueTypeObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueTypeObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 905,
       "length": 7,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueTypeObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-AttributeValueTypeObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 975,
       "length": 6,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-StatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-StatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 900,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-StatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-StatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1066,
       "length": 4,
       "value": "-100"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-StatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-StatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1268,
       "length": 4,
       "value": "-101"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-StatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-StatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1437,
       "length": 4,
       "value": "-102"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-UserTrackingModeObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-UserTrackingModeObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1011,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-UserTrackingModeObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Model\/API-1.0-UserTrackingModeObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1323,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Custom Tracking\/Public API\/API-1.0-CustomTrackingConfigurationObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Custom Tracking\/Public API\/API-1.0-CustomTrackingConfigurationObjC.swift",
       "kind": "BooleanLiteral",
       "offset": 989,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Navigation\/Public API\/API-1.0-NavigationConfigurationObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Navigation\/Public API\/API-1.0-NavigationConfigurationObjC.swift",
       "kind": "BooleanLiteral",
       "offset": 1212,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-MaskTypeObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-MaskTypeObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 945,
       "length": 7,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-RecordingMaskObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-RecordingMaskObjC.swift",
       "kind": "Array",
       "offset": 1517,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-RenderingModeObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-RenderingModeObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 919,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-RenderingModeObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-RenderingModeObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1063,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 989,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1185,
       "length": 4,
       "value": "-100"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1334,
       "length": 4,
       "value": "-101"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1507,
       "length": 4,
       "value": "-102"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1686,
       "length": 4,
       "value": "-110"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 1911,
       "length": 4,
       "value": "-200"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 2090,
       "length": 4,
       "value": "-201"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Session Replay\/Public API\/Model\/API-1.0-SessionReplayStatusObjC.swift",
       "kind": "IntegerLiteral",
       "offset": 2252,
       "length": 4,
       "value": "-300"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Shared\/ModuleConfigurationObjC.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkAgent\/Sources\/SplunkAgentObjC\/Modules\/Shared\/ModuleConfigurationObjC.swift",
       "kind": "BooleanLiteral",
       "offset": 947,
       "length": 4,

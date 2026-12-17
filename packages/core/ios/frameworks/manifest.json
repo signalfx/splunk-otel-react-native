@@ -10,197 +10,232 @@
       "name": "CiscoCommon",
       "path": "packages/core/ios/frameworks/CiscoCommon.xcframework",
       "files": 31,
-      "bytes": 459455,
-      "sha256": "1ade98426f5d4cff32fd8e3667b105cd72f4fd8ea7d4e32c60430bb719b3db81"
+      "bytes": 2160269,
+      "sha256": "cc8051d0a92a1973ed47f540ce09239682dcfbf6d14150b303df78a492108128"
+    },
+    {
+      "name": "CiscoDataExporter",
+      "path": "packages/core/ios/frameworks/CiscoDataExporter.xcframework",
+      "files": 31,
+      "bytes": 4547931,
+      "sha256": "5f25854436d1fb97fbcec2ae6198ee298960bbdb3f436ea20e2e284fa2508f55"
     },
     {
       "name": "CiscoDiskStorage",
       "path": "packages/core/ios/frameworks/CiscoDiskStorage.xcframework",
       "files": 31,
-      "bytes": 1572805,
-      "sha256": "f783de70817854aa770e5cfc28582f06ee46807b476a40190d5ca05104930859"
+      "bytes": 1647784,
+      "sha256": "d0618a0ed63657084a33d49c52a7110aae4cd152c24c2392242b2f1c14767be6"
     },
     {
       "name": "CiscoEncryption",
       "path": "packages/core/ios/frameworks/CiscoEncryption.xcframework",
       "files": 31,
-      "bytes": 1309264,
-      "sha256": "5ef09c71f3a0fd27c2480082edecf50dc6419b38edae1d04d386da425e6e5a6f"
+      "bytes": 1323279,
+      "sha256": "c8860a1e4706526ca72c332edcda0b655efe95e014aff6cf300b110ca4b3b3d4"
     },
     {
       "name": "CiscoInstanceManager",
       "path": "packages/core/ios/frameworks/CiscoInstanceManager.xcframework",
-      "files": 29,
-      "bytes": 1301787,
-      "sha256": "d01d70d6e2b859cb3b43cf50af4bba15333b9bbc375851d3d834211282d11ad0"
+      "files": 31,
+      "bytes": 1113009,
+      "sha256": "c731b3971d96e04c3fd4bf3300b3814abfe75981e7a01aa2b230622290f1d8fa"
     },
     {
       "name": "CiscoInteractions",
       "path": "packages/core/ios/frameworks/CiscoInteractions.xcframework",
       "files": 31,
-      "bytes": 2973537,
-      "sha256": "4159988f3a294cc49bef57fe1af4d7d43f1ef27d3b4df57749585b231c65e755"
+      "bytes": 3055585,
+      "sha256": "d87bd9514f659744db469c8103322bae6a77545ba7d5c7a105d1657db84a8880"
     },
     {
       "name": "CiscoLogger",
       "path": "packages/core/ios/frameworks/CiscoLogger.xcframework",
       "files": 31,
-      "bytes": 1907012,
-      "sha256": "9610bc5be55fc16938f66689ebb1c79b5bb01036140c5e71dc05de9e8daeb374"
+      "bytes": 1925687,
+      "sha256": "9cd1c7e6220adf1df10e42db82d5b4e718742d54bde06e8e22176d87f9002910"
     },
     {
       "name": "CiscoRuntimeCache",
       "path": "packages/core/ios/frameworks/CiscoRuntimeCache.xcframework",
       "files": 31,
-      "bytes": 1032955,
-      "sha256": "c84299c67bd868cb5baebaf50a0c9c88f16d1efae07ec6bca0a992a364090eaf"
+      "bytes": 1267335,
+      "sha256": "938344b64b0081e7f90d6b8b30571f95a383fec376718d0a8c03e75e116a4cdc"
+    },
+    {
+      "name": "CiscoScreenshot",
+      "path": "packages/core/ios/frameworks/CiscoScreenshot.xcframework",
+      "files": 31,
+      "bytes": 1974413,
+      "sha256": "1b1c524f249fb2533df066014f7ecef95eb2be2fca4058be0ec1d216d4f3cdec"
     },
     {
       "name": "CiscoSessionReplay",
       "path": "packages/core/ios/frameworks/CiscoSessionReplay.xcframework",
       "files": 31,
-      "bytes": 14303530,
-      "sha256": "702c576d851d88696a96fa248eb107367ee519014834e7f6d1beb29315856d59"
+      "bytes": 7010594,
+      "sha256": "986d90ed857094febf4a18de03f4b26f06ce8e153df1f95447782914e061ef5e"
+    },
+    {
+      "name": "CiscoSnapshotManager",
+      "path": "packages/core/ios/frameworks/CiscoSnapshotManager.xcframework",
+      "files": 31,
+      "bytes": 2298879,
+      "sha256": "3e73aa0d49d4d17e927f3551fdde7726e9bb1e2ce1c6f3a30a5047d25d71779e"
     },
     {
       "name": "CiscoSwizzling",
       "path": "packages/core/ios/frameworks/CiscoSwizzling.xcframework",
       "files": 31,
-      "bytes": 4425714,
-      "sha256": "a9c617776c4408009be305b37a5e6c27bcc8ecee7c17e4a9ada084e29a391edb"
+      "bytes": 4483986,
+      "sha256": "488e84c5c0726ae487658de42a285510100444ad6443282e4e526bc7150d1afd"
+    },
+    {
+      "name": "CiscoVideoEncoder",
+      "path": "packages/core/ios/frameworks/CiscoVideoEncoder.xcframework",
+      "files": 31,
+      "bytes": 2380133,
+      "sha256": "562f359408a0af40a5b11799a40fd7438ca2813340de02e73c0404bf63e8f1d0"
+    },
+    {
+      "name": "CiscoWireframe",
+      "path": "packages/core/ios/frameworks/CiscoWireframe.xcframework",
+      "files": 31,
+      "bytes": 11290240,
+      "sha256": "0ff4320dfc7bb06c2e8eb09f27e05dff60982b15af4458fa12819fefff704677"
     },
     {
       "name": "OpenTelemetryApi",
       "path": "packages/core/ios/frameworks/OpenTelemetryApi.xcframework",
       "files": 33,
-      "bytes": 39732996,
-      "sha256": "202006fc44d5cce84e60b32f1719ac0ea6add3027b7c0e82ba161746365336b6"
+      "bytes": 39543744,
+      "sha256": "d328c72119b39b998a782413ba1ab6c62b23863ffc6dfcaed5bfbf1a5ae9e075"
     },
     {
       "name": "OpenTelemetrySdk",
       "path": "packages/core/ios/frameworks/OpenTelemetrySdk.xcframework",
       "files": 33,
-      "bytes": 23826021,
-      "sha256": "fb7b1c0d8b592bb95e507f8af5493d3b740496093d62d7b9875ee75ffad1bd57"
+      "bytes": 23778344,
+      "sha256": "5b5e4bfec82fc4ae0fa9798ba51806a3fd34d3abf9be91231b7f9b7b489b0d65"
     },
     {
       "name": "SplunkAgent",
       "path": "packages/core/ios/frameworks/SplunkAgent.xcframework",
       "files": 49,
-      "bytes": 17337361,
-      "sha256": "ae5b1206b57e9078f780bacc56b638bacb916a09c4ba3187c43d22dcc2a2d6ef"
+      "bytes": 17978156,
+      "sha256": "3d982c99dc5ba0eaf3f5e530242001fd3ad2f61d2455db398ee7d185c8143e0a"
     },
     {
       "name": "SplunkAgentObjC",
       "path": "packages/core/ios/frameworks/SplunkAgentObjC.xcframework",
       "files": 40,
-      "bytes": 10068966,
-      "sha256": "eb9203feac06af5a93bb1d68db13f4b2b196e310c8a05ae21826869bbf896d32"
+      "bytes": 10291981,
+      "sha256": "6ae63456d4cdba82798731fc720df902526fc42b009677d2d2b8e77b1e91091d"
     },
     {
       "name": "SplunkAppStart",
       "path": "packages/core/ios/frameworks/SplunkAppStart.xcframework",
       "files": 39,
-      "bytes": 6706548,
-      "sha256": "3a558f716dd33182ead13b3990fbc797f14c93ac8d8e8c43f9a46ef7e31419ac"
+      "bytes": 6702863,
+      "sha256": "27f47efb9b3f6ff7131b410c9532493aa6cc3e203ef8cf6f6d3b6a4405512674"
     },
     {
       "name": "SplunkAppState",
       "path": "packages/core/ios/frameworks/SplunkAppState.xcframework",
       "files": 36,
-      "bytes": 4918230,
-      "sha256": "90ee10631c92f9ea8e8ad24bd1a3781c3946969f22ad42562e9a8b0fa40c56f3"
+      "bytes": 4916520,
+      "sha256": "e761cd81b636dde27c9ac7916d3232e8e0229af550898f6d32b63af557a0c56e"
     },
     {
       "name": "SplunkCommon",
       "path": "packages/core/ios/frameworks/SplunkCommon.xcframework",
       "files": 45,
-      "bytes": 4885028,
-      "sha256": "59336b6b837beee6b5f0ed9ba6a32bbde3b7b69e8bd0d9d1e59ca33c7aa48a31"
+      "bytes": 4897541,
+      "sha256": "e0b444517f7966084a9384215f568e670d0468c94ca8ae7ed77d7032f63b1578"
     },
     {
       "name": "SplunkCrashReporter",
       "path": "packages/core/ios/frameworks/SplunkCrashReporter.xcframework",
       "files": 133,
-      "bytes": 7245715,
-      "sha256": "53e468d7bafaa64cee0fe0e77f6f75a8296103a07ca3d002403f3278a89b1e58"
+      "bytes": 7231173,
+      "sha256": "653dd367df643b379f465f45e70595be08a34453e9e79ed0122a1cbbd159e6b9"
     },
     {
       "name": "SplunkCrashReports",
       "path": "packages/core/ios/frameworks/SplunkCrashReports.xcframework",
       "files": 39,
-      "bytes": 6262747,
-      "sha256": "4c4c5505ad17c88952fc8d882967c422a20f680f41f89bf6af63fffd25364c8b"
+      "bytes": 6257034,
+      "sha256": "df7004c2e8a49086688aee950d952b29213dbc71d18a76ca30a2576e6becdce9"
     },
     {
       "name": "SplunkCustomTracking",
       "path": "packages/core/ios/frameworks/SplunkCustomTracking.xcframework",
       "files": 39,
-      "bytes": 5487357,
-      "sha256": "6d502326042b6be82a3bd8004cd0edb75cc3991fb78b08999b17d2263ea8b09b"
+      "bytes": 5481989,
+      "sha256": "148ced6aeae9dcfba7e94a943b36de93279d673fa1752ad99779b1527d534764"
     },
     {
       "name": "SplunkInteractions",
       "path": "packages/core/ios/frameworks/SplunkInteractions.xcframework",
       "files": 48,
-      "bytes": 3759589,
-      "sha256": "d546dc908f44f39af1281a18c31058de3e5678d79eea5e8eddd1782d4c5286d0"
+      "bytes": 3779530,
+      "sha256": "46291695d29b8d8d01788ca3fa6eca43a51c3a339bc8ef16b5df363fee3636a8"
     },
     {
       "name": "SplunkNavigation",
       "path": "packages/core/ios/frameworks/SplunkNavigation.xcframework",
       "files": 42,
-      "bytes": 6765218,
-      "sha256": "5521038195a2c29a0926d284062600479568f62eb3ae210209afb9450277da99"
+      "bytes": 6758796,
+      "sha256": "960181d2129393840d48c0c3db0f92d6173871f9164774b63144a212b3c11a5e"
     },
     {
       "name": "SplunkNetwork",
       "path": "packages/core/ios/frameworks/SplunkNetwork.xcframework",
       "files": 39,
-      "bytes": 6127171,
-      "sha256": "be4edf5f9adfb858dfab70eaa1c2533dd0daf296af3cd0a5fcbba65fa0ca1d45"
+      "bytes": 6118534,
+      "sha256": "ba0b3768107fb6a5b0941e63440f6d113d01b0cee1885678d59ee53ce70197f4"
     },
     {
       "name": "SplunkNetworkMonitor",
       "path": "packages/core/ios/frameworks/SplunkNetworkMonitor.xcframework",
       "files": 39,
-      "bytes": 4045161,
-      "sha256": "c7d24134a21b368a137d29c58b2d912a136349ef05d785ad677db67d34b06018"
+      "bytes": 4042348,
+      "sha256": "79745fbf564547905ba447a4e850781646370ad1ecfa79a43f1eff77d7837715"
     },
     {
       "name": "SplunkOpenTelemetry",
       "path": "packages/core/ios/frameworks/SplunkOpenTelemetry.xcframework",
       "files": 45,
-      "bytes": 7568356,
-      "sha256": "2e3fcb2f6ed28af068862d345b5356d94217455db51b7ab749c17f7f7c990e71"
+      "bytes": 7596864,
+      "sha256": "613b85a3b3ca0301e94aeb3dd7d5ead413a3d4e19a51d93187f112b30c2d7634"
     },
     {
       "name": "SplunkOpenTelemetryBackgroundExporter",
       "path": "packages/core/ios/frameworks/SplunkOpenTelemetryBackgroundExporter.xcframework",
       "files": 48,
-      "bytes": 11803363,
-      "sha256": "824142458ea2048c20a75ccfc98a3c7a29454665b8ec4fbbdc6d5b5defda013c"
+      "bytes": 11802647,
+      "sha256": "b21bb49a8940468a84e52cf6ee74d133f23abf1e3291e0804990b1c602b670c4"
     },
     {
       "name": "SplunkSessionReplayProxy",
       "path": "packages/core/ios/frameworks/SplunkSessionReplayProxy.xcframework",
       "files": 36,
-      "bytes": 2846168,
-      "sha256": "c0b6a7bd84607a1661e444b95a793d1450d83d2b80e706e938b35d12d9295956"
+      "bytes": 2845398,
+      "sha256": "8288f2a6932d6c1f5950131426ad593a58e589ba9bf82e602b77bb1febf03faa"
     },
     {
       "name": "SplunkSlowFrameDetector",
       "path": "packages/core/ios/frameworks/SplunkSlowFrameDetector.xcframework",
       "files": 36,
-      "bytes": 5470688,
-      "sha256": "fdcd6151260efbebc8e5269fe5ea4361f261c7c4a7c7750bbea87a34bc50e474"
+      "bytes": 5467642,
+      "sha256": "f0a6ee859b9b7614be46bc12bd7d3328b55465086df179f93aa65ddcd1d33e4c"
     },
     {
       "name": "SplunkWebView",
       "path": "packages/core/ios/frameworks/SplunkWebView.xcframework",
       "files": 38,
-      "bytes": 4468479,
-      "sha256": "e0946042d2b5c92b820f8fdd823373dad7417fcb2f4716c854e7f8a7ed015add"
+      "bytes": 4645772,
+      "sha256": "e495027b9dfb68523acbc2ae5a3f298998cafb7553ba644ca31f37edde453759"
     }
   ]
 }

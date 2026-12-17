@@ -2406,7 +2406,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(with:resources:runtimeAttributes:globalAttributes:debugEnabled:spanInterceptor:accessToken:activityTracker:)",
+            "printedName": "init(with:resources:runtimeAttributes:globalAttributes:debugEnabled:spanInterceptor:accessToken:activityTracker:didIntercept:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -2533,11 +2533,46 @@
                 "name": "ActivityTracker",
                 "printedName": "any SplunkCommon.ActivityTracker",
                 "usr": "s:12SplunkCommon15ActivityTrackerP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(([OpenTelemetrySdk.SpanData]) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "([OpenTelemetrySdk.SpanData]) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[OpenTelemetrySdk.SpanData]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "SpanData",
+                            "printedName": "OpenTelemetrySdk.SpanData",
+                            "usr": "s:16OpenTelemetrySdk8SpanDataV"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:19SplunkOpenTelemetry18OTLPTraceProcessorC4with9resources17runtimeAttributes06globalI012debugEnabled15spanInterceptor11accessToken15activityTrackerAC10Foundation3URLVSg_0A6Common14AgentResources_pAP07RuntimeI0_pSDySS0bC3Api14AttributeValueOGycSb0bC3Sdk8SpanDataVSgAYcSgSSSgAP08ActivityR0_ptcfc",
-            "mangledName": "$s19SplunkOpenTelemetry18OTLPTraceProcessorC4with9resources17runtimeAttributes06globalI012debugEnabled15spanInterceptor11accessToken15activityTrackerAC10Foundation3URLVSg_0A6Common14AgentResources_pAP07RuntimeI0_pSDySS0bC3Api14AttributeValueOGycSb0bC3Sdk8SpanDataVSgAYcSgSSSgAP08ActivityR0_ptcfc",
+            "usr": "s:19SplunkOpenTelemetry18OTLPTraceProcessorC4with9resources17runtimeAttributes06globalI012debugEnabled15spanInterceptor11accessToken15activityTracker12didInterceptAC10Foundation3URLVSg_0A6Common14AgentResources_pAQ07RuntimeI0_pSDySS0bC3Api14AttributeValueOGycSb0bC3Sdk8SpanDataVSgAZcSgSSSgAQ08ActivityR0_pySayAZGcSgtcfc",
+            "mangledName": "$s19SplunkOpenTelemetry18OTLPTraceProcessorC4with9resources17runtimeAttributes06globalI012debugEnabled15spanInterceptor11accessToken15activityTracker12didInterceptAC10Foundation3URLVSg_0A6Common14AgentResources_pAQ07RuntimeI0_pSDySS0bC3Api14AttributeValueOGycSb0bC3Sdk8SpanDataVSgAZcSgSSSgAQ08ActivityR0_pySayAZGcSgtcfc",
             "moduleName": "SplunkOpenTelemetry",
             "declAttributes": [
               "Required",
@@ -2639,6 +2674,52 @@
             "declKind": "Func",
             "usr": "s:19SplunkOpenTelemetry18OTLPTraceProcessorC23forceFlushBufferedSpans7timeout0bC3Sdk12ExportResultOSdSg_tF",
             "mangledName": "$s19SplunkOpenTelemetry18OTLPTraceProcessorC23forceFlushBufferedSpans7timeout0bC3Sdk12ExportResultOSdSg_tF",
+            "moduleName": "SplunkOpenTelemetry",
+            "isInternal": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "persistBufferedSpans",
+            "printedName": "persistBufferedSpans(timeout:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19SplunkOpenTelemetry18OTLPTraceProcessorC20persistBufferedSpans7timeout10completionySd_ySbctF",
+            "mangledName": "$s19SplunkOpenTelemetry18OTLPTraceProcessorC20persistBufferedSpans7timeout10completionySd_ySbctF",
             "moduleName": "SplunkOpenTelemetry",
             "isInternal": true,
             "declAttributes": [
@@ -2912,245 +2993,245 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Attribute Checker Exporters\/AttributeCheckerLogExporter.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Attribute Checker Exporters\/AttributeCheckerLogExporter.swift",
       "kind": "Array",
       "offset": 780,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Attribute Checker Exporters\/AttributeCheckerLogExporter.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Attribute Checker Exporters\/AttributeCheckerLogExporter.swift",
       "kind": "StringLiteral",
       "offset": 949,
       "length": 15,
       "value": "\"OpenTelemetry\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Attribute Checker Exporters\/AttributeCheckerSpanExporter.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Attribute Checker Exporters\/AttributeCheckerSpanExporter.swift",
       "kind": "Array",
       "offset": 766,
       "length": 72,
       "value": "[\"component\", \"screen.name\", \"session.id\"]"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Attribute Checker Exporters\/AttributeCheckerSpanExporter.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Attribute Checker Exporters\/AttributeCheckerSpanExporter.swift",
       "kind": "StringLiteral",
       "offset": 1001,
       "length": 15,
       "value": "\"OpenTelemetry\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Log Event Processors\/OTLPLogToSpanEventProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Log Event Processors\/OTLPLogToSpanEventProcessor.swift",
       "kind": "StringLiteral",
       "offset": 1320,
       "length": 25,
       "value": "\"LogToSpanEventProcessor\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Log Event Processors\/OTLPSessionReplayEventProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Log Event Processors\/OTLPSessionReplayEventProcessor.swift",
       "kind": "StringLiteral",
       "offset": 1983,
       "length": 15,
       "value": "\"OpenTelemetry\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Log Event Processors\/OTLPSessionReplayEventProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Log Event Processors\/OTLPSessionReplayEventProcessor.swift",
       "kind": "StringLiteral",
       "offset": 2141,
       "length": 29,
       "value": "\"SessionReplayEventProcessor\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/LogToSpanExporter\/OTLPLogToSpanExporter.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/LogToSpanExporter\/OTLPLogToSpanExporter.swift",
       "kind": "StringLiteral",
       "offset": 1043,
       "length": 22,
       "value": "\"Log to Span Exporter\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/OTel.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/OTel.swift",
       "kind": "StringLiteral",
       "offset": 615,
       "length": 12,
       "value": "\"OTel 0.0.1\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Resources\/Resource+AgentResources.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Resources\/Resource+AgentResources.swift",
       "kind": "StringLiteral",
       "offset": 722,
       "length": 22,
       "value": "\"app.previous_version\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/BatchSpanProcessorCore+Draining.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/BatchSpanProcessorCore+Draining.swift",
       "kind": "BooleanLiteral",
       "offset": 8094,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPAttributesSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPAttributesSpanProcessor.swift",
       "kind": "BooleanLiteral",
       "offset": 1035,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPAttributesSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPAttributesSpanProcessor.swift",
       "kind": "BooleanLiteral",
       "offset": 1072,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "IntegerLiteral",
       "offset": 1665,
       "length": 3,
       "value": "100"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "IntegerLiteral",
       "offset": 1789,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "IntegerLiteral",
       "offset": 1930,
       "length": 5,
       "value": "2048"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "BooleanLiteral",
       "offset": 2083,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "BooleanLiteral",
       "offset": 2114,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "FloatLiteral",
       "offset": 5223,
       "length": 3,
       "value": "0.1"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "FloatLiteral",
       "offset": 5655,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "FloatLiteral",
       "offset": 6131,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "FloatLiteral",
       "offset": 6293,
       "length": 3,
       "value": "5.0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "StringLiteral",
       "offset": 6634,
       "length": 20,
       "value": "\"BatchSpanProcessor\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "BooleanLiteral",
       "offset": 6913,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "BooleanLiteral",
       "offset": 7049,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "BooleanLiteral",
       "offset": 7168,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "IntegerLiteral",
       "offset": 7314,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "IntegerLiteral",
       "offset": 7461,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/OTLPBatchSpanProcessor.swift",
       "kind": "StringLiteral",
       "offset": 7818,
       "length": 15,
       "value": "\"OpenTelemetry\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/ReadableSpanQueue.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/ReadableSpanQueue.swift",
       "kind": "IntegerLiteral",
       "offset": 1397,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/ReadableSpanQueue.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/ReadableSpanQueue.swift",
       "kind": "IntegerLiteral",
       "offset": 1422,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/ReadableSpanQueue.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Span Processors\/ReadableSpanQueue.swift",
       "kind": "IntegerLiteral",
       "offset": 1513,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Stdout Exporters\/SplunkStdoutLogExporter.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Stdout Exporters\/SplunkStdoutLogExporter.swift",
       "kind": "StringLiteral",
       "offset": 969,
       "length": 15,
       "value": "\"OpenTelemetry\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Stdout Exporters\/SplunkStdoutSpanExporter.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Stdout Exporters\/SplunkStdoutSpanExporter.swift",
       "kind": "StringLiteral",
       "offset": 954,
       "length": 15,
       "value": "\"OpenTelemetry\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Utils\/Foundation\/Date+Formatting.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkOpenTelemetry\/Sources\/SplunkOpenTelemetry\/Utils\/Foundation\/Date+Formatting.swift",
       "kind": "IntegerLiteral",
       "offset": 838,
       "length": 1,

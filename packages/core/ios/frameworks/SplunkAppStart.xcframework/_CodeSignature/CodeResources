@@ -10,11 +10,11 @@
 		</data>
 		<key>ios-arm64/SplunkAppStart.framework/Info.plist</key>
 		<data>
-		sF0p1A1NStbBe0sk+MfK+xoO1HY=
+		mp9gaZQylYijLXNHOvMTugSw228=
 		</data>
 		<key>ios-arm64/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		+07jqC7ACWkWZMmCXSSoApu3rDs=
+		sqa2QTtZizA8kFGrS6f5dpzjkdU=
 		</data>
 		<key>ios-arm64/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64/SplunkAppStart.framework/SplunkAppStart</key>
 		<data>
-		9+8yOcIAvgxyBt1lc/n22tpDYc4=
+		eqC7zuqcfTXmgCoYLSbBkSS9vPs=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkAppStart.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -42,11 +42,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/DWARF/SplunkAppStart</key>
 		<data>
-		gXRb8uDCo/+1ceiTFqDxRvPAOos=
+		DbWCo7EaYqw6NpAMHjHReSG5QIM=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkAppStart.yml</key>
 		<data>
-		iBn7yvJMNA7cnYomdLYuYOiZAAU=
+		Hj6pe4jtMiYcDBWYk15aOhikvbM=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/Info.plist</key>
 		<data>
-		ulH03sPPcT95SRtc9P5A12j0+Yg=
+		8RLrIvArtbI0YKKkqJFXxbKZ6Mw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		+07jqC7ACWkWZMmCXSSoApu3rDs=
+		sqa2QTtZizA8kFGrS6f5dpzjkdU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		+07jqC7ACWkWZMmCXSSoApu3rDs=
+		sqa2QTtZizA8kFGrS6f5dpzjkdU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -102,11 +102,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/SplunkAppStart</key>
 		<data>
-		ZavQdXQrJsqIw/nUzpx0jZspLdg=
+		FUfuFqm9zxV5Me0ns6bj4Uc55a8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/_CodeSignature/CodeResources</key>
 		<data>
-		mU238K4jrWXaNK1eeaZihTjUjR0=
+		jtqHla3RobJSzdvDZCT/pDZls0k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkAppStart.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -114,15 +114,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/DWARF/SplunkAppStart</key>
 		<data>
-		0taweZCUzUEFq1qk41QYz0npY8o=
+		roc8M7FlvbM3JVS/VNBifUHRjtw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkAppStart.yml</key>
 		<data>
-		rj7wX6dE/cvaZH9yVH8FaWx8qk8=
+		hLR+6u7Wdvrghf+o9yjcfumJ8RQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkAppStart.yml</key>
 		<data>
-		gR28H3eMFQuIrsypkxUMv7lO9qM=
+		0nWYESqt93h+57mw7OMtOIrPS5o=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
 		<data>
@@ -154,14 +154,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			i5olECpk+DFpUSjO/JR8Cppn4F67D3oRJs8DdNZ9WJM=
+			8oVToX9GvRqYfEH+u6dW3AImZJOIzNFzydoecLuk0CM=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			M0vdB9FkTBnOx0ZN2pWioSQ3Sss5903XmLttKoykm+o=
+			4dBWnAxx2r6ianhkid7p1r1zJYgqDIXhTq0g9gb8RoE=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -196,7 +196,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mYXqasZXwc48RumgiBpkD9FQaHBeb5HaJhTl4US/usM=
+			7kgcFrbTDPc9kIzucTDowVX9wnlQg9lZY1VSzYSU+oI=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkAppStart.framework.dSYM/Contents/Info.plist</key>
@@ -210,14 +210,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			il542gX34mHqjfhEuVwpDl5e7CX8Bqga7VKNjq6wxtI=
+			xP55tbcfW0F4qPJTZDw2oE3TDXnIi9c0IDG6cGmIwIg=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkAppStart.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cvKautUjhe7Yrs5NpmtWNKiTXeBBTvdyzY9hbwI8Taw=
+			Tb813EELtDoSMnHDqgZKP+em70DAtjrIl/AW+akkrk0=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
@@ -245,14 +245,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eSBLzjkctEDmx611oyRYh1QPpgrC42dLl6zL8McLOfc=
+			dmkIFLufUnTNnyIOHGoH1MS7TL8OWwtTeJDvwca/9sk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			M0vdB9FkTBnOx0ZN2pWioSQ3Sss5903XmLttKoykm+o=
+			4dBWnAxx2r6ianhkid7p1r1zJYgqDIXhTq0g9gb8RoE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -280,7 +280,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M0vdB9FkTBnOx0ZN2pWioSQ3Sss5903XmLttKoykm+o=
+			4dBWnAxx2r6ianhkid7p1r1zJYgqDIXhTq0g9gb8RoE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/Modules/SplunkAppStart.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -315,14 +315,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rT6Bi1DdjsLAhBmoHtmHkSoyFFUHMbim+MtlSjPiuHA=
+			WR19zlVQbSXhgka7ruFTOuLVrenzfGR5zMN6fK2WpyQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkAppStart.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HKo6g6Un8VUkg6vBjqtrTB+I8V6ahf5RJqJFkmR/SGo=
+			cWKyFOQgAf021oFJgjQRkTX2M5hI8L0/I/oD4k4O1V0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkAppStart.framework.dSYM/Contents/Info.plist</key>
@@ -336,21 +336,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vhOQzrsyTlErmnXJAJmutEd5hmqCDPPd18kt5jN0DxQ=
+			lqVCPE8P81DZgwDeGKEc4f59hffvXRFH1LmJPKpm6LY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkAppStart.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vl37aHXBq1qSY9w/OQSCtHtz4EoLsjVwro8OhDmGeqg=
+			d8j7/xjLfjHhTPJ6FSJi/8Hxp0V9VJLOu30qK4yMgMk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkAppStart.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AQgubv8g19QIc113rEvrNy8UdN8W8ZGg9tMPcZwzs7c=
+			XTHeo1YZD/FvBUEbDLEmZYhdnnF0w/kZqJy3YJWeH78=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkAppStart.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>

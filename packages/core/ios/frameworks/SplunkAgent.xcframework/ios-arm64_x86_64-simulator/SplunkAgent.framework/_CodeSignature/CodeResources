@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Ul2PxVcIByiHn099WDd60///RN0=
+		CES5UTRR/SyrFFkOICDsmadbNo4=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		su1vZafEsIAlTISU6EWIvPQL1Zw=
+		xVr3fwqGZkRuCHvEp+08Uh3LXnQ=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		mQYWev8dwEVAJ7n404MnCPwtwBY=
+		Dpkn6NthCsFa9G48tNp62KCrFLQ=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		W3Tx8SxZKeViPbr6p0cCole/8pE=
+		vKqZ+9DReyr3tXN/1cXJR+IUT3U=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		OkedqnonxAuQqNIG2O8nO/cI//c=
+		3XSrnDeyV4swsw1qGTwrRM2ogx0=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		NJX1GwWthB+Nf0qQzaygMcvT8V8=
+		U8G+o1MtjvOGCVxhKDTiZz7j1L4=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		su1vZafEsIAlTISU6EWIvPQL1Zw=
+		xVr3fwqGZkRuCHvEp+08Uh3LXnQ=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		wSEYpSOEWHGlyZuuM4YeUOqnfR0=
+		xoi6vrxJrT8+2Q3u4zP9k6iO78A=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		N45EeE4Hvqzn7W8SF/yrC1jPVVA=
+		WNeUqclDihlvnuqVDCc2yFaHCko=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		96kHHcGWju03FQnF9k+0tJ5VnHw=
+		a/WkrJrHSFhgqvzKm//ue5S5x0o=
 		</data>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		/u45fQiCDxNo2C5GcwnHy+blsNQ=
+		2RaJ1M3WUfLCTrj3G7u4qZAzjY4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -78,70 +78,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S2bFrmgS8Sv7O6/f73nZVorBDKZQc4QEjJWjbqDpuZ0=
+			D/TViBkneUv5Bj6z35EocGoIVyoN+/Ma8+9zur78X/Y=
 			</data>
 		</dict>
 		<key>Modules/SplunkAgent.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vKiAQSsHA0jWN9AzGmXHTODT97TeCo+pTaWX6paDJeM=
+			wibuEpBQP5wpOJ9O6VQOe1W9BFS4O8+bng2hiyfFgGY=
 			</data>
 		</dict>
 		<key>Modules/SplunkAgent.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qUdUZP/MURsaoarNjY2u5xjmcK/B9331aeV1FfaT4SY=
+			fO/D2rkCplePcLJHB8LZFubxCi+3cCs9Vzm+XRUeRRI=
 			</data>
 		</dict>
 		<key>Modules/SplunkAgent.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m8/3c8AMJ2zoywvfT3qaP+T0spJaPQsEvHu571Q+p/c=
+			qY0meR8zv9mXKrR3FZHuVbzygXpVKGV/3TOjSlzemuI=
 			</data>
 		</dict>
 		<key>Modules/SplunkAgent.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZhqQfnDUPV3RoZZY1R0RHefKyLaUXLcnIyeQ5zjYyQ4=
+			Cl0cQhKVIuVKZyajMz/lOAIyAmGCb+p+XnYlYEUspa4=
 			</data>
 		</dict>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			S2bFrmgS8Sv7O6/f73nZVorBDKZQc4QEjJWjbqDpuZ0=
+			D/TViBkneUv5Bj6z35EocGoIVyoN+/Ma8+9zur78X/Y=
 			</data>
 		</dict>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3am1xGlSDUcEYuIIrsvU6ZdqkCCatTlF7sbk44EozDg=
+			+DClVBG0liYijJF4uCVcmZE45oSyHj4lIGZgAxSmJ5A=
 			</data>
 		</dict>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DuCt1Pqm0TjYGOU7Zcy1elTU+3lujP8G05FdoDGkJDI=
+			ebkyF3qCpV9G9jZsKC1+G4w4Uy4kWAaxiVxVId3EqQE=
 			</data>
 		</dict>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9nTyvZRbG+tHDxvorhGyvphGaDCXuStE9QgCbJDW//E=
+			qWUqwCh2WEic3I1xu1EU9zvDh2V/NeZcBjG/jmB7Etk=
 			</data>
 		</dict>
 		<key>Modules/SplunkAgent.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1K4oL3KbCL6p0DvZYYiDmCn509N1uF6ujfhUsTax414=
+			e6npXbwuVrLVFd3QeifacWL3k7/bI8Su7Egp1h+waDo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

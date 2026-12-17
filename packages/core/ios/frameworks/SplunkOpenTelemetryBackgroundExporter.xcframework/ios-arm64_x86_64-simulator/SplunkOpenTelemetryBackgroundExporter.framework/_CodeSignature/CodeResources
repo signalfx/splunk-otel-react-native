@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		xQeaJoIHGD+Q23Mvk9ATnWhO7uk=
+		+BlvL9cV8A12V2VVtJZNnc4Pi7k=
 		</data>
 		<key>Modules/SplunkOpenTelemetryBackgroundExporter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		TY4Skrsd4aaVDhHr/Vy3C1HRO9g=
+		VM+vnzsRVqWn8hQx+gsjyfNX0yw=
 		</data>
 		<key>Modules/SplunkOpenTelemetryBackgroundExporter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SplunkOpenTelemetryBackgroundExporter.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		C49WD6JkO/DCRGOB5kh92IGPvn4=
+		r7y7F1glNNRdRPy6l2Gfwj3elRI=
 		</data>
 		<key>Modules/SplunkOpenTelemetryBackgroundExporter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		TY4Skrsd4aaVDhHr/Vy3C1HRO9g=
+		VM+vnzsRVqWn8hQx+gsjyfNX0yw=
 		</data>
 		<key>Modules/SplunkOpenTelemetryBackgroundExporter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/SplunkOpenTelemetryBackgroundExporter.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		QETdV5wVuYaxurNU4Q2ZxWsXkYU=
+		vP1hLkdqQANe9mGwE7e5qXQl5Q4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4TzCR/bB41Jtwg3ObX9Dh1s1u63YrWeE60Z6Bo1fzEE=
+			wlJBpe4oHK22OK4RZXV2sia50SRgAnw7GzmlFkoqdOY=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetryBackgroundExporter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			m0becdzjWuKIftN2YWLjoNEUqlQLkYcxswnu5NRSa/4=
+			LxsyAOmQQ9mZyVqvlhW8kJjcqGQmNxChMAC+hjbAb0k=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetryBackgroundExporter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4TzCR/bB41Jtwg3ObX9Dh1s1u63YrWeE60Z6Bo1fzEE=
+			wlJBpe4oHK22OK4RZXV2sia50SRgAnw7GzmlFkoqdOY=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetryBackgroundExporter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qU8P4LH9RjMGqHd9rcTL5VOO8DwOdj5zpqqKmxyA9b8=
+			q4/+DFvKnx4k2+y0VIWUewNysWldU0j6RfezZi7NyRw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
