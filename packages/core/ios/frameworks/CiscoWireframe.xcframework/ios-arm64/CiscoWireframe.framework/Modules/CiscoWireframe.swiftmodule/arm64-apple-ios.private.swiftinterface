@@ -1,0 +1,806 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CiscoWireframe
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import CiscoCommon
+import CiscoLogger
+import CiscoRuntimeCache
+import CiscoScreenshot
+import CoreGraphics
+import CoreText
+import Foundation
+import MapKit
+import MetalKit
+import ObjectiveC
+import QuartzCore
+import SceneKit
+import SpriteKit
+import Swift
+import UIKit
+import UIKit
+import UIKit
+import UIKit
+import UIKit
+import UIKit
+import UIKit
+import UIKit
+import UIKit
+import UIKit
+import UIKit
+import Vision
+import WebKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+extension CiscoWireframe::ViewSnapshot {
+  public func updatedByOffsetSensitivity(from offsetSnapshot: CiscoWireframe::ViewSnapshot?) -> CiscoWireframe::ViewSnapshot
+}
+@_hasMissingDesignatedInitializers public class MainScenesInspector {
+  public static func determine() -> [CiscoCommon::PlatformWindowScene]?
+  @objc deinit
+}
+extension CiscoWireframe::ViewSnapshot {
+  convenience public init(with view: CiscoWireframe::BridgeWireframeView, deeply: Swift::Bool = false, parentFrame: CoreFoundation::CGRect = .zero)
+}
+public struct SkeletonItem {
+  public var text: Foundation::NSAttributedString?
+  public let size: CoreFoundation::CGSize
+  public let color: CiscoCommon::PlatformColor?
+  public let areas: [CoreFoundation::CGRect]?
+  public let areaItems: [CiscoWireframe::SkeletonAreaItem]?
+  public init(text: Foundation::NSAttributedString? = nil, size: CoreFoundation::CGSize, color: CiscoCommon::PlatformColor? = nil, areas: [CoreFoundation::CGRect]? = nil, areaItems: [CiscoWireframe::SkeletonAreaItem]? = nil)
+}
+public struct MaskRegion : Swift::Codable, Swift::Equatable {
+  public enum Kind : Swift::Int, Swift::Codable {
+    case covering
+    case erasing
+    public init?(rawValue: Swift::Int)
+    public typealias RawValue = Swift::Int
+    public var rawValue: Swift::Int {
+      get
+    }
+  }
+  public let rect: CoreFoundation::CGRect
+  public let kind: CiscoWireframe::MaskRegion.CiscoWireframe::Kind
+  public init(rect: CoreFoundation::CGRect, kind: CiscoWireframe::MaskRegion.CiscoWireframe::Kind)
+  public static func == (a: CiscoWireframe::MaskRegion, b: CiscoWireframe::MaskRegion) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public protocol ApplicationAnalyzing {
+  var isCapturingInProgress: Swift::Bool { get }
+  func analyze(onlyActiveScreen: Swift::Bool) -> CiscoWireframe::ApplicationSnapshot?
+  func takeSnapshot(completion: (CiscoWireframe::ApplicationSnapshot?) -> Swift::Void)
+}
+@objc(SLSubviewType) public enum SubviewType : Swift::Int, Swift::Codable {
+  case undefined
+  case text
+  case image
+  case area
+  case dimming
+  case visualEffect
+  case webView
+  case map
+  case tabBar
+  case popover
+  case datePicker
+  case timePicker
+  case progress
+  case spinningWheel
+  case video
+  case surface
+  case button
+  case spinner
+  case ad
+  case chip
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+public protocol SnapshotCoordinator : CiscoScreenshot::ScreenshotCoordinating {
+  var logAgent: any CiscoLogger::LogAgent { get }
+  var overlayColor: CiscoCommon::PlatformColor? { get }
+  var recordingMask: [CiscoWireframe::MaskRegion]? { get }
+  var firstResponderId: Swift::String? { get }
+  var isFocusCaptureEnabled: Swift::Bool { get }
+  func addAsyncViewSnapshot(operation: CiscoWireframe::AsyncViewSnapshotOperation)
+}
+extension CiscoWireframe::SnapshotCoordinator {
+  public var isFocusCaptureEnabled: Swift::Bool {
+    get
+  }
+}
+public enum ViewType : Swift::Codable, Swift::Equatable {
+  case text
+  case image
+  case component
+  case webView
+  case tabBar
+  case popover
+  case dimming
+  case visualEffect
+  case vibrancyContent
+  case keyboard
+  case keyboardField
+  case declarativeText
+  case declarativeImage
+  case bridge(CiscoWireframe::ViewType.CiscoWireframe::Bridged)
+  case undefined
+  public enum Bridged : Swift::Codable {
+    case area
+    case surface
+    case video
+    case button
+    case datePicker
+    case timePicker
+    case spinningWheel
+    case progress
+    case spinner
+    case map
+    case ad
+    case chip
+    public static func == (a: CiscoWireframe::ViewType.CiscoWireframe::Bridged, b: CiscoWireframe::ViewType.CiscoWireframe::Bridged) -> Swift::Bool
+    public func encode(to encoder: any Swift::Encoder) throws
+    public func hash(into hasher: inout Swift::Hasher)
+    public var hashValue: Swift::Int {
+      get
+    }
+    public init(from decoder: any Swift::Decoder) throws
+  }
+  public static func == (a: CiscoWireframe::ViewType, b: CiscoWireframe::ViewType) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CoreFoundation::CGRect {
+  public func centerScaled(by scale: CoreFoundation::CGPoint) -> CoreFoundation::CGRect
+}
+@objc(SLSkeletonType) public enum SkeletonType : Swift::Int, Swift::Codable {
+  case undefined
+  case text
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc(SLBridgeWireframeSkeleton) public class BridgeWireframeSkeleton : ObjectiveC::NSObject {
+  @objc public var type: CiscoWireframe::SkeletonType
+  @objc public var rect: CoreFoundation::CGRect
+  @objc public var radius: Swift::Int
+  @objc public var colors: [[Swift::String]]
+  @objc public var flags: CiscoWireframe::BridgeWireframeSkeletonFlags?
+  public init(type: CiscoWireframe::SkeletonType = .undefined, rect: CoreFoundation::CGRect, radius: Swift::Int = 0, colors: [[Swift::String]], flags: CiscoWireframe::BridgeWireframeSkeletonFlags? = nil)
+  @available(swift, obsoleted: 0.1)
+  @objc convenience public init(rect: CoreFoundation::CGRect, colors: [[Swift::String]])
+  @objc deinit
+}
+extension CoreFoundation::CGSize {
+  public func scaled(by scale: CoreFoundation::CGFloat) -> CoreFoundation::CGSize
+  public func scaled(by scale: CoreFoundation::CGPoint) -> CoreFoundation::CGSize
+}
+public enum ApplicationState : Swift::String, Swift::Codable, Swift::Equatable {
+  case active
+  case inactive
+  case background
+  case unknown
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public class ApplicationSnapshot : Swift::Codable {
+  final public let id: Swift::UInt
+  final public let state: CiscoWireframe::ApplicationState
+  public var pass: CiscoWireframe::SnapshotPass
+  public var screens: [CiscoWireframe::ScreenSnapshot]?
+  public var time: Foundation::TimeInterval? {
+    get
+  }
+  public init(id: Swift::UInt, state: CiscoWireframe::ApplicationState, pass: CiscoWireframe::SnapshotPass, screens: [CiscoWireframe::ScreenSnapshot]? = nil)
+  public init(basedOn snapshot: CiscoWireframe::ApplicationSnapshot)
+  public func screenSnapshot(for id: Swift::UInt) -> CiscoWireframe::ScreenSnapshot?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::ApplicationSnapshot : Swift::CustomReflectable {
+  public var customMirror: Swift::Mirror {
+    get
+  }
+}
+extension CiscoWireframe::ApplicationSnapshot : Swift::CustomStringConvertible {
+  public var description: Swift::String {
+    get
+  }
+}
+extension CiscoWireframe::ApplicationSnapshot {
+  public func withEndsReferencing(date: Foundation::Date) -> CiscoWireframe::ApplicationSnapshot
+}
+public enum SnapshotFidelity : Swift::Equatable {
+  case full
+  case placeholder
+  public static func == (a: CiscoWireframe::SnapshotFidelity, b: CiscoWireframe::SnapshotFidelity) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+extension UIKit::UIColor {
+  public static var defaultResponder: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultFill: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultStroke: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultNoRenderingFill: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultPopup: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultTabBar: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultDimming: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultSensitiveOverlay: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultSensitivePattern: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultLightBlur: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultDarkBlur: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultLightShadow: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultDarkShadow: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultLightFill: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var defaultDarkFill: CiscoCommon::PlatformColor {
+    get
+  }
+  public static var rgbaClear: CiscoCommon::PlatformColor {
+    get
+  }
+}
+extension CoreFoundation::CGFloat {
+  public var integerValue: Swift::Int? {
+    get
+  }
+}
+public struct BridgeItem {
+  public let managedByBridge: Swift::Bool
+  public let responsibleInterface: Swift::ObjectIdentifier?
+  public let technology: Swift::String?
+  public init(managedByBridge: Swift::Bool, responsibleInterface: Swift::ObjectIdentifier? = nil, technology: Swift::String? = nil)
+}
+public struct ViewMetadata : Swift::Codable, Swift::Equatable {
+  public let id: Swift::String?
+  public let customId: Swift::String?
+  public let typeName: Swift::String
+  public let baseTypeName: Swift::String
+  public let viewType: CiscoWireframe::ViewType
+  public var frame: CoreFoundation::CGRect
+  public var bounds: CoreFoundation::CGRect
+  public var opacity: CoreFoundation::CGFloat
+  public let viewAlpha: CoreFoundation::CGFloat
+  public let clipsToBounds: Swift::Bool
+  public let cornerRadius: CoreFoundation::CGFloat
+  public let hasShadow: Swift::Bool
+  public var interfaceStyle: CiscoWireframe::InterfaceStyle?
+  public var isFirstResponder: Swift::Bool?
+  public var isFocused: Swift::Bool?
+  public var isSensitive: Swift::Bool
+  public let isWebElement: Swift::Bool
+  public var backgroundColor: CiscoWireframe::CodableColor?
+  public var foregroundColors: CiscoWireframe::ColorsMatrix?
+  public var contentOffset: CoreFoundation::CGPoint?
+  public static func == (a: CiscoWireframe::ViewMetadata, b: CiscoWireframe::ViewMetadata) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::ViewMetadata : Swift::CustomReflectable {
+  public var customMirror: Swift::Mirror {
+    get
+  }
+}
+extension CiscoWireframe::ViewMetadata : Swift::CustomStringConvertible {
+  public var description: Swift::String {
+    get
+  }
+}
+public struct ViewWireframe {
+}
+extension CiscoWireframe::ViewWireframe {
+  public func analyzeSpecial(view: CiscoCommon::PlatformView, with partialSnapshot: CiscoWireframe::ViewSnapshot?) -> CiscoWireframe::ViewSnapshot?
+}
+public enum SnapshotPass : Swift::String, Swift::Codable, Swift::Equatable, Swift::Hashable {
+  case primary
+  case secondary
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+extension UIKit::UIColor {
+  public var codableColor: CiscoWireframe::CodableColor {
+    get
+  }
+}
+public struct InstanceItem {
+  public let id: Swift::String?
+  public let typeName: Swift::String
+  public let baseTypeName: Swift::String
+  public let viewType: CiscoWireframe::ViewType
+}
+public protocol InspectorContext : AnyObject {
+  var colorsCache: CiscoRuntimeCache::ObjectCache<CiscoWireframe::ColorsMatrix> { get }
+  var materialColorsCache: CiscoRuntimeCache::ObjectCache<CiscoCommon::PlatformColor> { get }
+  var prominentColorsCache: CiscoRuntimeCache::ObjectCache<CiscoWireframe::ProminentColorsItem> { get }
+  var skeletonCache: CiscoRuntimeCache::ObjectCache<CiscoWireframe::SkeletonItem> { get }
+  var bridgeElementsCache: CiscoRuntimeCache::ObjectCache<CiscoWireframe::BridgeItem> { get }
+}
+@_inheritsConvenienceInitializers @objc(SLBridgeWireframe) public class BridgeWireframe : ObjectiveC::NSObject {
+  @objc public var root: CiscoWireframe::BridgeWireframeView?
+  @objc public var width: Swift::Double
+  @objc public var height: Swift::Double
+  @objc override dynamic public init()
+  public init(root: CiscoWireframe::BridgeWireframeView, width: Swift::Double = 0.0, height: Swift::Double = 0.0)
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class ActiveScreenInspector {
+  public static func determine(from scenes: Swift::Set<CiscoCommon::PlatformScene>) -> CiscoCommon::PlatformScene?
+  @objc deinit
+}
+public class ApplicationWireframe {
+  public init(for request: CiscoWireframe::SnapshotRequest, dependencies: any CiscoWireframe::WireframeContext, coordinator: any CiscoWireframe::SnapshotCoordinator)
+  public func takeSnapshot(completion: (CiscoWireframe::ApplicationSnapshot?) -> Swift::Void)
+  @objc deinit
+}
+extension CiscoWireframe::ApplicationWireframe : CiscoWireframe::ApplicationAnalyzing {
+  public var isCapturingInProgress: Swift::Bool {
+    get
+  }
+  public func analyze(onlyActiveScreen: Swift::Bool) -> CiscoWireframe::ApplicationSnapshot?
+}
+public struct ProminentColorsItem {
+  public let contentsId: Swift::UInt
+  public let foreground: CiscoWireframe::CodableColor?
+  public let background: CiscoWireframe::CodableColor?
+}
+public struct BoneSnapshot : Swift::Codable, Swift::Equatable {
+  public let type: CiscoWireframe::SkeletonType
+  public var area: CoreFoundation::CGRect
+  public let colors: CiscoWireframe::ColorsMatrix?
+  public let cornerRadius: Swift::Int?
+  public let hasShadow: Swift::Bool?
+  public let interfaceStyle: CiscoWireframe::InterfaceStyle?
+  public let textContent: Swift::String?
+  public let fontSize: Swift::Int?
+  public let letterSpacing: Swift::Int?
+  public let font: CiscoWireframe::FontSnapshot?
+  public init(type: CiscoWireframe::SkeletonType = .undefined, area: CoreFoundation::CGRect, colors: CiscoWireframe::ColorsMatrix? = nil, cornerRadius: Swift::Int? = nil, hasShadow: Swift::Bool? = nil, interfaceStyle: CiscoWireframe::InterfaceStyle? = nil)
+  public init(area: CoreFoundation::CGRect, textContent: Swift::String, fontSize: Swift::Int, font: CiscoWireframe::FontSnapshot, letterSpacing: Swift::Int? = nil, colors: CiscoWireframe::ColorsMatrix? = nil, hasShadow: Swift::Bool? = nil, interfaceStyle: CiscoWireframe::InterfaceStyle? = nil)
+  public var hasTextContent: Swift::Bool {
+    get
+  }
+  public static func == (a: CiscoWireframe::BoneSnapshot, b: CiscoWireframe::BoneSnapshot) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct SnapshotRequest : Swift::Equatable {
+  public let fidelity: CiscoWireframe::SnapshotFidelity
+  public let deeply: Swift::Bool
+  public let captureScreenshot: Swift::Bool
+  public let pass: CiscoWireframe::SnapshotPass
+  public init(fidelity: CiscoWireframe::SnapshotFidelity, deeply: Swift::Bool, captureScreenshot: Swift::Bool, pass: CiscoWireframe::SnapshotPass)
+  public static func == (a: CiscoWireframe::SnapshotRequest, b: CiscoWireframe::SnapshotRequest) -> Swift::Bool
+}
+extension CiscoWireframe::SkeletonSnapshot {
+  public init?(with bridgeSkeletons: [CiscoWireframe::BridgeWireframeSkeleton]?, parentFrame: CoreFoundation::CGRect = .zero)
+}
+@objc @_inheritsConvenienceInitializers open class AsyncViewSnapshotOperation : CiscoCommon::BaseOperation {
+  public var snapshot: CiscoWireframe::ViewSnapshot?
+  public var pass: CiscoWireframe::SnapshotPass
+  public var viewId: Swift::UInt?
+  public var parentViewId: Swift::UInt?
+  weak public var logger: (any CiscoLogger::LogAgent)? {
+    get
+  }
+  public init(logger: any CiscoLogger::LogAgent)
+  @objc override dynamic public init()
+  @objc deinit
+}
+public class ViewSnapshot : Swift::Codable {
+  public var metadata: CiscoWireframe::ViewMetadata
+  public var skeleton: CiscoWireframe::SkeletonSnapshot?
+  public var geometry: CiscoWireframe::LayerGeometry?
+  public var parent: CiscoWireframe::ViewSnapshot?
+  public var children: [CiscoWireframe::ViewSnapshot]?
+  public var withoutChildren: CiscoWireframe::ViewSnapshot {
+    get
+  }
+  public init(metadata: CiscoWireframe::ViewMetadata, skeleton: CiscoWireframe::SkeletonSnapshot? = nil, geometry: CiscoWireframe::LayerGeometry? = nil, children: [CiscoWireframe::ViewSnapshot]? = nil)
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::ViewSnapshot : Swift::CustomReflectable {
+  public var customMirror: Swift::Mirror {
+    get
+  }
+}
+extension CiscoWireframe::ViewSnapshot : Swift::CustomStringConvertible {
+  public var description: Swift::String {
+    get
+  }
+}
+extension CiscoWireframe::ViewSnapshot {
+  public func scaled(by scale: CoreFoundation::CGPoint) -> CiscoWireframe::ViewSnapshot
+  public static func empty(id: Swift::String? = nil, typeName: Swift::String = "UIView", size: CoreFoundation::CGSize) -> CiscoWireframe::ViewSnapshot
+}
+public struct SkeletonSnapshot : Swift::Codable, Swift::Equatable {
+  public var bones: [CiscoWireframe::BoneSnapshot]
+  public var globalScale: CoreFoundation::CGPoint?
+  public init(bones: [CiscoWireframe::BoneSnapshot], globalScale: CoreFoundation::CGPoint? = nil)
+  public init(areas: [CoreFoundation::CGRect], of type: CiscoWireframe::SkeletonType = .undefined)
+  public init(areaItems: [CiscoWireframe::SkeletonAreaItem], hasShadow: Swift::Bool? = nil, interfaceStyle: CiscoWireframe::InterfaceStyle? = nil)
+  public func withGlobalScale(for transforms: [CoreFoundation::CGAffineTransform]) -> CiscoWireframe::SkeletonSnapshot?
+  public static func == (a: CiscoWireframe::SkeletonSnapshot, b: CiscoWireframe::SkeletonSnapshot) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension UIKit::UIResponder {
+  @_Concurrency::MainActor @preconcurrency public var parentViewController: CiscoCommon::PlatformViewController? {
+    get
+  }
+}
+public protocol SensitivityReader {
+  func isSensitive(_ object: Swift::AnyObject) -> Swift::Bool
+}
+@_hasMissingDesignatedInitializers public class SceneWireframe : CiscoScreenshot::ScreenCapturing {
+  public var screenshotCoordinator: (any CiscoScreenshot::ScreenshotCoordinating)? {
+    get
+  }
+  public func requestCaptureImage(for screen: Any?)
+  @objc deinit
+}
+extension CoreGraphics::CGImage {
+  public struct PixelColorComponents {
+    public let red: Swift::UInt8
+    public let green: Swift::UInt8
+    public let blue: Swift::UInt8
+    public let alpha: Swift::UInt8
+    public init(red: Swift::UInt8, green: Swift::UInt8, blue: Swift::UInt8, alpha: Swift::UInt8)
+  }
+}
+public protocol WireframeContext : CiscoWireframe::InspectorContext {
+  var sensitivity: any CiscoWireframe::SensitivityReader { get }
+  var customIdCache: CiscoRuntimeCache::ObjectCache<Swift::String> { get }
+  var typeCache: CiscoRuntimeCache::ObjectCache<CiscoWireframe::InstanceItem> { get }
+  var averageColorQueue: Foundation::OperationQueue { get }
+}
+public struct FontSnapshot : Swift::Codable, Swift::Equatable {
+  public let familyName: Swift::String
+  public let isItalic: Swift::Bool?
+  public let weight: Swift::Int?
+  public init(familyName: Swift::String, isItalic: Swift::Bool? = nil, weight: Swift::Int? = nil)
+  public static func == (a: CiscoWireframe::FontSnapshot, b: CiscoWireframe::FontSnapshot) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::FontSnapshot {
+  public init(from font: UIKit::UIFont)
+}
+public struct SkeletonAreaItem {
+  public let area: CoreFoundation::CGRect
+  public let text: Swift::String?
+  public let font: CiscoCommon::PlatformFont?
+  public let letterSpacing: CoreFoundation::CGFloat?
+  public let color: CiscoCommon::PlatformColor?
+  public init(area: CoreFoundation::CGRect, text: Swift::String? = nil, font: CiscoCommon::PlatformFont? = nil, letterSpacing: CoreFoundation::CGFloat? = nil, color: CiscoCommon::PlatformColor? = nil)
+}
+extension QuartzCore::CATransform3D : @retroactive Swift::Codable, @retroactive Swift::Equatable {
+  public init(from decoder: any Swift::Decoder) throws
+  public func encode(to encoder: any Swift::Encoder) throws
+  public static func == (lhs: QuartzCore::CATransform3D, rhs: QuartzCore::CATransform3D) -> Swift::Bool
+}
+extension CiscoWireframe::ViewSnapshot {
+  public var hasSensitiveViews: Swift::Bool {
+    get
+  }
+  public var hasKeyboardView: Swift::Bool {
+    get
+  }
+  public func firstResponder() -> CiscoWireframe::ViewSnapshot?
+  public func focused() -> CiscoWireframe::ViewSnapshot?
+  public func subview(for id: Swift::String) -> CiscoWireframe::ViewSnapshot?
+}
+@_hasMissingDesignatedInitializers public class BridgeItemInspector {
+  public static func isMember(classType: any Swift::AnyObject.Type, of searchName: Swift::String) -> Swift::Bool
+  @objc deinit
+}
+public class WindowSnapshot : Swift::Codable {
+  final public let id: Swift::UInt
+  final public let isKeyWindow: Swift::Bool
+  public var views: [CiscoWireframe::ViewSnapshot]?
+  public init(id: Swift::UInt, isKeyWindow: Swift::Bool, views: [CiscoWireframe::ViewSnapshot]? = nil)
+  public init(basedOn snapshot: CiscoWireframe::WindowSnapshot)
+  public func viewSnapshot(for id: Swift::String) -> CiscoWireframe::ViewSnapshot?
+  public func subview(for id: Swift::String) -> CiscoWireframe::ViewSnapshot?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::WindowSnapshot : Swift::CustomReflectable {
+  public var customMirror: Swift::Mirror {
+    get
+  }
+}
+extension CiscoWireframe::WindowSnapshot : Swift::CustomStringConvertible {
+  public var description: Swift::String {
+    get
+  }
+}
+extension CiscoWireframe::WindowSnapshot {
+  public static func empty(id: Swift::UInt?, size: CoreFoundation::CGSize, backgroundColor: CiscoWireframe::CodableColor?) -> CiscoWireframe::WindowSnapshot
+}
+public enum InterfaceStyle : Swift::String, Swift::Codable, Swift::Equatable {
+  case light
+  case dark
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+extension CiscoWireframe::InterfaceStyle {
+  public init?(for shadowFlag: CiscoWireframe::SkeletonFlagShadow?)
+}
+public class ScreenSnapshot : Swift::Codable {
+  public var metadata: CiscoWireframe::ScreenMetadata
+  public var windows: [CiscoWireframe::WindowSnapshot]?
+  public var isInteractive: Swift::Bool {
+    get
+  }
+  public init(metadata: CiscoWireframe::ScreenMetadata, windows: [CiscoWireframe::WindowSnapshot]? = nil)
+  public init(basedOn snapshot: CiscoWireframe::ScreenSnapshot)
+  public func viewSnapshot(for id: Swift::String) -> CiscoWireframe::ViewSnapshot?
+  @objc deinit
+  public func encode(to encoder: any Swift::Encoder) throws
+  required public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::ScreenSnapshot : Swift::CustomReflectable {
+  public var customMirror: Swift::Mirror {
+    get
+  }
+}
+extension CiscoWireframe::ScreenSnapshot : Swift::CustomStringConvertible {
+  public var description: Swift::String {
+    get
+  }
+}
+extension CiscoWireframe::ScreenSnapshot {
+  public var hasSensitiveViews: Swift::Bool {
+    get
+  }
+  public var hasKeyboardView: Swift::Bool {
+    get
+  }
+  public var withGlobalFrames: CiscoWireframe::ScreenSnapshot {
+    get
+  }
+  public func updatedByOffsetSensitivity(from offsetSnapshot: CiscoWireframe::ScreenSnapshot?) -> CiscoWireframe::ScreenSnapshot
+  public func updatedViewTree(from screenSnapshot: CiscoWireframe::ScreenSnapshot, using processor: (CiscoWireframe::ViewSnapshot) -> CiscoWireframe::ViewSnapshot) -> CiscoWireframe::ScreenSnapshot
+}
+@_hasMissingDesignatedInitializers public class InterfaceOrientationInspector {
+  public static func determine(from scene: CiscoCommon::PlatformWindowScene) -> CiscoCommon::InterfaceOrientation
+  @objc deinit
+}
+public struct LayerGeometry : Swift::Codable, Swift::Equatable {
+  public let frame: CoreFoundation::CGRect
+  public let bounds: CoreFoundation::CGRect
+  public let position: CoreFoundation::CGPoint
+  public let anchorPoint: CoreFoundation::CGPoint
+  public let transform: QuartzCore::CATransform3D
+  public var globalFrame: CoreFoundation::CGRect?
+  public var globalClippingFrame: CoreFoundation::CGRect?
+  public init(frame: CoreFoundation::CGRect, bounds: CoreFoundation::CGRect, position: CoreFoundation::CGPoint, anchorPoint: CoreFoundation::CGPoint, transform: QuartzCore::CATransform3D, globalFrame: CoreFoundation::CGRect? = nil)
+  public init?(defaultFor frame: CoreFoundation::CGRect)
+  public static func == (a: CiscoWireframe::LayerGeometry, b: CiscoWireframe::LayerGeometry) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::LayerGeometry {
+  public static var zero: CiscoWireframe::LayerGeometry {
+    get
+  }
+  public func with(offset: CoreFoundation::CGPoint) -> CiscoWireframe::LayerGeometry
+  public func centerScaled(by scale: CoreFoundation::CGPoint) -> CiscoWireframe::LayerGeometry
+}
+public struct ScreenMetadata : Swift::Codable {
+  public let id: Swift::UInt
+  public let isConnected: Swift::Bool
+  public let isMirrored: Swift::Bool
+  public let timeIntervalFrom: Foundation::TimeInterval
+  public var timeIntervalTo: Foundation::TimeInterval
+  public var backgroundColor: CiscoWireframe::CodableColor?
+  public var overlayColor: CiscoWireframe::CodableColor?
+  public var geometry: CiscoCommon::ScreenGeometry
+  public var recordingMask: [CiscoWireframe::MaskRegion]?
+  public var timeInMilliseconds: Swift::Double? {
+    get
+  }
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::ScreenMetadata : Swift::CustomReflectable {
+  public var customMirror: Swift::Mirror {
+    get
+  }
+}
+extension CiscoWireframe::ScreenMetadata : Swift::CustomStringConvertible {
+  public var description: Swift::String {
+    get
+  }
+}
+@objc(SLBridgeWireframeView) public class BridgeWireframeView : ObjectiveC::NSObject {
+  @objc(identifier) public var id: Swift::String
+  @objc(customIdentifier) public var customId: Swift::String?
+  @objc public var name: Swift::String?
+  @objc public var typeName: Swift::String
+  @objc public var type: CiscoWireframe::SubviewType
+  @objc public var rect: CoreFoundation::CGRect
+  @objc public var offset: CoreFoundation::CGPoint
+  @objc public var opacity: CoreFoundation::CGFloat
+  @objc public var alpha: CoreFoundation::CGFloat
+  @objc public var skeletonFlagShadow: CiscoWireframe::SkeletonFlagShadow
+  @objc(hasShadow) public var shadow: Swift::Bool
+  @objc(isFocused) public var focus: Swift::Bool
+  @objc(isSensitive) public var sensitive: Swift::Bool
+  @objc public var skeletons: [CiscoWireframe::BridgeWireframeSkeleton]?
+  @objc public var foregroundSkeletons: [CiscoWireframe::BridgeWireframeSkeleton]?
+  @objc public var subviews: [CiscoWireframe::BridgeWireframeView]?
+  public init(id: Swift::String, customId: Swift::String? = nil, name: Swift::String? = nil, typeName: Swift::String, type: CiscoWireframe::SubviewType = .undefined, rect: CoreFoundation::CGRect, offset: CoreFoundation::CGPoint = .zero, opacity: CoreFoundation::CGFloat = 1, alpha: CoreFoundation::CGFloat = 1, skeletonFlagShadow: CiscoWireframe::SkeletonFlagShadow = .light, shadow: Swift::Bool = false, focus: Swift::Bool = false, sensitive: Swift::Bool = false, skeletons: [CiscoWireframe::BridgeWireframeSkeleton]? = nil, foregroundSkeletons: [CiscoWireframe::BridgeWireframeSkeleton]? = nil, subviews: [CiscoWireframe::BridgeWireframeView]? = nil)
+  @available(swift, obsoleted: 0.1)
+  @objc convenience public init(id: Swift::String, typeName: Swift::String, rect: CoreFoundation::CGRect)
+  @objc deinit
+}
+public struct ColorsMatrix : Swift::Codable, Swift::Equatable {
+  public static var clear: CiscoWireframe::ColorsMatrix {
+    get
+  }
+  public let topLeft: CiscoWireframe::CodableColor
+  public let topRight: CiscoWireframe::CodableColor?
+  public let bottomLeft: CiscoWireframe::CodableColor?
+  public let bottomRight: CiscoWireframe::CodableColor?
+  public var representsSimpleColor: Swift::Bool {
+    get
+  }
+  public var hasUniformContent: Swift::Bool {
+    get
+  }
+  public var averageColor: CiscoWireframe::CodableColor {
+    get
+  }
+  public var argbHexColors: [[Swift::String]] {
+    get
+  }
+  public init?(for color: CiscoWireframe::CodableColor?)
+  public init?(for color: CiscoCommon::PlatformColor?)
+  public init(topLeft: CiscoWireframe::CodableColor, topRight: CiscoWireframe::CodableColor?, bottomLeft: CiscoWireframe::CodableColor?, bottomRight: CiscoWireframe::CodableColor?)
+  public init?(argbHexColors colors: [[Swift::String]])
+  public static func average(from colors: [CiscoWireframe::CodableColor?]) -> CiscoWireframe::CodableColor
+  public static func == (a: CiscoWireframe::ColorsMatrix, b: CiscoWireframe::ColorsMatrix) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::ColorsMatrix {
+  public func pixels(for size: CoreFoundation::CGSize) -> [CoreGraphics::CGImage.CiscoWireframe::PixelColorComponents]?
+}
+@objc(SLSkeletonFlagShadow) public enum SkeletonFlagShadow : Swift::Int {
+  case none
+  case light
+  case dark
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@_inheritsConvenienceInitializers @objc(SLBridgeWireframeSkeletonFlags) public class BridgeWireframeSkeletonFlags : ObjectiveC::NSObject {
+  @objc public var shadow: CiscoWireframe::SkeletonFlagShadow
+  public var hasShadow: Swift::Bool {
+    get
+  }
+  public init(shadow: CiscoWireframe::SkeletonFlagShadow = .none)
+  @available(swift, obsoleted: 0.1)
+  @objc override convenience dynamic public init()
+  @objc deinit
+}
+extension CiscoWireframe::ViewSnapshot {
+  public var withGlobalFrames: CiscoWireframe::ViewSnapshot {
+    get
+  }
+}
+public struct CodableColor : Swift::Codable, Swift::Equatable {
+  public static var clear: CiscoWireframe::CodableColor {
+    get
+  }
+  public var red: CoreFoundation::CGFloat
+  public var green: CoreFoundation::CGFloat
+  public var blue: CoreFoundation::CGFloat
+  public var alpha: CoreFoundation::CGFloat
+  public var platformColor: CiscoCommon::PlatformColor {
+    get
+  }
+  public var cgColor: CoreGraphics::CGColor? {
+    get
+  }
+  public var rgbHexString: Swift::String {
+    get
+  }
+  public var argbHexString: Swift::String {
+    get
+  }
+  public init(platformColor: CiscoCommon::PlatformColor)
+  public init(red: CoreFoundation::CGFloat, green: CoreFoundation::CGFloat, blue: CoreFoundation::CGFloat, alpha: CoreFoundation::CGFloat)
+  public init?(hexColor: Swift::String)
+  public init?(rgbHex hexColor: Swift::String, alpha: CoreFoundation::CGFloat = 1.0)
+  public init?(argbHex hexColor: Swift::String)
+  public func interpolated(between color: CiscoWireframe::CodableColor, ratio: CoreFoundation::CGFloat) -> CiscoWireframe::CodableColor
+  public static func == (a: CiscoWireframe::CodableColor, b: CiscoWireframe::CodableColor) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoWireframe::SubviewType {
+  public var viewType: CiscoWireframe::ViewType {
+    get
+  }
+  public init?(from viewType: CiscoWireframe::ViewType)
+}
+extension CiscoWireframe::ViewType.CiscoWireframe::Bridged {
+  public var subviewType: CiscoWireframe::SubviewType {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers public class InteractiveContentInspector {
+  public static func determine(onlyActiveScreen: Swift::Bool) -> Swift::Bool
+  @objc deinit
+}
+extension CiscoWireframe::MaskRegion.CiscoWireframe::Kind : Swift::Equatable {}
+extension CiscoWireframe::MaskRegion.CiscoWireframe::Kind : Swift::Hashable {}
+extension CiscoWireframe::MaskRegion.CiscoWireframe::Kind : Swift::RawRepresentable {}
+extension CiscoWireframe::SubviewType : Swift::Equatable {}
+extension CiscoWireframe::SubviewType : Swift::Hashable {}
+extension CiscoWireframe::SubviewType : Swift::RawRepresentable {}
+extension CiscoWireframe::ViewType.CiscoWireframe::Bridged : Swift::Equatable {}
+extension CiscoWireframe::ViewType.CiscoWireframe::Bridged : Swift::Hashable {}
+extension CiscoWireframe::SkeletonType : Swift::Equatable {}
+extension CiscoWireframe::SkeletonType : Swift::Hashable {}
+extension CiscoWireframe::SkeletonType : Swift::RawRepresentable {}
+extension CiscoWireframe::ApplicationState : Swift::Hashable {}
+extension CiscoWireframe::ApplicationState : Swift::RawRepresentable {}
+extension CiscoWireframe::SnapshotFidelity : Swift::Hashable {}
+extension CiscoWireframe::SnapshotPass : Swift::RawRepresentable {}
+extension CiscoWireframe::InterfaceStyle : Swift::Hashable {}
+extension CiscoWireframe::InterfaceStyle : Swift::RawRepresentable {}
+extension CiscoWireframe::SkeletonFlagShadow : Swift::Equatable {}
+extension CiscoWireframe::SkeletonFlagShadow : Swift::Hashable {}
+extension CiscoWireframe::SkeletonFlagShadow : Swift::RawRepresentable {}

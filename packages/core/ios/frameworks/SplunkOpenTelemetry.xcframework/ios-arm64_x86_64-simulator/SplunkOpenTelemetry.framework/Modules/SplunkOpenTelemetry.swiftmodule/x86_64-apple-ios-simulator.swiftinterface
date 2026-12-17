@@ -76,7 +76,7 @@ public class OTLPGlobalAttributesSpanProcessor : OpenTelemetrySdk::SpanProcessor
   @objc deinit
 }
 @_hasMissingDesignatedInitializers public class OTLPTraceProcessor : SplunkCommon::TraceProcessor {
-  required public init(with tracesEndpoint: Foundation::URL?, resources: any SplunkCommon::AgentResources, runtimeAttributes: any SplunkCommon::RuntimeAttributes, globalAttributes: @escaping () -> [Swift::String : OpenTelemetryApi::AttributeValue], debugEnabled: Swift::Bool, spanInterceptor: SplunkOpenTelemetry::SplunkSpanInterceptor?, accessToken: Swift::String? = nil, activityTracker: any SplunkCommon::ActivityTracker)
+  required public init(with tracesEndpoint: Foundation::URL?, resources: any SplunkCommon::AgentResources, runtimeAttributes: any SplunkCommon::RuntimeAttributes, globalAttributes: @escaping () -> [Swift::String : OpenTelemetryApi::AttributeValue], debugEnabled: Swift::Bool, spanInterceptor: SplunkOpenTelemetry::SplunkSpanInterceptor?, accessToken: Swift::String? = nil, activityTracker: any SplunkCommon::ActivityTracker, didIntercept: (([OpenTelemetrySdk::SpanData]) -> Swift::Void)? = nil)
   public func setEndpoint(_ newEndpoint: Foundation::URL, accessToken: Swift::String? = nil)
   public func clearEndpoint()
   @objc deinit

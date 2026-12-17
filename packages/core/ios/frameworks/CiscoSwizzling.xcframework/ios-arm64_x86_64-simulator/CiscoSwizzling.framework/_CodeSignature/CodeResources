@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		hjf9rezFIBsOZ/czCLncKpqY5DQ=
+		mTx8trSUJHyYxW4AzWOI0zoNNC4=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		ZR4ukNyPVQDLE7/3blGZ9mBi2+g=
+		dsxzk6hBNQ6p+C+TUANRZ0aF0/U=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		RFbQI+SoDa8D0MOyw2Cno6S4hvk=
+		+/ucwVqxsvSL9+jR624oSkVYBCk=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		VJOfiOBR/3+X51YiWVs9C+FawlY=
+		Vzieh3yA31tleAK2wp+WLebGVHY=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		RFbQI+SoDa8D0MOyw2Cno6S4hvk=
+		+/ucwVqxsvSL9+jR624oSkVYBCk=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ikAU5c12FNReFjFeolI2QDq4iEM=
+		AB+1Rm2iW1rR98vrYdDu5kzTO5g=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		ZR4ukNyPVQDLE7/3blGZ9mBi2+g=
+		dsxzk6hBNQ6p+C+TUANRZ0aF0/U=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		lquM/gklJ6qT4wmM43A9h9Z0Eq4=
+		8sySX7sD+R3eEiT73ef+/YSbyZM=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		LDoBFk/OXHxbi4icG4EQ94nZZ0k=
+		/z96JjLADybKFtU4fm6Jf8v/274=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		lquM/gklJ6qT4wmM43A9h9Z0Eq4=
+		8sySX7sD+R3eEiT73ef+/YSbyZM=
 		</data>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		cYwWJKPZ10qzsmIn9KZSGDO54L8=
+		n4Od1Gw8S0VXu7CKGOekpW7bLaI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -74,70 +74,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MOxqJticbYfGUUMALXYXX6yirWvgxWQSz2NcYJnj1G0=
+			wCqIw21ahnhwXB6BInCGmu2/buYT4JmKc9NDi2hsfhA=
 			</data>
 		</dict>
 		<key>Modules/CiscoSwizzling.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NxxvFW7FF+8lB9280zUKJ3xZBNjeF22fMgytiyNLzIc=
+			orNd6PWSSZxgcoBPaXxoD9/gpGx00orJFCtBEuSl83E=
 			</data>
 		</dict>
 		<key>Modules/CiscoSwizzling.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y9YVzHP2w3iPS4MHxkGErCvohgu3XO2SR6ixVHpUCUs=
+			pEPPVOswLPnrpLauOb/ROrL4fjmQEKozH2xJfxOtKm0=
 			</data>
 		</dict>
 		<key>Modules/CiscoSwizzling.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NxxvFW7FF+8lB9280zUKJ3xZBNjeF22fMgytiyNLzIc=
+			orNd6PWSSZxgcoBPaXxoD9/gpGx00orJFCtBEuSl83E=
 			</data>
 		</dict>
 		<key>Modules/CiscoSwizzling.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			y+GBRVQ+PdzOlogzqyNFRBOt3yvo/8KkA4jDnuRBwNo=
+			3QI2k8bWpY1dXNDwPI9o4z+jdqSF2xzjZPCretVYHGw=
 			</data>
 		</dict>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MOxqJticbYfGUUMALXYXX6yirWvgxWQSz2NcYJnj1G0=
+			wCqIw21ahnhwXB6BInCGmu2/buYT4JmKc9NDi2hsfhA=
 			</data>
 		</dict>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Pi94vtQFEWlfv4O9aZ1JsA77sjhGy8fG2h6+7pEzXfo=
+			outpvkxZQf/B0oD+BA1s9pbAgOhD9o7JDmbwCaXYt1s=
 			</data>
 		</dict>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vpCkwu5XXlhzMf7gaYecW2+IPfAUDgrpGChWNBNe4Tk=
+			ZcDOMJtHt60rM6ce4H5yKQflx1ENEkAfJKpkCz27ltA=
 			</data>
 		</dict>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Pi94vtQFEWlfv4O9aZ1JsA77sjhGy8fG2h6+7pEzXfo=
+			outpvkxZQf/B0oD+BA1s9pbAgOhD9o7JDmbwCaXYt1s=
 			</data>
 		</dict>
 		<key>Modules/CiscoSwizzling.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XD0ZgjNMH3Lhp0hgc4GyYsru0IDu5bQvjjQ+Rlch6J4=
+			hUtl6/c2p4isNTffB9qJf1FUIfmn7qlNsXFWmnmEbYU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

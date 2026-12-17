@@ -10,11 +10,11 @@
 		</data>
 		<key>ios-arm64/SplunkSlowFrameDetector.framework/Info.plist</key>
 		<data>
-		Kb9F0wZh4VwLnnL2YSH2C2g3grc=
+		gBKq+5awi0lVpIMZd80zcxdN6NI=
 		</data>
 		<key>ios-arm64/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		q+dCoOwIJLLjyJGqLu1MF1eZd54=
+		lRfzXWGjflpJB1Qs6roV11BB2pk=
 		</data>
 		<key>ios-arm64/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64/SplunkSlowFrameDetector.framework/SplunkSlowFrameDetector</key>
 		<data>
-		vWfDuHj6kPJzzg8zXq5ueCfc5YM=
+		jvobcrq4RfeU7FSfO2+ZNCppLkM=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -42,11 +42,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/DWARF/SplunkSlowFrameDetector</key>
 		<data>
-		9bFYnQmck76/f/MZHfBDD8r9uic=
+		bNecAsBGH0MXPdtNyw1K/NMl8og=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkSlowFrameDetector.yml</key>
 		<data>
-		I2+XSjyQGmFJdH9kbvC00vFYQYE=
+		25rO6IQAw3giEM6MIx1YSFrlBys=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
 		<data>
@@ -58,11 +58,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/Info.plist</key>
 		<data>
-		vb5iq1TxkziyD5vPgOpO4Ly7fJA=
+		jpr5zuvu21g8usTX9HEIY4xAr2k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		q+dCoOwIJLLjyJGqLu1MF1eZd54=
+		lRfzXWGjflpJB1Qs6roV11BB2pk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -78,7 +78,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		q+dCoOwIJLLjyJGqLu1MF1eZd54=
+		lRfzXWGjflpJB1Qs6roV11BB2pk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -98,11 +98,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/SplunkSlowFrameDetector</key>
 		<data>
-		5xWL/ZyIf5fE+2PPi21uHJ5U9cE=
+		AxqorPm4OdfNFUxMKiYVW+qe75g=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/_CodeSignature/CodeResources</key>
 		<data>
-		moKOeldCbvxMCQksqsTo1f18iR0=
+		bofxbyQY11Bk6CgMiMP0tX5mKks=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -110,15 +110,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/DWARF/SplunkSlowFrameDetector</key>
 		<data>
-		StOcUw0ub+LURt1eEVVGTJvm+HY=
+		poz7AFCqeX/b6CpAsnCEL7QGa3E=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkSlowFrameDetector.yml</key>
 		<data>
-		RFXzbSZc32ZDs33jHzVF7lf+ps8=
+		mw7s9PsEveoiTdVZL2DYzyUo050=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkSlowFrameDetector.yml</key>
 		<data>
-		u0HYN8g3UN37X39apK33TYyNJQY=
+		uDYYVyLEQUkG74dVK9jDwZvEemQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
 		<data>
@@ -142,14 +142,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1yl6CFkr0kzWTNA2Jwk1HlnBx9Qu2wNN+fhk8+04eCM=
+			ENZIB63mNYQaBDS+Mi9MDAKWkw76fFqzR8qtAaHvkwQ=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LR/sPjm1x+THtYv7A18QKItlOho2Q1+FPe/CLG4QW+Y=
+			VNV6S17DyLXIONgFIjgfMVbOLp1E/QgaJiTy4pnESGc=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -184,7 +184,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			J5dAoZCTLHXn5VJE7zq3UcvrKclNOpzv4iONb10LMTM=
+			fsoGhXKyFjqEUm5q+Qq62B+VvZrlZYoyc9cIXfcB/eo=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Info.plist</key>
@@ -198,14 +198,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+ftChZzEqs3j2eM7ihZ5+1J5wCLHj+aZLNK/OwmH6uw=
+			TI7CH9p2VlayH3i7xaKSpJRrGahH4uAtC+olAB30gi0=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkSlowFrameDetector.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IcnoroJD/fYWE3TUk2q8QW1veSGZoWdUMomaIv6juj8=
+			xxn0ZbyzYyry5KchpGHTBInH/tWMmBIcqHAAwmoHvDU=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
@@ -226,14 +226,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rqszDYM8m+Uybw1XFT1YSkWB2BHB5lCRk4H8N6o6iVI=
+			GR5OZQUrd+ekfgJYsMxwwta9oaZJ2SKDZSU2aXUP9wQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LR/sPjm1x+THtYv7A18QKItlOho2Q1+FPe/CLG4QW+Y=
+			VNV6S17DyLXIONgFIjgfMVbOLp1E/QgaJiTy4pnESGc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -261,7 +261,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LR/sPjm1x+THtYv7A18QKItlOho2Q1+FPe/CLG4QW+Y=
+			VNV6S17DyLXIONgFIjgfMVbOLp1E/QgaJiTy4pnESGc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/Modules/SplunkSlowFrameDetector.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -296,14 +296,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			r5lZd0j8vTARM4mO6H/BbeOMr6Mb2EpwSiQuG/BJf8g=
+			r3MyjNiPLCfclBXSdMcCFMArdV2nTOFBrbK7GE+F4v4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSlowFrameDetector.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			C9zH3EMv7RZAffHBGrJeYysDY9x8XeK+vYtaraDg+Dg=
+			XnXf/xgwraFQIGS3+MtB7UWMqvhbEa1LQm3i3HgpNxU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Info.plist</key>
@@ -317,21 +317,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NlmBMnaNArQOQm8zhre4ql2+Vq7m14knpdaFbTIxwbQ=
+			LokmZbGeq59VBGt6XiAST031T471n+f2+h28qW0vs0E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkSlowFrameDetector.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			p8m34xGDF9Cvq/QXwGe2InRnyHLv18ylGqExlWKmox0=
+			RDC2YzqfYAjsvAEJRX1KGHpr1Ti/8CHtnmxvP01Q8Bc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkSlowFrameDetector.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			afWUiRplqAgR0kNAv3ss/DrI1HQD99uVQL0S4WAD9pE=
+			KkJ55uToF3qaKwv5wo6u5bi/ERp1PQmzu53wdABLgBE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSlowFrameDetector.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>

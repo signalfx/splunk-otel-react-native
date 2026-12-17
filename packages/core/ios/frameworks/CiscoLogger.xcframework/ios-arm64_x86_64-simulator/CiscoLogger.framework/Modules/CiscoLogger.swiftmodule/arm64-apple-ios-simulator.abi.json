@@ -1711,6 +1711,7 @@
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
+              "AccessControl",
               "RawDocComment"
             ],
             "isFromExtension": true,
@@ -2064,6 +2065,7 @@
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
+              "AccessControl",
               "RawDocComment"
             ],
             "isFromExtension": true,
@@ -2334,7 +2336,8 @@
             "moduleName": "CiscoLogger",
             "declAttributes": [
               "Final",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -2384,7 +2387,8 @@
             "declAttributes": [
               "Final",
               "AccessControl",
-              "DiscardableResult"
+              "DiscardableResult",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -2481,7 +2485,8 @@
             "mangledName": "$s11CiscoLogger19DefaultLogProcessorC8poolName9subsystem12destinationsACSS_SSSayAA0D11Destination_pGtYacfc",
             "moduleName": "CiscoLogger",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           },
@@ -2726,7 +2731,8 @@
             "declAttributes": [
               "Final",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -2844,7 +2850,8 @@
             "mangledName": "$s11CiscoLogger15DefaultLogAgentC8poolName8categoryACSS_SSSgtYacfc",
             "moduleName": "CiscoLogger",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           },
@@ -2983,107 +2990,107 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/Console Log Destination\/ConsoleLogDestinationModel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/Console Log Destination\/ConsoleLogDestinationModel.swift",
       "kind": "Dictionary",
-      "offset": 262,
+      "offset": 780,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/Message Center\/LogMessageCenterModel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/Message Center\/LogMessageCenterModel.swift",
       "kind": "Dictionary",
-      "offset": 222,
+      "offset": 740,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/Message Center\/LogMessageCenterModel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/Message Center\/LogMessageCenterModel.swift",
       "kind": "Dictionary",
-      "offset": 287,
+      "offset": 805,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/Message Center\/LogMessageCenterModel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/Message Center\/LogMessageCenterModel.swift",
       "kind": "Dictionary",
-      "offset": 357,
+      "offset": 875,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/ConsoleLogDestination\/ConsoleLogDestination.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/ConsoleLogDestination\/ConsoleLogDestination.swift",
       "kind": "StringLiteral",
-      "offset": 315,
+      "offset": 833,
       "length": 9,
       "value": "\"default\""
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
       "kind": "IntegerLiteral",
-      "offset": 254,
+      "offset": 780,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
       "kind": "IntegerLiteral",
-      "offset": 353,
+      "offset": 879,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
       "kind": "IntegerLiteral",
-      "offset": 512,
+      "offset": 1038,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
       "kind": "IntegerLiteral",
-      "offset": 692,
+      "offset": 1218,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
       "kind": "IntegerLiteral",
-      "offset": 890,
+      "offset": 1416,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/LogLevel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1075,
+      "offset": 1601,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/LogVerbosity.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/LogVerbosity.swift",
       "kind": "IntegerLiteral",
-      "offset": 166,
+      "offset": 684,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/LogVerbosity.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/LogVerbosity.swift",
       "kind": "IntegerLiteral",
-      "offset": 236,
+      "offset": 754,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/Model\/LogVerbosity.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/Model\/LogVerbosity.swift",
       "kind": "IntegerLiteral",
-      "offset": 368,
+      "offset": 886,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoLogger\/Sources\/DefaultLogAgent\/DefaultLogAgent.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoLogger\/Sources\/DefaultLogAgent\/DefaultLogAgent.swift",
       "kind": "BooleanLiteral",
-      "offset": 1276,
+      "offset": 2791,
       "length": 5,
       "value": "false"
     }

@@ -1,0 +1,2228 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "CiscoVideoEncoder",
+    "printedName": "CiscoVideoEncoder",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VideoFrame",
+        "printedName": "VideoFrame",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "image",
+            "printedName": "image",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGImage",
+                "printedName": "CoreGraphics.CGImage",
+                "usr": "c:@T@CGImageRef"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B5FrameC5imageSo10CGImageRefavp",
+            "mangledName": "$s17CiscoVideoEncoder0B5FrameC5imageSo10CGImageRefavp",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGImage",
+                    "printedName": "CoreGraphics.CGImage",
+                    "usr": "c:@T@CGImageRef"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B5FrameC5imageSo10CGImageRefavg",
+                "mangledName": "$s17CiscoVideoEncoder0B5FrameC5imageSo10CGImageRefavg",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "geometry",
+            "printedName": "geometry",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B5FrameC8geometry0A6Common14ScreenGeometryVvp",
+            "mangledName": "$s17CiscoVideoEncoder0B5FrameC8geometry0A6Common14ScreenGeometryVvp",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ScreenGeometry",
+                    "printedName": "CiscoCommon.ScreenGeometry",
+                    "usr": "s:11CiscoCommon14ScreenGeometryV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B5FrameC8geometry0A6Common14ScreenGeometryVvg",
+                "mangledName": "$s17CiscoVideoEncoder0B5FrameC8geometry0A6Common14ScreenGeometryVvg",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(image:geometry:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VideoFrame",
+                "printedName": "CiscoVideoEncoder.VideoFrame",
+                "usr": "s:17CiscoVideoEncoder0B5FrameC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGImage",
+                "printedName": "CoreGraphics.CGImage",
+                "usr": "c:@T@CGImageRef"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17CiscoVideoEncoder0B5FrameC5image8geometryACSo10CGImageRefa_0A6Common14ScreenGeometryVtcfc",
+            "mangledName": "$s17CiscoVideoEncoder0B5FrameC5image8geometryACSo10CGImageRefa_0A6Common14ScreenGeometryVtcfc",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "isApplicable",
+            "printedName": "isApplicable(with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoVideoEncoder0B5FrameC12isApplicable4withSb0A6Common14ScreenGeometryV_tF",
+            "mangledName": "$s17CiscoVideoEncoder0B5FrameC12isApplicable4withSb0A6Common14ScreenGeometryV_tF",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "debugDescription",
+            "printedName": "debugDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B5FrameC16debugDescriptionSSvp",
+            "mangledName": "$s17CiscoVideoEncoder0B5FrameC16debugDescriptionSSvp",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B5FrameC16debugDescriptionSSvg",
+                "mangledName": "$s17CiscoVideoEncoder0B5FrameC16debugDescriptionSSvg",
+                "moduleName": "CiscoVideoEncoder",
+                "declAttributes": [
+                  "Final"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:17CiscoVideoEncoder0B5FrameC",
+        "mangledName": "$s17CiscoVideoEncoder0B5FrameC",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FramePosition",
+        "printedName": "FramePosition",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "particular",
+            "printedName": "particular",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoVideoEncoder.FramePosition.Type) -> (CoreMedia.CMTime) -> CiscoVideoEncoder.FramePosition",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(CoreMedia.CMTime) -> CiscoVideoEncoder.FramePosition",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FramePosition",
+                        "printedName": "CiscoVideoEncoder.FramePosition",
+                        "usr": "s:17CiscoVideoEncoder13FramePositionO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CMTime",
+                        "printedName": "CoreMedia.CMTime",
+                        "usr": "c:@SA@CMTime"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoVideoEncoder.FramePosition.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FramePosition",
+                        "printedName": "CiscoVideoEncoder.FramePosition",
+                        "usr": "s:17CiscoVideoEncoder13FramePositionO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17CiscoVideoEncoder13FramePositionO10particularyACSo6CMTimeacACmF",
+            "mangledName": "$s17CiscoVideoEncoder13FramePositionO10particularyACSo6CMTimeacACmF",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "opening",
+            "printedName": "opening",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoVideoEncoder.FramePosition.Type) -> CiscoVideoEncoder.FramePosition",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FramePosition",
+                    "printedName": "CiscoVideoEncoder.FramePosition",
+                    "usr": "s:17CiscoVideoEncoder13FramePositionO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoVideoEncoder.FramePosition.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FramePosition",
+                        "printedName": "CiscoVideoEncoder.FramePosition",
+                        "usr": "s:17CiscoVideoEncoder13FramePositionO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17CiscoVideoEncoder13FramePositionO7openingyA2CmF",
+            "mangledName": "$s17CiscoVideoEncoder13FramePositionO7openingyA2CmF",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "closing",
+            "printedName": "closing",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoVideoEncoder.FramePosition.Type) -> (CoreMedia.CMTime) -> CiscoVideoEncoder.FramePosition",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(CoreMedia.CMTime) -> CiscoVideoEncoder.FramePosition",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FramePosition",
+                        "printedName": "CiscoVideoEncoder.FramePosition",
+                        "usr": "s:17CiscoVideoEncoder13FramePositionO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CMTime",
+                        "printedName": "CoreMedia.CMTime",
+                        "usr": "c:@SA@CMTime"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoVideoEncoder.FramePosition.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FramePosition",
+                        "printedName": "CiscoVideoEncoder.FramePosition",
+                        "usr": "s:17CiscoVideoEncoder13FramePositionO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17CiscoVideoEncoder13FramePositionO7closingyACSo6CMTimeacACmF",
+            "mangledName": "$s17CiscoVideoEncoder13FramePositionO7closingyACSo6CMTimeacACmF",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:17CiscoVideoEncoder13FramePositionO",
+        "mangledName": "$s17CiscoVideoEncoder13FramePositionO",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AddImageOperation",
+        "printedName": "AddImageOperation",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(context:record:image:position:isRepeatedKeyframe:cacheToDisk:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AddImageOperation",
+                "printedName": "CiscoVideoEncoder.AddImageOperation",
+                "usr": "c:@M@CiscoVideoEncoder@objc(cs)AddImageOperation"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VideoEncodingContext",
+                "printedName": "any CiscoVideoEncoder.VideoEncodingContext",
+                "usr": "s:17CiscoVideoEncoder0B15EncodingContextP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VideoRecord",
+                "printedName": "any CiscoVideoEncoder.VideoRecord",
+                "usr": "s:17CiscoVideoEncoder0B6RecordP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGImage",
+                "printedName": "CoreGraphics.CGImage",
+                "usr": "c:@T@CGImageRef"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FramePosition",
+                "printedName": "CiscoVideoEncoder.FramePosition",
+                "usr": "s:17CiscoVideoEncoder13FramePositionO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17CiscoVideoEncoder17AddImageOperationC7context6record5image8position18isRepeatedKeyframe11cacheToDiskAcA0B15EncodingContext_p_AA0B6Record_pSo10CGImageRefaAA13FramePositionOS2btcfc",
+            "mangledName": "$s17CiscoVideoEncoder17AddImageOperationC7context6record5image8position18isRepeatedKeyframe11cacheToDiskAcA0B15EncodingContext_p_AA0B6Record_pSo10CGImageRefaAA13FramePositionOS2btcfc",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "perform",
+            "printedName": "perform()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoVideoEncoder17AddImageOperationC7performyyF",
+            "mangledName": "$s17CiscoVideoEncoder17AddImageOperationC7performyyF",
+            "moduleName": "CiscoVideoEncoder",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AddImageOperation",
+                "printedName": "CiscoVideoEncoder.AddImageOperation",
+                "usr": "c:@M@CiscoVideoEncoder@objc(cs)AddImageOperation"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@CiscoVideoEncoder@objc(cs)AddImageOperation(im)init",
+            "mangledName": "$s17CiscoVideoEncoder17AddImageOperationCACycfc",
+            "moduleName": "CiscoVideoEncoder",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@CiscoVideoEncoder@objc(cs)AddImageOperation",
+        "mangledName": "$s17CiscoVideoEncoder17AddImageOperationC",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:@M@CiscoCommon@objc(cs)BaseOperation",
+        "superclassNames": [
+          "CiscoCommon.BaseOperation",
+          "Foundation.Operation",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoDiskStorage",
+        "printedName": "CiscoDiskStorage",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VideoRecord",
+        "printedName": "VideoRecord",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "id",
+            "printedName": "id",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B6RecordP2idSSvp",
+            "mangledName": "$s17CiscoVideoEncoder0B6RecordP2idSSvp",
+            "moduleName": "CiscoVideoEncoder",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6RecordP2idSSvg",
+                "mangledName": "$s17CiscoVideoEncoder0B6RecordP2idSSvg",
+                "moduleName": "CiscoVideoEncoder",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoVideoEncoder.VideoRecord>",
+                "sugared_genericSig": "<Self where Self : CiscoVideoEncoder.VideoRecord>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "cache",
+            "printedName": "cache(screenshot:at:to:on:logger:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGImage",
+                "printedName": "CoreGraphics.CGImage",
+                "usr": "c:@T@CGImageRef"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DiskStorage",
+                "printedName": "any CiscoDiskStorage.DiskStorage",
+                "usr": "s:16CiscoDiskStorage0bC0P"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DispatchQueue",
+                "printedName": "Dispatch.DispatchQueue",
+                "usr": "c:objc(cs)OS_dispatch_queue"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoVideoEncoder0B6RecordP5cache10screenshot2at2to2on6loggerySo10CGImageRefa_Si0A11DiskStorage0mN0_pSo17OS_dispatch_queueCypSgtF",
+            "mangledName": "$s17CiscoVideoEncoder0B6RecordP5cache10screenshot2at2to2on6loggerySo10CGImageRefa_Si0A11DiskStorage0mN0_pSo17OS_dispatch_queueCypSgtF",
+            "moduleName": "CiscoVideoEncoder",
+            "genericSig": "<τ_0_0 where τ_0_0 : CiscoVideoEncoder.VideoRecord>",
+            "sugared_genericSig": "<Self where Self : CiscoVideoEncoder.VideoRecord>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "cache",
+            "printedName": "cache(lastKeyframeTime:to:on:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DiskStorage",
+                "printedName": "any CiscoDiskStorage.DiskStorage",
+                "usr": "s:16CiscoDiskStorage0bC0P"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DispatchQueue",
+                "printedName": "Dispatch.DispatchQueue",
+                "usr": "c:objc(cs)OS_dispatch_queue"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoVideoEncoder0B6RecordP5cache16lastKeyframeTime2to2onySi_0A11DiskStorage0kL0_pSo17OS_dispatch_queueCtF",
+            "mangledName": "$s17CiscoVideoEncoder0B6RecordP5cache16lastKeyframeTime2to2onySi_0A11DiskStorage0kL0_pSo17OS_dispatch_queueCtF",
+            "moduleName": "CiscoVideoEncoder",
+            "genericSig": "<τ_0_0 where τ_0_0 : CiscoVideoEncoder.VideoRecord>",
+            "sugared_genericSig": "<Self where Self : CiscoVideoEncoder.VideoRecord>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "videoUrl",
+            "printedName": "videoUrl(using:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DiskStorage",
+                "printedName": "any CiscoDiskStorage.DiskStorage",
+                "usr": "s:16CiscoDiskStorage0bC0P"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoVideoEncoder0B6RecordP8videoUrl5using10Foundation3URLVSg0A11DiskStorage0jK0_p_tF",
+            "mangledName": "$s17CiscoVideoEncoder0B6RecordP8videoUrl5using10Foundation3URLVSg0A11DiskStorage0jK0_p_tF",
+            "moduleName": "CiscoVideoEncoder",
+            "genericSig": "<τ_0_0 where τ_0_0 : CiscoVideoEncoder.VideoRecord>",
+            "sugared_genericSig": "<Self where Self : CiscoVideoEncoder.VideoRecord>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:17CiscoVideoEncoder0B6RecordP",
+        "mangledName": "$s17CiscoVideoEncoder0B6RecordP",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoDiskStorage",
+        "printedName": "CiscoDiskStorage",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoLogger",
+        "printedName": "CiscoLogger",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VideoEncodingContext",
+        "printedName": "VideoEncodingContext",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "videoLogAgent",
+            "printedName": "videoLogAgent",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LogAgent",
+                "printedName": "any CiscoLogger.LogAgent",
+                "usr": "s:11CiscoLogger8LogAgentP"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B15EncodingContextP13videoLogAgent0A6Logger0gH0_pvp",
+            "mangledName": "$s17CiscoVideoEncoder0B15EncodingContextP13videoLogAgent0A6Logger0gH0_pvp",
+            "moduleName": "CiscoVideoEncoder",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LogAgent",
+                    "printedName": "any CiscoLogger.LogAgent",
+                    "usr": "s:11CiscoLogger8LogAgentP"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B15EncodingContextP13videoLogAgent0A6Logger0gH0_pvg",
+                "mangledName": "$s17CiscoVideoEncoder0B15EncodingContextP13videoLogAgent0A6Logger0gH0_pvg",
+                "moduleName": "CiscoVideoEncoder",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoVideoEncoder.VideoEncodingContext>",
+                "sugared_genericSig": "<Self where Self : CiscoVideoEncoder.VideoEncodingContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "videoCaches",
+            "printedName": "videoCaches",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VideoCaches",
+                "printedName": "CiscoVideoEncoder.VideoCaches",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B15EncodingContextP11videoCachesAA0bG0Cvp",
+            "mangledName": "$s17CiscoVideoEncoder0B15EncodingContextP11videoCachesAA0bG0Cvp",
+            "moduleName": "CiscoVideoEncoder",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VideoCaches",
+                    "printedName": "CiscoVideoEncoder.VideoCaches",
+                    "usr": "s:17CiscoVideoEncoder0B6CachesC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B15EncodingContextP11videoCachesAA0bG0Cvg",
+                "mangledName": "$s17CiscoVideoEncoder0B15EncodingContextP11videoCachesAA0bG0Cvg",
+                "moduleName": "CiscoVideoEncoder",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoVideoEncoder.VideoEncodingContext>",
+                "sugared_genericSig": "<Self where Self : CiscoVideoEncoder.VideoEncodingContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "diskCache",
+            "printedName": "diskCache",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DiskStorage",
+                "printedName": "any CiscoDiskStorage.DiskStorage",
+                "usr": "s:16CiscoDiskStorage0bC0P"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B15EncodingContextP9diskCache0A11DiskStorage0hI0_pvp",
+            "mangledName": "$s17CiscoVideoEncoder0B15EncodingContextP9diskCache0A11DiskStorage0hI0_pvp",
+            "moduleName": "CiscoVideoEncoder",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DiskStorage",
+                    "printedName": "any CiscoDiskStorage.DiskStorage",
+                    "usr": "s:16CiscoDiskStorage0bC0P"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B15EncodingContextP9diskCache0A11DiskStorage0hI0_pvg",
+                "mangledName": "$s17CiscoVideoEncoder0B15EncodingContextP9diskCache0A11DiskStorage0hI0_pvg",
+                "moduleName": "CiscoVideoEncoder",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoVideoEncoder.VideoEncodingContext>",
+                "sugared_genericSig": "<Self where Self : CiscoVideoEncoder.VideoEncodingContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "recordCacheQueue",
+            "printedName": "recordCacheQueue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DispatchQueue",
+                "printedName": "Dispatch.DispatchQueue",
+                "usr": "c:objc(cs)OS_dispatch_queue"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B15EncodingContextP16recordCacheQueueSo17OS_dispatch_queueCvp",
+            "mangledName": "$s17CiscoVideoEncoder0B15EncodingContextP16recordCacheQueueSo17OS_dispatch_queueCvp",
+            "moduleName": "CiscoVideoEncoder",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DispatchQueue",
+                    "printedName": "Dispatch.DispatchQueue",
+                    "usr": "c:objc(cs)OS_dispatch_queue"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B15EncodingContextP16recordCacheQueueSo17OS_dispatch_queueCvg",
+                "mangledName": "$s17CiscoVideoEncoder0B15EncodingContextP16recordCacheQueueSo17OS_dispatch_queueCvg",
+                "moduleName": "CiscoVideoEncoder",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoVideoEncoder.VideoEncodingContext>",
+                "sugared_genericSig": "<Self where Self : CiscoVideoEncoder.VideoEncodingContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:17CiscoVideoEncoder0B15EncodingContextP",
+        "mangledName": "$s17CiscoVideoEncoder0B15EncodingContextP",
+        "moduleName": "CiscoVideoEncoder",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VideoCaches",
+        "printedName": "VideoCaches",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "writers",
+            "printedName": "writers",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SynchronizedDictionary",
+                "printedName": "CiscoCommon.SynchronizedDictionary<Swift.String, (writer: AVFoundation.AVAssetWriter, adaptor: AVFoundation.AVAssetWriterInputPixelBufferAdaptor)>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(writer: AVFoundation.AVAssetWriter, adaptor: AVFoundation.AVAssetWriterInputPixelBufferAdaptor)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AVAssetWriter",
+                        "printedName": "AVFoundation.AVAssetWriter",
+                        "usr": "c:objc(cs)AVAssetWriter"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AVAssetWriterInputPixelBufferAdaptor",
+                        "printedName": "AVFoundation.AVAssetWriterInputPixelBufferAdaptor",
+                        "usr": "c:objc(cs)AVAssetWriterInputPixelBufferAdaptor"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B6CachesC7writers0A6Common22SynchronizedDictionaryCySSSo13AVAssetWriterC6writer_So0iJ23InputPixelBufferAdaptorC7adaptortGvp",
+            "mangledName": "$s17CiscoVideoEncoder0B6CachesC7writers0A6Common22SynchronizedDictionaryCySSSo13AVAssetWriterC6writer_So0iJ23InputPixelBufferAdaptorC7adaptortGvp",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SynchronizedDictionary",
+                    "printedName": "CiscoCommon.SynchronizedDictionary<Swift.String, (writer: AVFoundation.AVAssetWriter, adaptor: AVFoundation.AVAssetWriterInputPixelBufferAdaptor)>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(writer: AVFoundation.AVAssetWriter, adaptor: AVFoundation.AVAssetWriterInputPixelBufferAdaptor)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AVAssetWriter",
+                            "printedName": "AVFoundation.AVAssetWriter",
+                            "usr": "c:objc(cs)AVAssetWriter"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AVAssetWriterInputPixelBufferAdaptor",
+                            "printedName": "AVFoundation.AVAssetWriterInputPixelBufferAdaptor",
+                            "usr": "c:objc(cs)AVAssetWriterInputPixelBufferAdaptor"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC7writers0A6Common22SynchronizedDictionaryCySSSo13AVAssetWriterC6writer_So0iJ23InputPixelBufferAdaptorC7adaptortGvg",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC7writers0A6Common22SynchronizedDictionaryCySSSo13AVAssetWriterC6writer_So0iJ23InputPixelBufferAdaptorC7adaptortGvg",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SynchronizedDictionary",
+                    "printedName": "CiscoCommon.SynchronizedDictionary<Swift.String, (writer: AVFoundation.AVAssetWriter, adaptor: AVFoundation.AVAssetWriterInputPixelBufferAdaptor)>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(writer: AVFoundation.AVAssetWriter, adaptor: AVFoundation.AVAssetWriterInputPixelBufferAdaptor)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AVAssetWriter",
+                            "printedName": "AVFoundation.AVAssetWriter",
+                            "usr": "c:objc(cs)AVAssetWriter"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AVAssetWriterInputPixelBufferAdaptor",
+                            "printedName": "AVFoundation.AVAssetWriterInputPixelBufferAdaptor",
+                            "usr": "c:objc(cs)AVAssetWriterInputPixelBufferAdaptor"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC7writers0A6Common22SynchronizedDictionaryCySSSo13AVAssetWriterC6writer_So0iJ23InputPixelBufferAdaptorC7adaptortGvs",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC7writers0A6Common22SynchronizedDictionaryCySSSo13AVAssetWriterC6writer_So0iJ23InputPixelBufferAdaptorC7adaptortGvs",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC7writers0A6Common22SynchronizedDictionaryCySSSo13AVAssetWriterC6writer_So0iJ23InputPixelBufferAdaptorC7adaptortGvM",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC7writers0A6Common22SynchronizedDictionaryCySSSo13AVAssetWriterC6writer_So0iJ23InputPixelBufferAdaptorC7adaptortGvM",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "framesCounter",
+            "printedName": "framesCounter",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SynchronizedDictionary",
+                "printedName": "CiscoCommon.SynchronizedDictionary<Swift.String, Swift.Int>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B6CachesC13framesCounter0A6Common22SynchronizedDictionaryCySSSiGvp",
+            "mangledName": "$s17CiscoVideoEncoder0B6CachesC13framesCounter0A6Common22SynchronizedDictionaryCySSSiGvp",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SynchronizedDictionary",
+                    "printedName": "CiscoCommon.SynchronizedDictionary<Swift.String, Swift.Int>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC13framesCounter0A6Common22SynchronizedDictionaryCySSSiGvg",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC13framesCounter0A6Common22SynchronizedDictionaryCySSSiGvg",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SynchronizedDictionary",
+                    "printedName": "CiscoCommon.SynchronizedDictionary<Swift.String, Swift.Int>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC13framesCounter0A6Common22SynchronizedDictionaryCySSSiGvs",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC13framesCounter0A6Common22SynchronizedDictionaryCySSSiGvs",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC13framesCounter0A6Common22SynchronizedDictionaryCySSSiGvM",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC13framesCounter0A6Common22SynchronizedDictionaryCySSSiGvM",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "lastFrames",
+            "printedName": "lastFrames",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SynchronizedDictionary",
+                "printedName": "CiscoCommon.SynchronizedDictionary<Swift.String, CoreMedia.CMTime>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CMTime",
+                    "printedName": "CoreMedia.CMTime",
+                    "usr": "c:@SA@CMTime"
+                  }
+                ],
+                "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B6CachesC10lastFrames0A6Common22SynchronizedDictionaryCySSSo6CMTimeaGvp",
+            "mangledName": "$s17CiscoVideoEncoder0B6CachesC10lastFrames0A6Common22SynchronizedDictionaryCySSSo6CMTimeaGvp",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SynchronizedDictionary",
+                    "printedName": "CiscoCommon.SynchronizedDictionary<Swift.String, CoreMedia.CMTime>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CMTime",
+                        "printedName": "CoreMedia.CMTime",
+                        "usr": "c:@SA@CMTime"
+                      }
+                    ],
+                    "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC10lastFrames0A6Common22SynchronizedDictionaryCySSSo6CMTimeaGvg",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC10lastFrames0A6Common22SynchronizedDictionaryCySSSo6CMTimeaGvg",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SynchronizedDictionary",
+                    "printedName": "CiscoCommon.SynchronizedDictionary<Swift.String, CoreMedia.CMTime>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CMTime",
+                        "printedName": "CoreMedia.CMTime",
+                        "usr": "c:@SA@CMTime"
+                      }
+                    ],
+                    "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC10lastFrames0A6Common22SynchronizedDictionaryCySSSo6CMTimeaGvs",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC10lastFrames0A6Common22SynchronizedDictionaryCySSSo6CMTimeaGvs",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC10lastFrames0A6Common22SynchronizedDictionaryCySSSo6CMTimeaGvM",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC10lastFrames0A6Common22SynchronizedDictionaryCySSSo6CMTimeaGvM",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "lastFrame",
+            "printedName": "lastFrame",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CiscoVideoEncoder.VideoFrame?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VideoFrame",
+                    "printedName": "CiscoVideoEncoder.VideoFrame",
+                    "usr": "s:17CiscoVideoEncoder0B5FrameC"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder0B6CachesC9lastFrameAA0bF0CSgvp",
+            "mangledName": "$s17CiscoVideoEncoder0B6CachesC9lastFrameAA0bF0CSgvp",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CiscoVideoEncoder.VideoFrame?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VideoFrame",
+                        "printedName": "CiscoVideoEncoder.VideoFrame",
+                        "usr": "s:17CiscoVideoEncoder0B5FrameC"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC9lastFrameAA0bF0CSgvg",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC9lastFrameAA0bF0CSgvg",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CiscoVideoEncoder.VideoFrame?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VideoFrame",
+                        "printedName": "CiscoVideoEncoder.VideoFrame",
+                        "usr": "s:17CiscoVideoEncoder0B5FrameC"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC9lastFrameAA0bF0CSgvs",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC9lastFrameAA0bF0CSgvs",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC9lastFrameAA0bF0CSgvM",
+                "mangledName": "$s17CiscoVideoEncoder0B6CachesC9lastFrameAA0bF0CSgvM",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VideoCaches",
+                "printedName": "CiscoVideoEncoder.VideoCaches",
+                "usr": "s:17CiscoVideoEncoder0B6CachesC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17CiscoVideoEncoder0B6CachesCACycfc",
+            "mangledName": "$s17CiscoVideoEncoder0B6CachesCACycfc",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "clean",
+            "printedName": "clean(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoVideoEncoder0B6CachesC5clean3forySS_tF",
+            "mangledName": "$s17CiscoVideoEncoder0B6CachesC5clean3forySS_tF",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:17CiscoVideoEncoder0B6CachesC",
+        "mangledName": "$s17CiscoVideoEncoder0B6CachesC",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoLogger",
+        "printedName": "CiscoLogger",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "CiscoVideoEncoder"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CloseRecordVideoOperation",
+        "printedName": "CloseRecordVideoOperation",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "success",
+            "printedName": "success",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoVideoEncoder011CloseRecordB9OperationC7successSbvp",
+            "mangledName": "$s17CiscoVideoEncoder011CloseRecordB9OperationC7successSbvp",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder011CloseRecordB9OperationC7successSbvg",
+                "mangledName": "$s17CiscoVideoEncoder011CloseRecordB9OperationC7successSbvg",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder011CloseRecordB9OperationC7successSbvs",
+                "mangledName": "$s17CiscoVideoEncoder011CloseRecordB9OperationC7successSbvs",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoVideoEncoder011CloseRecordB9OperationC7successSbvM",
+                "mangledName": "$s17CiscoVideoEncoder011CloseRecordB9OperationC7successSbvM",
+                "moduleName": "CiscoVideoEncoder",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(context:for:at:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CloseRecordVideoOperation",
+                "printedName": "CiscoVideoEncoder.CloseRecordVideoOperation",
+                "usr": "c:@M@CiscoVideoEncoder@objc(cs)CloseRecordVideoOperation"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VideoEncodingContext",
+                "printedName": "any CiscoVideoEncoder.VideoEncodingContext",
+                "usr": "s:17CiscoVideoEncoder0B15EncodingContextP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CMTime",
+                "printedName": "CoreMedia.CMTime",
+                "usr": "c:@SA@CMTime"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17CiscoVideoEncoder011CloseRecordB9OperationC7context3for2atAcA0B15EncodingContext_p_SSSo6CMTimeatcfc",
+            "mangledName": "$s17CiscoVideoEncoder011CloseRecordB9OperationC7context3for2atAcA0B15EncodingContext_p_SSSo6CMTimeatcfc",
+            "moduleName": "CiscoVideoEncoder",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "perform",
+            "printedName": "perform()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoVideoEncoder011CloseRecordB9OperationC7performyyKF",
+            "mangledName": "$s17CiscoVideoEncoder011CloseRecordB9OperationC7performyyKF",
+            "moduleName": "CiscoVideoEncoder",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CloseRecordVideoOperation",
+                "printedName": "CiscoVideoEncoder.CloseRecordVideoOperation",
+                "usr": "c:@M@CiscoVideoEncoder@objc(cs)CloseRecordVideoOperation"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@CiscoVideoEncoder@objc(cs)CloseRecordVideoOperation(im)init",
+            "mangledName": "$s17CiscoVideoEncoder011CloseRecordB9OperationCACycfc",
+            "moduleName": "CiscoVideoEncoder",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@CiscoVideoEncoder@objc(cs)CloseRecordVideoOperation",
+        "mangledName": "$s17CiscoVideoEncoder011CloseRecordB9OperationC",
+        "moduleName": "CiscoVideoEncoder",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:@M@CiscoCommon@objc(cs)BaseOperation",
+        "superclassNames": [
+          "CiscoCommon.BaseOperation",
+          "Foundation.Operation",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoVideoEncoder\/Sources\/Operations\/AddImageOperation.swift",
+      "kind": "StringLiteral",
+      "offset": 1773,
+      "length": 49,
+      "value": "\"com.smartlook.sdk.add-image-operation.semaphore\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoVideoEncoder\/Sources\/Operations\/AddImageOperation.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2731,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoVideoEncoder\/Sources\/Model\/VideoCaches.swift",
+      "kind": "StringLiteral",
+      "offset": 2051,
+      "length": 14,
+      "value": "\"videoWriters\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoVideoEncoder\/Sources\/Model\/VideoCaches.swift",
+      "kind": "StringLiteral",
+      "offset": 2254,
+      "length": 15,
+      "value": "\"frameCounters\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoVideoEncoder\/Sources\/Model\/VideoCaches.swift",
+      "kind": "StringLiteral",
+      "offset": 2497,
+      "length": 18,
+      "value": "\"recordLastFrames\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoVideoEncoder\/Sources\/Operations\/CloseRecordVideoOperation.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1176,
+      "length": 5,
+      "value": "false"
+    }
+  ]
+}

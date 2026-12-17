@@ -1,0 +1,380 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CiscoDataExporter
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import CiscoCommon
+import CiscoInteractions
+import CiscoWireframe
+import CoreGraphics
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+final public class SessionReplayRecordExporter {
+  required public init?(with uploadData: CiscoDataExporter::RecordUploadData)
+  final public func export() throws -> Foundation::Data
+  @objc deinit
+}
+public struct KeyboardInteractionPayload : Swift::Codable {
+  public let rect: CiscoDataExporter::NullableValue<CiscoDataExporter::KeyboardRectPayload?>
+  public init?(from interaction: CiscoInteractions::KeyboardInteraction?)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct KeyboardRectPayload : Swift::Codable {
+  public let x: Swift::Int
+  public let y: Swift::Int
+  public let width: Swift::Int
+  public let height: Swift::Int
+  public init?(from rect: CiscoInteractions::KeyboardRect?)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct IntegralDimension : Swift::Codable {
+  public let w: Swift::Int
+  public let h: Swift::Int
+  public init(w: Swift::Int, h: Swift::Int)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct RecordUploadPayload {
+  public let mimeBoundary: Swift::String
+  public var data: Foundation::Data
+  public init(mimeBoundary: Swift::String, data: Foundation::Data)
+}
+public struct SubviewPayload : Swift::Codable {
+  public let id: Swift::String
+  public let name: Swift::String?
+  public let rect: CiscoDataExporter::IntegralRect
+  public let offset: CiscoDataExporter::IntegralPoint?
+  public let alpha: Foundation::Decimal?
+  public let type: CiscoWireframe::SubviewType?
+  public let typeName: Swift::String
+  public let focus: Swift::Bool?
+  public let skeletons: [CiscoDataExporter::SkeletonPayload]?
+  public var subviews: [CiscoDataExporter::SubviewPayload]
+  public init?(with viewSnapshot: CiscoWireframe::ViewSnapshot, clipFrame: CoreFoundation::CGRect? = nil)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct PinchInteractionPayload : Swift::Codable {
+  public let targetElementId: Swift::String?
+  public let pointerIds: [Swift::Int]
+  public let focusX: Swift::Int
+  public let focusY: Swift::Int
+  public let distance: Swift::Int
+  public let isLast: Swift::Bool
+  public init?(from interaction: CiscoInteractions::PinchInteraction?, customId: Swift::String? = nil)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct ScenePayload : Swift::Codable {
+  public let id: Swift::String
+  public var time: Swift::Int
+  public let type: CiscoDataExporter::ScenePayload.CiscoDataExporter::SceneType
+  public let rect: CiscoDataExporter::IntegralRect
+  public let orientation: CiscoDataExporter::ScenePayload.CiscoDataExporter::Orientation?
+  public var windows: [CiscoDataExporter::WindowPayload]
+  public init?(with screenSnapshot: CiscoWireframe::ScreenSnapshot, referenceDate: Foundation::Date)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoDataExporter::ScenePayload {
+  public enum SceneType : Swift::Int, Swift::Codable {
+    case device
+    case mirrored
+    case connected
+    public init?(rawValue: Swift::Int)
+    public typealias RawValue = Swift::Int
+    public var rawValue: Swift::Int {
+      get
+    }
+  }
+  public enum Orientation : Swift::Int, Swift::Codable {
+    case portrait
+    case portraitReversed
+    case landscape
+    case landscapeReversed
+    public init(from orientation: CiscoCommon::InterfaceOrientation)
+    public init?(rawValue: Swift::Int)
+    public typealias RawValue = Swift::Int
+    public var rawValue: Swift::Int {
+      get
+    }
+  }
+}
+final public class RecordUploadData {
+  final public let mimeBoundary: Swift::String
+  final public let recordPayload: CiscoDataExporter::RecordPayload
+  final public let eventsPayload: CiscoDataExporter::EventsPayload
+  final public let wireframesPayload: CiscoDataExporter::WireframesPayload?
+  final public let videoDataUrl: Foundation::URL?
+  public init(mimeBoundary: Swift::String, recordPayload: CiscoDataExporter::RecordPayload, eventsPayload: CiscoDataExporter::EventsPayload, wireframesPayload: CiscoDataExporter::WireframesPayload?, videoDataUrl: Foundation::URL?)
+  @objc deinit
+}
+public struct FlagsPayload : Swift::Codable, Swift::Equatable {
+  public var shadow: Swift::String?
+  public var isEmpty: Swift::Bool {
+    get
+  }
+  public init(shadow: Swift::String? = nil)
+  public static func == (a: CiscoDataExporter::FlagsPayload, b: CiscoDataExporter::FlagsPayload) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct RecordPayload : Swift::Codable {
+  public let id: Swift::String
+  public let timeStart: Swift::String
+  public let timeClose: Swift::String
+  public let deviceWidth: Swift::Int?
+  public let deviceHeight: Swift::Int?
+  public init?(with source: some ExportDataSource)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct EventsPayload : Swift::Encodable {
+  public let schemeVersion: Swift::String
+  public var interactions: [CiscoDataExporter::InteractionPayload]?
+  public init(interactions: [CiscoDataExporter::InteractionPayload]? = nil)
+  public func encode(to encoder: any Swift::Encoder) throws
+}
+public struct BaseInteractionPayload : Swift::Codable {
+  public let targetElementId: Swift::String?
+  public let pointerIds: [Swift::Int]
+  public init?(from interaction: CiscoInteractions::BaseInteraction?, customId: Swift::String? = nil)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct NullableValue<T> : Swift::Codable where T : Swift::Decodable, T : Swift::Encodable {
+  public var value: T?
+  public init(value: T?)
+  public init(from decoder: any Swift::Decoder) throws
+  public func encode(to encoder: any Swift::Encoder) throws
+}
+extension CiscoDataExporter::NullableValue : Swift::CustomReflectable {
+  public var customMirror: Swift::Mirror {
+    get
+  }
+}
+public struct InteractionPayload : Swift::Codable {
+  public let id: Swift::String
+  public var time: Swift::Int
+  public let type: Swift::String
+  public let pointer: CiscoDataExporter::InteractionPointerPayload?
+  public let gestureTap: CiscoDataExporter::BaseInteractionPayload?
+  public let gestureLongPress: CiscoDataExporter::BaseInteractionPayload?
+  public let gestureDoubleTap: CiscoDataExporter::BaseInteractionPayload?
+  public let gestureRageTap: CiscoDataExporter::BaseInteractionPayload?
+  public let gestureSwipe: CiscoDataExporter::SwipeInteractionPayload?
+  public let gesturePinch: CiscoDataExporter::PinchInteractionPayload?
+  public let gestureRotation: CiscoDataExporter::RotationInteractionPayload?
+  public let focus: CiscoDataExporter::FocusInteractionPayload?
+  public let softKeyboard: CiscoDataExporter::KeyboardInteractionPayload?
+  public init?(_ interaction: CiscoInteractions::InteractionEvent, recordStart: Foundation::Date, customId: Swift::String? = nil)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public protocol ExportDataSource {
+  var recordId: Swift::String { get }
+  var recordCreated: Foundation::Date { get }
+  var recordClosed: Foundation::Date? { get }
+  var screenGeometry: CiscoCommon::ScreenGeometry? { get }
+}
+public struct InteractionPointerPayload : Swift::Codable {
+  public var id: Swift::Int
+  public var x: Swift::Int
+  public var y: Swift::Int
+  public var type: Swift::String
+  public var isLast: Swift::Bool
+  public var isHovering: Swift::Bool
+  public init?(from pointer: CiscoInteractions::InteractionPointer?)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct FontPayload : Swift::Codable, Swift::Equatable {
+  public let familyName: Swift::String
+  public let isItalic: Swift::Bool?
+  public let weight: Swift::Int?
+  public init(familyName: Swift::String, isItalic: Swift::Bool? = nil, weight: Swift::Int? = nil)
+  public static func == (a: CiscoDataExporter::FontPayload, b: CiscoDataExporter::FontPayload) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct TextSkeletonPayload : Swift::Codable, Swift::Equatable {
+  public let text: Swift::String
+  public let rect: CiscoDataExporter::IntegralRect
+  public let clipRect: CiscoDataExporter::IntegralRect?
+  public let size: Swift::Int
+  public let letterSpacing: Swift::Int?
+  public let font: CiscoDataExporter::FontPayload
+  public let color: Swift::String?
+  public let flags: CiscoDataExporter::FlagsPayload?
+  public init(text: Swift::String, rect: CiscoDataExporter::IntegralRect, clipRect: CiscoDataExporter::IntegralRect? = nil, size: Swift::Int, letterSpacing: Swift::Int? = nil, font: CiscoDataExporter::FontPayload, color: Swift::String? = nil, flags: CiscoDataExporter::FlagsPayload? = nil)
+  public static func == (a: CiscoDataExporter::TextSkeletonPayload, b: CiscoDataExporter::TextSkeletonPayload) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct WireframePayload : Swift::Codable {
+  public var scenes: [CiscoDataExporter::ScenePayload]
+  public init(scenes: [CiscoDataExporter::ScenePayload])
+  public init(with screenSnapshots: [CiscoWireframe::ScreenSnapshot]?, referenceDate: Foundation::Date)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct IntegralRect : Swift::Codable, Swift::Equatable {
+  public let x: Swift::Int
+  public let y: Swift::Int
+  public let width: Swift::Int
+  public let height: Swift::Int
+  public var rect: CoreFoundation::CGRect {
+    get
+  }
+  public enum CodingKeys : Swift::String, Swift::CodingKey {
+    case x
+    case y
+    case width
+    case height
+    public init?(rawValue: Swift::String)
+    public init?(stringValue: Swift::String)
+    public init?(intValue: Swift::Int)
+    public typealias RawValue = Swift::String
+    public var intValue: Swift::Int? {
+      get
+    }
+    public var rawValue: Swift::String {
+      get
+    }
+    public var stringValue: Swift::String {
+      get
+    }
+  }
+  public init(for rect: CoreFoundation::CGRect)
+  public static func == (a: CiscoDataExporter::IntegralRect, b: CiscoDataExporter::IntegralRect) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoDataExporter::IntegralRect : Swift::CustomDebugStringConvertible {
+  public var debugDescription: Swift::String {
+    get
+  }
+}
+public struct FocusInteractionPayload : Swift::Codable {
+  public let targetElementId: CiscoDataExporter::NullableValue<Swift::String?>
+  public init?(from interaction: CiscoInteractions::FocusInteraction?, customId: Swift::String? = nil)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct WindowPayload : Swift::Codable {
+  public let id: Swift::String
+  public let rect: CiscoDataExporter::IntegralRect
+  public var subviews: [CiscoDataExporter::SubviewPayload]
+  public init?(with windowSnapshot: CiscoWireframe::WindowSnapshot)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct SwipeInteractionPayload : Swift::Codable {
+  public let targetElementId: Swift::String?
+  public let pointerIds: [Swift::Int]
+  public let direction: Swift::String
+  public init?(from interaction: CiscoInteractions::SwipeInteraction?, customId: Swift::String? = nil)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct RotationInteractionPayload : Swift::Codable {
+  public let targetElementId: Swift::String?
+  public let pointerIds: [Swift::Int]
+  public let focusX: Swift::Int
+  public let focusY: Swift::Int
+  public let angle: Swift::Float
+  public let isLast: Swift::Bool
+  public init?(from interaction: CiscoInteractions::RotationInteraction?, customId: Swift::String? = nil)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct ColorSkeletonPayload : Swift::Codable, Swift::Equatable {
+  public let colors: [[Swift::String]]
+  public let alpha: Foundation::Decimal?
+  public let radius: Swift::Int?
+  public let radii: [Swift::Int]?
+  public let rect: CiscoDataExporter::IntegralRect
+  public let clipRect: CiscoDataExporter::IntegralRect?
+  public let flags: CiscoDataExporter::FlagsPayload?
+  public init(colors: [[Swift::String]], alpha: Foundation::Decimal? = nil, radius: Swift::Int? = nil, radii: [Swift::Int]? = nil, rect: CiscoDataExporter::IntegralRect, clipRect: CiscoDataExporter::IntegralRect? = nil, flags: CiscoDataExporter::FlagsPayload? = nil)
+  public static func == (a: CiscoDataExporter::ColorSkeletonPayload, b: CiscoDataExporter::ColorSkeletonPayload) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct IntegralPoint : Swift::Codable {
+  public let x: Swift::Int
+  public let y: Swift::Int
+  public init(for point: CoreFoundation::CGPoint)
+  public var point: CoreFoundation::CGPoint {
+    get
+  }
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoDataExporter::IntegralPoint : Swift::CustomDebugStringConvertible {
+  public var debugDescription: Swift::String {
+    get
+  }
+}
+public struct WireframesPayload : Swift::Codable {
+  public let version: Swift::String
+  public var frames: [CiscoDataExporter::WireframePayload]
+  public init(version: Swift::String? = nil, frames: [CiscoDataExporter::WireframePayload])
+  public init(snapshots: [CiscoWireframe::ApplicationSnapshot], initialSnapshot: CiscoWireframe::ApplicationSnapshot?, referenceDate: Foundation::Date)
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+public struct SkeletonPayload : Swift::Codable, Swift::Equatable {
+  public let type: CiscoDataExporter::SkeletonPayload.CiscoDataExporter::SkeletonType
+  public let color: CiscoDataExporter::ColorSkeletonPayload?
+  public let text: CiscoDataExporter::TextSkeletonPayload?
+  public init(color: CiscoDataExporter::ColorSkeletonPayload)
+  public init(colors: [[Swift::String]], alpha: Foundation::Decimal? = nil, radius: Swift::Int? = nil, rect: CiscoDataExporter::IntegralRect, clipRect: CiscoDataExporter::IntegralRect? = nil, flags: CiscoDataExporter::FlagsPayload? = nil)
+  public init(text: CiscoDataExporter::TextSkeletonPayload)
+  public init(textContent: Swift::String, rect: CiscoDataExporter::IntegralRect, clipRect: CiscoDataExporter::IntegralRect? = nil, fontSize: Swift::Int, letterSpacing: Swift::Int? = nil, font: CiscoDataExporter::FontPayload, color: Swift::String? = nil, flags: CiscoDataExporter::FlagsPayload? = nil)
+  public static func == (a: CiscoDataExporter::SkeletonPayload, b: CiscoDataExporter::SkeletonPayload) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoDataExporter::SkeletonPayload {
+  public enum SkeletonType : Swift::String, Swift::Codable {
+    case color
+    case text
+    public init?(rawValue: Swift::String)
+    public typealias RawValue = Swift::String
+    public var rawValue: Swift::String {
+      get
+    }
+  }
+  public var rect: CiscoDataExporter::IntegralRect {
+    get
+  }
+  public var clipRect: CiscoDataExporter::IntegralRect? {
+    get
+  }
+  public var radius: Swift::Int? {
+    get
+  }
+  public var colors: [[Swift::String]] {
+    get
+  }
+  public var flags: CiscoDataExporter::FlagsPayload? {
+    get
+  }
+}
+extension CiscoDataExporter::ScenePayload.CiscoDataExporter::SceneType : Swift::Equatable {}
+extension CiscoDataExporter::ScenePayload.CiscoDataExporter::SceneType : Swift::Hashable {}
+extension CiscoDataExporter::ScenePayload.CiscoDataExporter::SceneType : Swift::RawRepresentable {}
+extension CiscoDataExporter::ScenePayload.CiscoDataExporter::Orientation : Swift::Equatable {}
+extension CiscoDataExporter::ScenePayload.CiscoDataExporter::Orientation : Swift::Hashable {}
+extension CiscoDataExporter::ScenePayload.CiscoDataExporter::Orientation : Swift::RawRepresentable {}
+extension CiscoDataExporter::IntegralRect.CiscoDataExporter::CodingKeys : Swift::Equatable {}
+extension CiscoDataExporter::IntegralRect.CiscoDataExporter::CodingKeys : Swift::Hashable {}
+extension CiscoDataExporter::IntegralRect.CiscoDataExporter::CodingKeys : Swift::RawRepresentable {}
+extension CiscoDataExporter::SkeletonPayload.CiscoDataExporter::SkeletonType : Swift::Equatable {}
+extension CiscoDataExporter::SkeletonPayload.CiscoDataExporter::SkeletonType : Swift::Hashable {}
+extension CiscoDataExporter::SkeletonPayload.CiscoDataExporter::SkeletonType : Swift::RawRepresentable {}

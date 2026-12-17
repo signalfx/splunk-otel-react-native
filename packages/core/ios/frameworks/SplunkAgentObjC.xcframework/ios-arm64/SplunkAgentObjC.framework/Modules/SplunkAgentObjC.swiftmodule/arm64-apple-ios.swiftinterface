@@ -231,6 +231,31 @@ extension SplunkAgentObjC::AttributeValueTypeObjC : Swift::CustomStringConvertib
   @objc(setCustomID:forView:) final public func setCustomId(_ customId: Swift::String?, for view: UIKit::UIView)
   @objc deinit
 }
+@_hasMissingDesignatedInitializers @objc(SPLKSessionReplayModuleInteractionCapture) final public class SessionReplayModuleInteractionCaptureObjC : ObjectiveC::NSObject {
+  @objc(keyboardEnabled) final public var keyboardEnabled: Swift::Bool {
+    @objc(isKeyboardEnabled) get
+    @objc(setKeyboardEnabled:) set
+  }
+  @objc(touchEnabled) final public var touchEnabled: Swift::Bool {
+    @objc(isTouchEnabled) get
+    @objc(setTouchEnabled:) set
+  }
+  @objc(gestureEnabled) final public var gestureEnabled: Swift::Bool {
+    @objc(isGestureEnabled) get
+    @objc(setGestureEnabled:) set
+  }
+  @objc(focusEnabled) final public var focusEnabled: Swift::Bool {
+    @objc(isFocusEnabled) get
+    @objc(setFocusEnabled:) set
+  }
+  @objc(rageTapEnabled) final public var rageTapEnabled: Swift::Bool {
+    @objc(isRageTapEnabled) get
+    @objc(setRageTapEnabled:) set
+  }
+  @objc(enableAll) final public func enableAll()
+  @objc(disableAll) final public func disableAll()
+  @objc deinit
+}
 @_hasMissingDesignatedInitializers @objc(SPLKSessionReplayModule) final public class SessionReplayModuleObjC : ObjectiveC::NSObject {
   @objc final public var sensitivity: SplunkAgentObjC::SessionReplayModuleSensitivityObjC {
     @objc get
@@ -253,6 +278,7 @@ extension SplunkAgentObjC::AttributeValueTypeObjC : Swift::CustomStringConvertib
   @objc deinit
 }
 @_hasMissingDesignatedInitializers @objc(SPLKSessionReplayModulePreferences) final public class SessionReplayModulePreferencesObjC : ObjectiveC::NSObject {
+  @objc final public let interactionCapture: SplunkAgentObjC::SessionReplayModuleInteractionCaptureObjC
   @objc final public var renderingMode: Foundation::NSNumber? {
     @objc get
     @objc set
@@ -484,6 +510,7 @@ extension SplunkAgentObjC::AttributeValueTypeObjC : Swift::CustomStringConvertib
 @_inheritsConvenienceInitializers @objc(STSAgentTesting) @objcMembers public class AgentTestingObjC : ObjectiveC::NSObject {
   @objc public static func buildTestConfiguration() -> SplunkAgentObjC::AgentConfigurationObjC
   @objc public static func buildTestAgent(with configuration: SplunkAgentObjC::AgentConfigurationObjC?, testNamed named: Swift::String? = nil) -> SplunkAgentObjC::SplunkRumObjC
+  @objc(buildTestAgentWith:sessionReplay:testNamed:) public static func buildTestAgent(with configuration: SplunkAgentObjC::AgentConfigurationObjC?, sessionReplay: Swift::Bool, testNamed named: Swift::String? = nil) -> SplunkAgentObjC::SplunkRumObjC
   @objc override dynamic public init()
   @objc deinit
 }

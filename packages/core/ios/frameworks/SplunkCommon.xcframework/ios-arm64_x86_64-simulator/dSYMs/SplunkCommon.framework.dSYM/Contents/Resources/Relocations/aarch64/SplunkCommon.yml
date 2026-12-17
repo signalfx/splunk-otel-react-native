@@ -1,9 +1,9 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/SplunkAgentXCFrameworks-gzhodphkjcqheqajbzoftcftuydx/Build/Intermediates.noindex/ArchiveIntermediates/SplunkCommon/InstallationBuildProductsLocation/Library/Frameworks/SplunkCommon.framework/SplunkCommon'
+binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/SplunkAgentXCFrameworks-cpxufxelafxidwanjxfmoloetugz/Build/Intermediates.noindex/ArchiveIntermediates/SplunkCommon/InstallationBuildProductsLocation/Library/Frameworks/SplunkCommon.framework/SplunkCommon'
 relocations:
-  - { offset: 0x2AD98, size: 0x8, addend: 0x0, symName: _SplunkCommonVersionString, symObjAddr: 0x0, symBinAddr: 0xF4C0, symSize: 0x0 }
-  - { offset: 0x2ADCF, size: 0x8, addend: 0x0, symName: _SplunkCommonVersionNumber, symObjAddr: 0x40, symBinAddr: 0xF500, symSize: 0x0 }
+  - { offset: 0x2AD98, size: 0x8, addend: 0x0, symName: _SplunkCommonVersionString, symObjAddr: 0x0, symBinAddr: 0xF4E0, symSize: 0x0 }
+  - { offset: 0x2ADCF, size: 0x8, addend: 0x0, symName: _SplunkCommonVersionNumber, symObjAddr: 0x40, symBinAddr: 0xF520, symSize: 0x0 }
   - { offset: 0x2AE0D, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon16AgentSharedStateP15sessionMetadataSSSgvg', symObjAddr: 0x0, symBinAddr: 0x12A8, symSize: 0xC }
   - { offset: 0x2AE7B, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon16AgentSharedStateP15sessionMetadataSSSgvg', symObjAddr: 0x0, symBinAddr: 0x12A8, symSize: 0xC }
   - { offset: 0x2B0AB, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon19EventAttributeValueOWOy', symObjAddr: 0x9C, symBinAddr: 0x13E0, symSize: 0x20 }
@@ -278,24 +278,27 @@ relocations:
   - { offset: 0x33747, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon27TelemetryAttributeConverterO07numericD5Value33_7C292607925CCBF50E28C5E8A956512ALL4from07defaultG004OpenC3Api0dG0Oyp_AJtFZ', symObjAddr: 0x888, symBinAddr: 0xB8BC, symSize: 0x1A8 }
   - { offset: 0x337D8, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon27TelemetryAttributeConverterO010collectionD5Value33_7C292607925CCBF50E28C5E8A956512ALL4from04OpenC3Api0dG0OSgyp_tFZ', symObjAddr: 0xA30, symBinAddr: 0xBA64, symSize: 0xE8C }
   - { offset: 0x34726, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_16OpenTelemetryApi14AttributeValueOTt0g5Tf4g_n', symObjAddr: 0x2510, symBinAddr: 0xD524, symSize: 0x15C }
-  - { offset: 0x34931, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon28InternalNetworkRequestMarkerO4marky10Foundation10URLRequestVAGFZ', symObjAddr: 0x0, symBinAddr: 0xD6DC, symSize: 0x12C }
-  - { offset: 0x3498D, size: 0x8, addend: 0x0, symName: '_$sSo19NSMutableURLRequestCMa', symObjAddr: 0x12C, symBinAddr: 0xD808, symSize: 0x44 }
-  - { offset: 0x349A1, size: 0x8, addend: 0x0, symName: '_$sypSgWOh', symObjAddr: 0x270, symBinAddr: 0xD94C, symSize: 0x48 }
-  - { offset: 0x349B5, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon28InternalNetworkRequestMarkerOMa', symObjAddr: 0x3EC, symBinAddr: 0xD994, symSize: 0x10 }
-  - { offset: 0x349EC, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon28InternalNetworkRequestMarkerO4marky10Foundation10URLRequestVAGFZ', symObjAddr: 0x0, symBinAddr: 0xD6DC, symSize: 0x12C }
-  - { offset: 0x34A35, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon28InternalNetworkRequestMarkerO8isMarkedySb10Foundation10URLRequestVFZ', symObjAddr: 0x170, symBinAddr: 0xD84C, symSize: 0x100 }
-  - { offset: 0x34B03, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsO19instrumentationNameSSvgZ', symObjAddr: 0x0, symBinAddr: 0xD9A4, symSize: 0x1C }
-  - { offset: 0x34B6C, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsOMa', symObjAddr: 0x130, symBinAddr: 0xD9F0, symSize: 0x10 }
-  - { offset: 0x34B8D, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsO19instrumentationNameSSvgZ', symObjAddr: 0x0, symBinAddr: 0xD9A4, symSize: 0x1C }
-  - { offset: 0x34BAF, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsO18httpSpanNamePrefixSSvgZ', symObjAddr: 0x1C, symBinAddr: 0xD9C0, symSize: 0x14 }
-  - { offset: 0x34BD1, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsO23requestStartedEventNameSSvgZ', symObjAddr: 0x30, symBinAddr: 0xD9D4, symSize: 0x1C }
-  - { offset: 0x34C75, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaF', symObjAddr: 0x0, symBinAddr: 0xDA00, symSize: 0x74 }
-  - { offset: 0x34CC4, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaF', symObjAddr: 0x0, symBinAddr: 0xDA00, symSize: 0x74 }
-  - { offset: 0x34D2E, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTY0_', symObjAddr: 0x74, symBinAddr: 0xDA74, symSize: 0xF0 }
-  - { offset: 0x34DA1, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTQ1_', symObjAddr: 0x164, symBinAddr: 0xDB64, symSize: 0x50 }
-  - { offset: 0x34E10, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTY2_', symObjAddr: 0x1B4, symBinAddr: 0xDBB4, symSize: 0x94 }
-  - { offset: 0x34E83, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTQ3_', symObjAddr: 0x248, symBinAddr: 0xDC48, symSize: 0x60 }
-  - { offset: 0x34EEA, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTY4_', symObjAddr: 0x2A8, symBinAddr: 0xDCA8, symSize: 0xC8 }
-  - { offset: 0x34F57, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTQ5_', symObjAddr: 0x370, symBinAddr: 0xDD70, symSize: 0x50 }
-  - { offset: 0x34FC6, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTY6_', symObjAddr: 0x3C0, symBinAddr: 0xDDC0, symSize: 0x5C }
+  - { offset: 0x3492D, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon25AgentInstallSpanConstantsO8spanNameSSvgZ', symObjAddr: 0x0, symBinAddr: 0xD6DC, symSize: 0x1C }
+  - { offset: 0x34968, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon25AgentInstallSpanConstantsOMa', symObjAddr: 0x100, symBinAddr: 0xD6F8, symSize: 0x10 }
+  - { offset: 0x34989, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon25AgentInstallSpanConstantsO8spanNameSSvgZ', symObjAddr: 0x0, symBinAddr: 0xD6DC, symSize: 0x1C }
+  - { offset: 0x34A31, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon28InternalNetworkRequestMarkerO4marky10Foundation10URLRequestVAGFZ', symObjAddr: 0x0, symBinAddr: 0xD708, symSize: 0x12C }
+  - { offset: 0x34A8D, size: 0x8, addend: 0x0, symName: '_$sSo19NSMutableURLRequestCMa', symObjAddr: 0x12C, symBinAddr: 0xD834, symSize: 0x44 }
+  - { offset: 0x34AA1, size: 0x8, addend: 0x0, symName: '_$sypSgWOh', symObjAddr: 0x270, symBinAddr: 0xD978, symSize: 0x48 }
+  - { offset: 0x34AB5, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon28InternalNetworkRequestMarkerOMa', symObjAddr: 0x3EC, symBinAddr: 0xD9C0, symSize: 0x10 }
+  - { offset: 0x34AEC, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon28InternalNetworkRequestMarkerO4marky10Foundation10URLRequestVAGFZ', symObjAddr: 0x0, symBinAddr: 0xD708, symSize: 0x12C }
+  - { offset: 0x34B35, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon28InternalNetworkRequestMarkerO8isMarkedySb10Foundation10URLRequestVFZ', symObjAddr: 0x170, symBinAddr: 0xD878, symSize: 0x100 }
+  - { offset: 0x34C03, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsO19instrumentationNameSSvgZ', symObjAddr: 0x0, symBinAddr: 0xD9D0, symSize: 0x1C }
+  - { offset: 0x34C6C, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsOMa', symObjAddr: 0x130, symBinAddr: 0xDA1C, symSize: 0x10 }
+  - { offset: 0x34C8D, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsO19instrumentationNameSSvgZ', symObjAddr: 0x0, symBinAddr: 0xD9D0, symSize: 0x1C }
+  - { offset: 0x34CAF, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsO18httpSpanNamePrefixSSvgZ', symObjAddr: 0x1C, symBinAddr: 0xD9EC, symSize: 0x14 }
+  - { offset: 0x34CD1, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon31NetworkInstrumentationConstantsO23requestStartedEventNameSSvgZ', symObjAddr: 0x30, symBinAddr: 0xDA00, symSize: 0x1C }
+  - { offset: 0x34D75, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaF', symObjAddr: 0x0, symBinAddr: 0xDA2C, symSize: 0x74 }
+  - { offset: 0x34DC4, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaF', symObjAddr: 0x0, symBinAddr: 0xDA2C, symSize: 0x74 }
+  - { offset: 0x34E2E, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTY0_', symObjAddr: 0x74, symBinAddr: 0xDAA0, symSize: 0xF0 }
+  - { offset: 0x34EA1, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTQ1_', symObjAddr: 0x164, symBinAddr: 0xDB90, symSize: 0x50 }
+  - { offset: 0x34F10, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTY2_', symObjAddr: 0x1B4, symBinAddr: 0xDBE0, symSize: 0x94 }
+  - { offset: 0x34F83, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTQ3_', symObjAddr: 0x248, symBinAddr: 0xDC74, symSize: 0x60 }
+  - { offset: 0x34FEA, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTY4_', symObjAddr: 0x2A8, symBinAddr: 0xDCD4, symSize: 0xC8 }
+  - { offset: 0x35057, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTQ5_', symObjAddr: 0x370, symBinAddr: 0xDD9C, symSize: 0x50 }
+  - { offset: 0x350C6, size: 0x8, addend: 0x0, symName: '_$s12SplunkCommon9waitUntil7timeout23pollIntervalNanoseconds_SbSd_s6UInt64VSbyYaYbctYaFTY6_', symObjAddr: 0x3C0, symBinAddr: 0xDDEC, symSize: 0x5C }
 ...

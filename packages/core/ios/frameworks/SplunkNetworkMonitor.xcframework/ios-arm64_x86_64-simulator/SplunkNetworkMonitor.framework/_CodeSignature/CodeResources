@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		JUcDseKk4a0ye8Yh/IH8l/Wl4uw=
+		Gc6slQtlxHLHq2Hl+QPH2wCt6jo=
 		</data>
 		<key>Modules/SplunkNetworkMonitor.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		1xvczBl9sMVgluhnj2KoFGXsj8I=
+		KV4UbhZlVHhyAbYbZURCUTiYO5U=
 		</data>
 		<key>Modules/SplunkNetworkMonitor.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SplunkNetworkMonitor.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		e+TLMIoaI0PdGCii/6mkbyv+Fyg=
+		VHc/YEHQyGPQXMOs90ZXX4mjukg=
 		</data>
 		<key>Modules/SplunkNetworkMonitor.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		1xvczBl9sMVgluhnj2KoFGXsj8I=
+		KV4UbhZlVHhyAbYbZURCUTiYO5U=
 		</data>
 		<key>Modules/SplunkNetworkMonitor.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/SplunkNetworkMonitor.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		up3fqwcC+ytNQViqBuR+Qoe2ch8=
+		1lM7K2NZO1N3ik2HHOlaysStUX8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			P39ktK/Hs8S+Aql2c4hsGdXSkH82w8gEmC7ixHVNWow=
+			9+kyqcHmPubicN5XSxtBMQVvq5xWjHwKvCuMLMQez5s=
 			</data>
 		</dict>
 		<key>Modules/SplunkNetworkMonitor.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			unBCBrg/VgkWY2erx8yDSro7T19K2h1xpfE2QelQ1CE=
+			+1IVEFT/e9a4mXNCZhepv4IdUjynvNux6SW/RhoBSnk=
 			</data>
 		</dict>
 		<key>Modules/SplunkNetworkMonitor.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P39ktK/Hs8S+Aql2c4hsGdXSkH82w8gEmC7ixHVNWow=
+			9+kyqcHmPubicN5XSxtBMQVvq5xWjHwKvCuMLMQez5s=
 			</data>
 		</dict>
 		<key>Modules/SplunkNetworkMonitor.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TirbwEiDeEWr+cN9rUXRbQceCZm1wEoHV2POKZL7VqY=
+			3lEmVpFoO97JFvlVhRpKJAxRcva19UxcaGVz+2BVVss=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

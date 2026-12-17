@@ -1,0 +1,1982 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "CiscoScreenshot",
+    "printedName": "CiscoScreenshot",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Screenshot",
+        "printedName": "Screenshot",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "id",
+            "printedName": "id",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "usr": "s:Su"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot0B0C2idSuvp",
+            "mangledName": "$s15CiscoScreenshot0B0C2idSuvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt",
+                    "printedName": "Swift.UInt",
+                    "usr": "s:Su"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot0B0C2idSuvg",
+                "mangledName": "$s15CiscoScreenshot0B0C2idSuvg",
+                "moduleName": "CiscoScreenshot",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "time",
+            "printedName": "time",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot0B0C4timeSdvp",
+            "mangledName": "$s15CiscoScreenshot0B0C4timeSdvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot0B0C4timeSdvg",
+                "mangledName": "$s15CiscoScreenshot0B0C4timeSdvg",
+                "moduleName": "CiscoScreenshot",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "image",
+            "printedName": "image",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIImage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIImage",
+                    "printedName": "UIKit.UIImage",
+                    "usr": "c:objc(cs)UIImage"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot0B0C5imageSo7UIImageCSgvp",
+            "mangledName": "$s15CiscoScreenshot0B0C5imageSo7UIImageCSgvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIImage?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIImage",
+                        "printedName": "UIKit.UIImage",
+                        "usr": "c:objc(cs)UIImage"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot0B0C5imageSo7UIImageCSgvg",
+                "mangledName": "$s15CiscoScreenshot0B0C5imageSo7UIImageCSgvg",
+                "moduleName": "CiscoScreenshot",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(id:time:image:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Screenshot",
+                "printedName": "CiscoScreenshot.Screenshot",
+                "usr": "s:15CiscoScreenshot0B0C"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIImage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIImage",
+                    "printedName": "UIKit.UIImage",
+                    "usr": "c:objc(cs)UIImage"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15CiscoScreenshot0B0C2id4time5imageACSu_SdSo7UIImageCSgtcfc",
+            "mangledName": "$s15CiscoScreenshot0B0C2id4time5imageACSu_SdSo7UIImageCSgtcfc",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "description",
+            "printedName": "description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot0B0C11descriptionSSvp",
+            "mangledName": "$s15CiscoScreenshot0B0C11descriptionSSvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot0B0C11descriptionSSvg",
+                "mangledName": "$s15CiscoScreenshot0B0C11descriptionSSvg",
+                "moduleName": "CiscoScreenshot",
+                "declAttributes": [
+                  "Final"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:15CiscoScreenshot0B0C",
+        "mangledName": "$s15CiscoScreenshot0B0C",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ScreenshotCoordinating",
+        "printedName": "ScreenshotCoordinating",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "addAsyncScreenshot",
+            "printedName": "addAsyncScreenshot(operation:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AsyncScreenshotOperation",
+                "printedName": "CiscoScreenshot.AsyncScreenshotOperation",
+                "usr": "c:@M@CiscoScreenshot@objc(cs)AsyncScreenshotOperation"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot0B12CoordinatingP08addAsyncB09operationyAA0eB9OperationC_tF",
+            "mangledName": "$s15CiscoScreenshot0B12CoordinatingP08addAsyncB09operationyAA0eB9OperationC_tF",
+            "moduleName": "CiscoScreenshot",
+            "genericSig": "<τ_0_0 where τ_0_0 : CiscoScreenshot.ScreenshotCoordinating>",
+            "sugared_genericSig": "<Self where Self : CiscoScreenshot.ScreenshotCoordinating>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:15CiscoScreenshot0B12CoordinatingP",
+        "mangledName": "$s15CiscoScreenshot0B12CoordinatingP",
+        "moduleName": "CiscoScreenshot",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ImageRender",
+        "printedName": "ImageRender",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImageRender",
+                "printedName": "CiscoScreenshot.ImageRender",
+                "usr": "s:15CiscoScreenshot11ImageRenderC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15CiscoScreenshot11ImageRenderCACycfc",
+            "mangledName": "$s15CiscoScreenshot11ImageRenderCACycfc",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "image",
+            "printedName": "image(for:geometry:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIImage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIImage",
+                    "printedName": "UIKit.UIImage",
+                    "usr": "c:objc(cs)UIImage"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CALayer",
+                "printedName": "QuartzCore.CALayer",
+                "usr": "c:objc(cs)CALayer"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot11ImageRenderC5image3for8geometrySo7UIImageCSgSo7CALayerC_0A6Common14ScreenGeometryVtF",
+            "mangledName": "$s15CiscoScreenshot11ImageRenderC5image3for8geometrySo7UIImageCSgSo7CALayerC_0A6Common14ScreenGeometryVtF",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "image",
+            "printedName": "image(fromLayerOf:size:scale:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIImage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIImage",
+                    "printedName": "UIKit.UIImage",
+                    "usr": "c:objc(cs)UIImage"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "hasDefaultArg": true,
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot11ImageRenderC5image11fromLayerOf4size5scaleSo7UIImageCSgSo6UIViewC_So6CGSizeV14CoreFoundation7CGFloatVtF",
+            "mangledName": "$s15CiscoScreenshot11ImageRenderC5image11fromLayerOf4size5scaleSo7UIImageCSgSo6UIViewC_So6CGSizeV12CoreGraphics7CGFloatVtF",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "image",
+            "printedName": "image(for:size:scale:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIImage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIImage",
+                    "printedName": "UIKit.UIImage",
+                    "usr": "c:objc(cs)UIImage"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "hasDefaultArg": true,
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot11ImageRenderC5image3for4size5scaleSo7UIImageCSgSo6UIViewC_So6CGSizeV14CoreFoundation7CGFloatVtF",
+            "mangledName": "$s15CiscoScreenshot11ImageRenderC5image3for4size5scaleSo7UIImageCSgSo6UIViewC_So6CGSizeV12CoreGraphics7CGFloatVtF",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "thumbnail",
+            "printedName": "thumbnail(for:size:scale:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIImage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIImage",
+                    "printedName": "UIKit.UIImage",
+                    "usr": "c:objc(cs)UIImage"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIImage",
+                "printedName": "UIKit.UIImage",
+                "usr": "c:objc(cs)UIImage"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "hasDefaultArg": true,
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot11ImageRenderC9thumbnail3for4size5scaleSo7UIImageCSgAI_So6CGSizeV14CoreFoundation7CGFloatVtF",
+            "mangledName": "$s15CiscoScreenshot11ImageRenderC9thumbnail3for4size5scaleSo7UIImageCSgAI_So6CGSizeV12CoreGraphics7CGFloatVtF",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:15CiscoScreenshot11ImageRenderC",
+        "mangledName": "$s15CiscoScreenshot11ImageRenderC",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LogicalSize",
+        "printedName": "LogicalSize",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "longer",
+            "printedName": "longer",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot11LogicalSizeV6longer14CoreFoundation7CGFloatVvp",
+            "mangledName": "$s15CiscoScreenshot11LogicalSizeV6longer12CoreGraphics7CGFloatVvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot11LogicalSizeV6longer14CoreFoundation7CGFloatVvg",
+                "mangledName": "$s15CiscoScreenshot11LogicalSizeV6longer12CoreGraphics7CGFloatVvg",
+                "moduleName": "CiscoScreenshot",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "shorter",
+            "printedName": "shorter",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot11LogicalSizeV7shorter14CoreFoundation7CGFloatVvp",
+            "mangledName": "$s15CiscoScreenshot11LogicalSizeV7shorter12CoreGraphics7CGFloatVvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot11LogicalSizeV7shorter14CoreFoundation7CGFloatVvg",
+                "mangledName": "$s15CiscoScreenshot11LogicalSizeV7shorter12CoreGraphics7CGFloatVvg",
+                "moduleName": "CiscoScreenshot",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "portraitSize",
+            "printedName": "portraitSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot11LogicalSizeV08portraitD0So6CGSizeVvp",
+            "mangledName": "$s15CiscoScreenshot11LogicalSizeV08portraitD0So6CGSizeVvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot11LogicalSizeV08portraitD0So6CGSizeVvg",
+                "mangledName": "$s15CiscoScreenshot11LogicalSizeV08portraitD0So6CGSizeVvg",
+                "moduleName": "CiscoScreenshot",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "landscapeSize",
+            "printedName": "landscapeSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot11LogicalSizeV09landscapeD0So6CGSizeVvp",
+            "mangledName": "$s15CiscoScreenshot11LogicalSizeV09landscapeD0So6CGSizeVvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot11LogicalSizeV09landscapeD0So6CGSizeVvg",
+                "mangledName": "$s15CiscoScreenshot11LogicalSizeV09landscapeD0So6CGSizeVvg",
+                "moduleName": "CiscoScreenshot",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LogicalSize",
+                "printedName": "CiscoScreenshot.LogicalSize",
+                "usr": "s:15CiscoScreenshot11LogicalSizeV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "usr": "s:14CoreFoundation7CGFloatV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15CiscoScreenshot11LogicalSizeVyAC14CoreFoundation7CGFloatV_AFtcfc",
+            "mangledName": "$s15CiscoScreenshot11LogicalSizeVyAC12CoreGraphics7CGFloatV_AFtcfc",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LogicalSize",
+                "printedName": "CiscoScreenshot.LogicalSize",
+                "usr": "s:15CiscoScreenshot11LogicalSizeV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15CiscoScreenshot11LogicalSizeV4fromACSo6CGSizeV_tcfc",
+            "mangledName": "$s15CiscoScreenshot11LogicalSizeV4fromACSo6CGSizeV_tcfc",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:15CiscoScreenshot11LogicalSizeV",
+        "mangledName": "$s15CiscoScreenshot11LogicalSizeV",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ScreenCapturing",
+        "printedName": "ScreenCapturing",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "screenshotCoordinator",
+            "printedName": "screenshotCoordinator",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any CiscoScreenshot.ScreenshotCoordinating)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ScreenshotCoordinating",
+                    "printedName": "any CiscoScreenshot.ScreenshotCoordinating",
+                    "usr": "s:15CiscoScreenshot0B12CoordinatingP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot15ScreenCapturingP21screenshotCoordinatorAA0B12Coordinating_pSgvp",
+            "mangledName": "$s15CiscoScreenshot15ScreenCapturingP21screenshotCoordinatorAA0B12Coordinating_pSgvp",
+            "moduleName": "CiscoScreenshot",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any CiscoScreenshot.ScreenshotCoordinating)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ScreenshotCoordinating",
+                        "printedName": "any CiscoScreenshot.ScreenshotCoordinating",
+                        "usr": "s:15CiscoScreenshot0B12CoordinatingP"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot15ScreenCapturingP21screenshotCoordinatorAA0B12Coordinating_pSgvg",
+                "mangledName": "$s15CiscoScreenshot15ScreenCapturingP21screenshotCoordinatorAA0B12Coordinating_pSgvg",
+                "moduleName": "CiscoScreenshot",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoScreenshot.ScreenCapturing>",
+                "sugared_genericSig": "<Self where Self : CiscoScreenshot.ScreenCapturing>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "requestCaptureImage",
+            "printedName": "requestCaptureImage(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot15ScreenCapturingP19requestCaptureImage3foryypSg_tF",
+            "mangledName": "$s15CiscoScreenshot15ScreenCapturingP19requestCaptureImage3foryypSg_tF",
+            "moduleName": "CiscoScreenshot",
+            "genericSig": "<τ_0_0 where τ_0_0 : CiscoScreenshot.ScreenCapturing>",
+            "sugared_genericSig": "<Self where Self : CiscoScreenshot.ScreenCapturing>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "requestCaptureImage",
+            "printedName": "requestCaptureImage(for:with:id:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIWindowScene",
+                "printedName": "UIKit.UIWindowScene",
+                "usr": "c:objc(cs)UIWindowScene"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "usr": "s:Su"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot15ScreenCapturingP19requestCaptureImage3for4with2idySo13UIWindowSceneC_0A6Common0C8GeometryVSutF",
+            "mangledName": "$s15CiscoScreenshot15ScreenCapturingP19requestCaptureImage3for4with2idySo13UIWindowSceneC_0A6Common0C8GeometryVSutF",
+            "moduleName": "CiscoScreenshot",
+            "genericSig": "<τ_0_0 where τ_0_0 : CiscoScreenshot.ScreenCapturing>",
+            "sugared_genericSig": "<Self where Self : CiscoScreenshot.ScreenCapturing>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "requestCaptureImage",
+            "printedName": "requestCaptureImage(for:with:id:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIWindowScene",
+                "printedName": "UIKit.UIWindowScene",
+                "usr": "c:objc(cs)UIWindowScene"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "usr": "s:Su"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot15ScreenCapturingPAAE19requestCaptureImage3for4with2idySo13UIWindowSceneC_0A6Common0C8GeometryVSutF",
+            "mangledName": "$s15CiscoScreenshot15ScreenCapturingPAAE19requestCaptureImage3for4with2idySo13UIWindowSceneC_0A6Common0C8GeometryVSutF",
+            "moduleName": "CiscoScreenshot",
+            "genericSig": "<τ_0_0 where τ_0_0 : CiscoScreenshot.ScreenCapturing>",
+            "sugared_genericSig": "<Self where Self : CiscoScreenshot.ScreenCapturing>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:15CiscoScreenshot15ScreenCapturingP",
+        "mangledName": "$s15CiscoScreenshot15ScreenCapturingP",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoLogger",
+        "printedName": "CiscoLogger",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AsyncScreenshotOperation",
+        "printedName": "AsyncScreenshotOperation",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "screenshot",
+            "printedName": "screenshot",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CiscoScreenshot.Screenshot?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Screenshot",
+                    "printedName": "CiscoScreenshot.Screenshot",
+                    "usr": "s:15CiscoScreenshot0B0C"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot05AsyncB9OperationC10screenshotAA0B0CSgvp",
+            "mangledName": "$s15CiscoScreenshot05AsyncB9OperationC10screenshotAA0B0CSgvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CiscoScreenshot.Screenshot?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Screenshot",
+                        "printedName": "CiscoScreenshot.Screenshot",
+                        "usr": "s:15CiscoScreenshot0B0C"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot05AsyncB9OperationC10screenshotAA0B0CSgvg",
+                "mangledName": "$s15CiscoScreenshot05AsyncB9OperationC10screenshotAA0B0CSgvg",
+                "moduleName": "CiscoScreenshot",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "perform",
+            "printedName": "perform()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot05AsyncB9OperationC7performyyF",
+            "mangledName": "$s15CiscoScreenshot05AsyncB9OperationC7performyyF",
+            "moduleName": "CiscoScreenshot",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AsyncScreenshotOperation",
+                "printedName": "CiscoScreenshot.AsyncScreenshotOperation",
+                "usr": "c:@M@CiscoScreenshot@objc(cs)AsyncScreenshotOperation"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@CiscoScreenshot@objc(cs)AsyncScreenshotOperation(im)init",
+            "mangledName": "$s15CiscoScreenshot05AsyncB9OperationCACycfc",
+            "moduleName": "CiscoScreenshot",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@CiscoScreenshot@objc(cs)AsyncScreenshotOperation",
+        "mangledName": "$s15CiscoScreenshot05AsyncB9OperationC",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:@M@CiscoCommon@objc(cs)BaseOperation",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "CiscoCommon.BaseOperation",
+          "Foundation.Operation",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ApplicationScreenshot",
+        "printedName": "ApplicationScreenshot",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "id",
+            "printedName": "id",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "usr": "s:Su"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot011ApplicationB0C2idSuvp",
+            "mangledName": "$s15CiscoScreenshot011ApplicationB0C2idSuvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt",
+                    "printedName": "Swift.UInt",
+                    "usr": "s:Su"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot011ApplicationB0C2idSuvg",
+                "mangledName": "$s15CiscoScreenshot011ApplicationB0C2idSuvg",
+                "moduleName": "CiscoScreenshot",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "screens",
+            "printedName": "screens",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[CiscoScreenshot.Screenshot]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CiscoScreenshot.Screenshot]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Screenshot",
+                        "printedName": "CiscoScreenshot.Screenshot",
+                        "usr": "s:15CiscoScreenshot0B0C"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot011ApplicationB0C7screensSayAA0B0CGSgvp",
+            "mangledName": "$s15CiscoScreenshot011ApplicationB0C7screensSayAA0B0CGSgvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[CiscoScreenshot.Screenshot]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[CiscoScreenshot.Screenshot]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Screenshot",
+                            "printedName": "CiscoScreenshot.Screenshot",
+                            "usr": "s:15CiscoScreenshot0B0C"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot011ApplicationB0C7screensSayAA0B0CGSgvg",
+                "mangledName": "$s15CiscoScreenshot011ApplicationB0C7screensSayAA0B0CGSgvg",
+                "moduleName": "CiscoScreenshot",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[CiscoScreenshot.Screenshot]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[CiscoScreenshot.Screenshot]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Screenshot",
+                            "printedName": "CiscoScreenshot.Screenshot",
+                            "usr": "s:15CiscoScreenshot0B0C"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot011ApplicationB0C7screensSayAA0B0CGSgvs",
+                "mangledName": "$s15CiscoScreenshot011ApplicationB0C7screensSayAA0B0CGSgvs",
+                "moduleName": "CiscoScreenshot",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot011ApplicationB0C7screensSayAA0B0CGSgvM",
+                "mangledName": "$s15CiscoScreenshot011ApplicationB0C7screensSayAA0B0CGSgvM",
+                "moduleName": "CiscoScreenshot",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(id:screens:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ApplicationScreenshot",
+                "printedName": "CiscoScreenshot.ApplicationScreenshot",
+                "usr": "s:15CiscoScreenshot011ApplicationB0C"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[CiscoScreenshot.Screenshot]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CiscoScreenshot.Screenshot]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Screenshot",
+                        "printedName": "CiscoScreenshot.Screenshot",
+                        "usr": "s:15CiscoScreenshot0B0C"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15CiscoScreenshot011ApplicationB0C2id7screensACSu_SayAA0B0CGSgtcfc",
+            "mangledName": "$s15CiscoScreenshot011ApplicationB0C2id7screensACSu_SayAA0B0CGSgtcfc",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "screenshot",
+            "printedName": "screenshot(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CiscoScreenshot.Screenshot?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Screenshot",
+                    "printedName": "CiscoScreenshot.Screenshot",
+                    "usr": "s:15CiscoScreenshot0B0C"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "usr": "s:Su"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15CiscoScreenshot011ApplicationB0C10screenshot3forAA0B0CSgSu_tF",
+            "mangledName": "$s15CiscoScreenshot011ApplicationB0C10screenshot3forAA0B0CSgSu_tF",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "description",
+            "printedName": "description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15CiscoScreenshot011ApplicationB0C11descriptionSSvp",
+            "mangledName": "$s15CiscoScreenshot011ApplicationB0C11descriptionSSvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15CiscoScreenshot011ApplicationB0C11descriptionSSvg",
+                "mangledName": "$s15CiscoScreenshot011ApplicationB0C11descriptionSSvg",
+                "moduleName": "CiscoScreenshot",
+                "declAttributes": [
+                  "Final"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:15CiscoScreenshot011ApplicationB0C",
+        "mangledName": "$s15CiscoScreenshot011ApplicationB0C",
+        "moduleName": "CiscoScreenshot",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UIWindowScene",
+        "printedName": "UIWindowScene",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "sortedWindows",
+            "printedName": "sortedWindows",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[UIKit.UIWindow]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIWindow",
+                    "printedName": "UIKit.UIWindow",
+                    "usr": "c:objc(cs)UIWindow"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:So13UIWindowSceneC15CiscoScreenshotE13sortedWindowsSaySo0A0CGvp",
+            "mangledName": "$sSo13UIWindowSceneC15CiscoScreenshotE13sortedWindowsSaySo0A0CGvp",
+            "moduleName": "CiscoScreenshot",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[UIKit.UIWindow]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIWindow",
+                        "printedName": "UIKit.UIWindow",
+                        "usr": "c:objc(cs)UIWindow"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:So13UIWindowSceneC15CiscoScreenshotE13sortedWindowsSaySo0A0CGvg",
+                "mangledName": "$sSo13UIWindowSceneC15CiscoScreenshotE13sortedWindowsSaySo0A0CGvg",
+                "moduleName": "CiscoScreenshot",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:objc(cs)UIWindowScene",
+        "moduleName": "UIKit",
+        "isOpen": true,
+        "intro_iOS": "13.0",
+        "objc_name": "UIWindowScene",
+        "declAttributes": [
+          "Preconcurrency",
+          "Available",
+          "ObjC",
+          "NonSendable",
+          "Custom",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)UIScene",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIScene",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoScreenshot\/Sources\/Rendering\/ImageRender.swift",
+      "kind": "FloatLiteral",
+      "offset": 2752,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoScreenshot\/Sources\/Rendering\/ImageRender.swift",
+      "kind": "FloatLiteral",
+      "offset": 3859,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoScreenshot\/Sources\/Rendering\/ImageRender.swift",
+      "kind": "FloatLiteral",
+      "offset": 4695,
+      "length": 3,
+      "value": "1.0"
+    }
+  ]
+}

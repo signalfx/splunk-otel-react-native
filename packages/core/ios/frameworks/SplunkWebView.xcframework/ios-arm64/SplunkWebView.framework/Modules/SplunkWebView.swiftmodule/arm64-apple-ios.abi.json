@@ -1268,44 +1268,37 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkWebView\/Sources\/SplunkWebView\/Module\/WebViewRemoteConfiguration.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkWebView\/Sources\/SplunkWebView\/Module\/WebViewRemoteConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 909,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkWebView\/Sources\/SplunkWebView\/WebViewBridgeScript.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkWebView\/Sources\/SplunkWebView\/WebViewBridgeScript.swift",
       "kind": "StringLiteral",
-      "offset": 809,
-      "length": 21,
-      "value": "\"WebViewBridgeScript\""
+      "offset": 748,
+      "length": 27,
+      "value": "\"SplunkAgent_SplunkWebView\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkWebView\/Sources\/SplunkWebView\/WebViewBridgeScript.swift",
-      "kind": "StringLiteral",
-      "offset": 847,
-      "length": 4,
-      "value": "\"js\""
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkWebView\/Sources\/SplunkWebView\/WebViewBridgeScript.swift",
+      "kind": "Array",
+      "offset": 939,
+      "length": 2,
+      "value": "[]"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkWebView\/Sources\/SplunkWebView\/WebViewBridgeScript.swift",
-      "kind": "StringLiteral",
-      "offset": 892,
-      "length": 45,
-      "value": "\"WebViewBridgeScript.js not found in bundle.\""
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkWebView\/Sources\/SplunkWebView\/WebViewBridgeScript.swift",
+      "kind": "Array",
+      "offset": 1036,
+      "length": 2,
+      "value": "[]"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkWebView\/Sources\/SplunkWebView\/WebViewBridgeScript.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkWebView\/Sources\/SplunkWebView\/WebViewInstrumentation.swift",
       "kind": "StringLiteral",
-      "offset": 1045,
-      "length": 52,
-      "value": "\"Could not read WebViewBridgeScript.js from bundle.\""
-    },
-    {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkWebView\/Sources\/SplunkWebView\/WebViewInstrumentation.swift",
-      "kind": "StringLiteral",
-      "offset": 914,
+      "offset": 990,
       "length": 23,
       "value": "\"SplunkRumNativeUpdate\""
     }

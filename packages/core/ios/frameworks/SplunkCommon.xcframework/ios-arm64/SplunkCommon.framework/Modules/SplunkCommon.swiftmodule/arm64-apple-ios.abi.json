@@ -5042,6 +5042,95 @@
         ]
       },
       {
+        "kind": "TypeDecl",
+        "name": "AgentInstallSpanConstants",
+        "printedName": "AgentInstallSpanConstants",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "spanName",
+            "printedName": "spanName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12SplunkCommon25AgentInstallSpanConstantsO8spanNameSSvpZ",
+            "mangledName": "$s12SplunkCommon25AgentInstallSpanConstantsO8spanNameSSvpZ",
+            "moduleName": "SplunkCommon",
+            "static": true,
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12SplunkCommon25AgentInstallSpanConstantsO8spanNameSSvgZ",
+                "mangledName": "$s12SplunkCommon25AgentInstallSpanConstantsO8spanNameSSvgZ",
+                "moduleName": "SplunkCommon",
+                "static": true,
+                "implicit": true,
+                "isInternal": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12SplunkCommon25AgentInstallSpanConstantsO",
+        "mangledName": "$s12SplunkCommon25AgentInstallSpanConstantsO",
+        "moduleName": "SplunkCommon",
+        "isInternal": true,
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
@@ -5616,91 +5705,98 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/PackageIdentification\/PackageIdentifier+InstanceName.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/PackageIdentification\/PackageIdentifier+InstanceName.swift",
       "kind": "StringLiteral",
       "offset": 950,
       "length": 9,
       "value": "\"default\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/PackageIdentification\/PackageIdentifier+InstanceName.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/PackageIdentification\/PackageIdentifier+InstanceName.swift",
       "kind": "StringLiteral",
       "offset": 1456,
       "length": 9,
       "value": "\"default\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/PackageIdentification\/PackageIdentifier.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/PackageIdentification\/PackageIdentifier.swift",
       "kind": "StringLiteral",
       "offset": 781,
       "length": 16,
       "value": "\"com.splunk.rum\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Persistent Cache\/DefaultPersistanceCache\/DefaultPersistentCache.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Persistent Cache\/DefaultPersistanceCache\/DefaultPersistentCache.swift",
       "kind": "StringLiteral",
       "offset": 1262,
       "length": 7,
       "value": "\"Agent\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Persistent Cache\/DefaultPersistanceCache\/DefaultPersistentCache.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Persistent Cache\/DefaultPersistanceCache\/DefaultPersistentCache.swift",
       "kind": "StringLiteral",
       "offset": 2930,
       "length": 7,
       "value": "\"Agent\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Persistent Cache\/DefaultPersistanceCache\/Model\/PersistentCacheModel.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Persistent Cache\/DefaultPersistanceCache\/Model\/PersistentCacheModel.swift",
       "kind": "Dictionary",
       "offset": 775,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Persistent Cache\/DefaultPersistanceCache\/Model\/PersistentCacheModel.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Persistent Cache\/DefaultPersistanceCache\/Model\/PersistentCacheModel.swift",
       "kind": "BooleanLiteral",
       "offset": 820,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/InternalNetworkRequestMarker.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/AgentInstallSpanConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 992,
+      "length": 19,
+      "value": "\"SplunkRum.install\""
+    },
+    {
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/InternalNetworkRequestMarker.swift",
       "kind": "StringLiteral",
       "offset": 791,
       "length": 41,
       "value": "\"com.splunk.rum.internal-network-request\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/NetworkInstrumentationConstants.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/NetworkInstrumentationConstants.swift",
       "kind": "StringLiteral",
       "offset": 798,
       "length": 24,
       "value": "\"NetworkInstrumentation\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/NetworkInstrumentationConstants.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/NetworkInstrumentationConstants.swift",
       "kind": "StringLiteral",
       "offset": 918,
       "length": 7,
       "value": "\"HTTP \""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/NetworkInstrumentationConstants.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/NetworkInstrumentationConstants.swift",
       "kind": "StringLiteral",
       "offset": 1034,
       "length": 22,
       "value": "\"http.request.started\""
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/WaitUntil.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/WaitUntil.swift",
       "kind": "FloatLiteral",
       "offset": 1094,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/WaitUntil.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkCommon\/Sources\/SplunkCommon\/Utils\/WaitUntil.swift",
       "kind": "IntegerLiteral",
       "offset": 1137,
       "length": 10,

@@ -1,6 +1,6 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/SplunkAgentXCFrameworks-gzhodphkjcqheqajbzoftcftuydx/Build/Intermediates.noindex/ArchiveIntermediates/SplunkCrashReporter/InstallationBuildProductsLocation/Library/Frameworks/SplunkCrashReporter.framework/SplunkCrashReporter'
+binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/SplunkAgentXCFrameworks-cpxufxelafxidwanjxfmoloetugz/Build/Intermediates.noindex/ArchiveIntermediates/SplunkCrashReporter/InstallationBuildProductsLocation/Library/Frameworks/SplunkCrashReporter.framework/SplunkCrashReporter'
 relocations:
   - { offset: 0x5CA4F, size: 0x8, addend: 0x0, symName: _SplunkCrashReporterVersionString, symObjAddr: 0x0, symBinAddr: 0x1DB20, symSize: 0x0 }
   - { offset: 0x5CA84, size: 0x8, addend: 0x0, symName: _SplunkCrashReporterVersionNumber, symObjAddr: 0x48, symBinAddr: 0x1DB68, symSize: 0x0 }
@@ -601,23 +601,23 @@ relocations:
   - { offset: 0x9C211, size: 0x8, addend: 0x0, symName: '-[SPLKPLCrashReportThreadInfo registers]', symObjAddr: 0xE4, symBinAddr: 0x18728, symSize: 0x8 }
   - { offset: 0x9C248, size: 0x8, addend: 0x0, symName: '-[SPLKPLCrashReportThreadInfo .cxx_destruct]', symObjAddr: 0xEC, symBinAddr: 0x18730, symSize: 0x30 }
   - { offset: 0x9C313, size: 0x8, addend: 0x0, symName: '+[SPLKPLCrashReporter initialize]', symObjAddr: 0x0, symBinAddr: 0x18760, symSize: 0x74 }
-  - { offset: 0x9C333, size: 0x8, addend: 0x0, symName: _sharedReporter, symObjAddr: 0xFDE0, symBinAddr: 0x2F280, symSize: 0x0 }
+  - { offset: 0x9C333, size: 0x8, addend: 0x0, symName: _sharedReporter, symObjAddr: 0xFD90, symBinAddr: 0x2F280, symSize: 0x0 }
   - { offset: 0x9C594, size: 0x8, addend: 0x0, symName: '+[SPLKPLCrashReporter sharedReporter]', symObjAddr: 0x12C, symBinAddr: 0x1888C, symSize: 0x30 }
-  - { offset: 0x9C5C0, size: 0x8, addend: 0x0, symName: _sharedReporter.onceLock, symObjAddr: 0xFDE8, symBinAddr: 0x2F288, symSize: 0x0 }
+  - { offset: 0x9C5C0, size: 0x8, addend: 0x0, symName: _sharedReporter.onceLock, symObjAddr: 0xFD98, symBinAddr: 0x2F288, symSize: 0x0 }
   - { offset: 0x9C602, size: 0x8, addend: 0x0, symName: '-[SPLKPLCrashReporter enableCrashReporterAndReturnError:]', symObjAddr: 0x438, symBinAddr: 0x18B98, symSize: 0x498 }
-  - { offset: 0x9C62E, size: 0x8, addend: 0x0, symName: '_enableCrashReporterAndReturnError:.enforceOne', symObjAddr: 0xFDF0, symBinAddr: 0x2F290, symSize: 0x0 }
+  - { offset: 0x9C62E, size: 0x8, addend: 0x0, symName: '_enableCrashReporterAndReturnError:.enforceOne', symObjAddr: 0xFDA0, symBinAddr: 0x2F290, symSize: 0x0 }
   - { offset: 0x9C64C, size: 0x8, addend: 0x0, symName: '_enableCrashReporterAndReturnError:.enforceOneLock', symObjAddr: 0x2038, symBinAddr: 0x2F1F0, symSize: 0x0 }
   - { offset: 0x9C79F, size: 0x8, addend: 0x0, symName: '-[SPLKPLCrashReporter generateLiveReportWithThread:exception:error:]', symObjAddr: 0xAFC, symBinAddr: 0x1925C, symSize: 0x43C }
   - { offset: 0x9CCC7, size: 0x8, addend: 0x0, symName: '-[SPLKPLCrashReporter(PrivateMethods) initWithBundle:configuration:]', symObjAddr: 0x133C, symBinAddr: 0x19A9C, symSize: 0x21C }
-  - { offset: 0x9CF0A, size: 0x8, addend: 0x0, symName: _shared_image_list, symObjAddr: 0xFDD0, symBinAddr: 0x2F270, symSize: 0x0 }
-  - { offset: 0x9CF4D, size: 0x8, addend: 0x0, symName: _signal_handler_context, symObjAddr: 0xFDF8, symBinAddr: 0x2F298, symSize: 0x0 }
+  - { offset: 0x9CF0A, size: 0x8, addend: 0x0, symName: _shared_image_list, symObjAddr: 0xFD80, symBinAddr: 0x2F270, symSize: 0x0 }
+  - { offset: 0x9CF4D, size: 0x8, addend: 0x0, symName: _signal_handler_context, symObjAddr: 0xFDA8, symBinAddr: 0x2F298, symSize: 0x0 }
   - { offset: 0x9D1C8, size: 0x8, addend: 0x0, symName: _image_add_callback, symObjAddr: 0x74, symBinAddr: 0x187D4, symSize: 0xA8 }
   - { offset: 0x9D31E, size: 0x8, addend: 0x0, symName: _monitored_signals, symObjAddr: 0x2078, symBinAddr: 0x1E800, symSize: 0x0 }
   - { offset: 0x9D334, size: 0x8, addend: 0x0, symName: _uncaught_exception_handler, symObjAddr: 0xAB4, symBinAddr: 0x19214, symSize: 0x34 }
-  - { offset: 0x9D358, size: 0x8, addend: 0x0, symName: _uncaught_exception_handler.exception_is_handled, symObjAddr: 0x10000, symBinAddr: 0x2F4A0, symSize: 0x0 }
+  - { offset: 0x9D358, size: 0x8, addend: 0x0, symName: _uncaught_exception_handler.exception_is_handled, symObjAddr: 0xFFB0, symBinAddr: 0x2F4A0, symSize: 0x0 }
   - { offset: 0x9D385, size: 0x8, addend: 0x0, symName: '-[SPLKPLCrashReporter generateLiveReportWithThread:]', symObjAddr: 0xAE8, symBinAddr: 0x19248, symSize: 0x8 }
-  - { offset: 0x9D39E, size: 0x8, addend: 0x0, symName: _crashCallbacks.1, symObjAddr: 0x10008, symBinAddr: 0x2F4A8, symSize: 0x0 }
-  - { offset: 0x9D3A9, size: 0x8, addend: 0x0, symName: _crashCallbacks.2, symObjAddr: 0x10010, symBinAddr: 0x2F4B0, symSize: 0x0 }
+  - { offset: 0x9D39E, size: 0x8, addend: 0x0, symName: _crashCallbacks.1, symObjAddr: 0xFFB8, symBinAddr: 0x2F4A8, symSize: 0x0 }
+  - { offset: 0x9D3A9, size: 0x8, addend: 0x0, symName: _crashCallbacks.2, symObjAddr: 0xFFC0, symBinAddr: 0x2F4B0, symSize: 0x0 }
   - { offset: 0x9D4B0, size: 0x8, addend: 0x0, symName: '+[SPLKPLCrashReporter initialize]', symObjAddr: 0x0, symBinAddr: 0x18760, symSize: 0x74 }
   - { offset: 0x9D5F7, size: 0x8, addend: 0x0, symName: _image_remove_callback, symObjAddr: 0x11C, symBinAddr: 0x1887C, symSize: 0x10 }
   - { offset: 0x9D684, size: 0x8, addend: 0x0, symName: '+[SPLKPLCrashReporter sharedReporter].cold.1', symObjAddr: 0x1A28, symBinAddr: 0x1B250, symSize: 0x14 }
@@ -673,11 +673,11 @@ relocations:
   - { offset: 0x9F441, size: 0x8, addend: 0x0, symName: _SPLKplcrash_populate_mach_error, symObjAddr: 0xC8, symBinAddr: 0x1A390, symSize: 0x90 }
   - { offset: 0x9F4C2, size: 0x8, addend: 0x0, symName: _SPLKplcrash_populate_posix_error, symObjAddr: 0x158, symBinAddr: 0x1A420, symSize: 0x90 }
   - { offset: 0x9F65C, size: 0x8, addend: 0x0, symName: _SPLKplcrash_signal_handler, symObjAddr: 0x0, symBinAddr: 0x1A4B0, symSize: 0x38 }
-  - { offset: 0x9F676, size: 0x8, addend: 0x0, symName: __ZL13sharedHandler, symObjAddr: 0x157C0, symBinAddr: 0x2F4B8, symSize: 0x0 }
+  - { offset: 0x9F676, size: 0x8, addend: 0x0, symName: __ZL13sharedHandler, symObjAddr: 0x15720, symBinAddr: 0x2F4B8, symSize: 0x0 }
   - { offset: 0x9F718, size: 0x8, addend: 0x0, symName: '-[SPLKPLCrashSignalHandler registerHandlerWithSignal:error:]', symObjAddr: 0x520, symBinAddr: 0x1A9D0, symSize: 0x1B0 }
   - { offset: 0x9F744, size: 0x8, addend: 0x0, symName: '__ZZ60-[SPLKPLCrashSignalHandler registerHandlerWithSignal:error:]E16registerHandlers', symObjAddr: 0xCA8, symBinAddr: 0x2F230, symSize: 0x0 }
   - { offset: 0x9FCBF, size: 0x8, addend: 0x0, symName: __ZL22shared_handler_contextv, symObjAddr: 0x28C, symBinAddr: 0x1A73C, symSize: 0x28 }
-  - { offset: 0x9FCEA, size: 0x8, addend: 0x0, symName: __MergedGlobals, symObjAddr: 0x157C8, symBinAddr: 0x2F4C0, symSize: 0x0 }
+  - { offset: 0x9FCEA, size: 0x8, addend: 0x0, symName: __MergedGlobals, symObjAddr: 0x15728, symBinAddr: 0x2F4C0, symSize: 0x0 }
   - { offset: 0xA1BDF, size: 0x8, addend: 0x0, symName: _SPLKplcrash_signal_handler, symObjAddr: 0x0, symBinAddr: 0x1A4B0, symSize: 0x38 }
   - { offset: 0xA1C61, size: 0x8, addend: 0x0, symName: __ZL26internal_callback_iteratoriP9__siginfoP17__darwin_ucontextPv, symObjAddr: 0x38, symBinAddr: 0x1A4E8, symSize: 0xDC }
   - { offset: 0xA21A6, size: 0x8, addend: 0x0, symName: _SPLKPLCrashSignalHandlerForward, symObjAddr: 0x114, symBinAddr: 0x1A5C4, symSize: 0x20 }

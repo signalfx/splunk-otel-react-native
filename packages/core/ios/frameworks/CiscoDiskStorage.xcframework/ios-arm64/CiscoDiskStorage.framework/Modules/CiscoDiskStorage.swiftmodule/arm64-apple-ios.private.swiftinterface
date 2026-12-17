@@ -10,9 +10,9 @@ import _StringProcessing
 import _SwiftConcurrencyShims
 public protocol DiskStorage {
   var statistics: (any CiscoDiskStorage::Statistics)? { get }
-  func insert<T>(_ value: T, forKey key: CiscoDiskStorage::KeyBuilder) throws where T : Swift::Decodable, T : Swift::Encodable
+  func insert(_ value: some Codable, forKey key: CiscoDiskStorage::KeyBuilder) throws
   func read<T>(forKey key: CiscoDiskStorage::KeyBuilder) throws -> T? where T : Swift::Decodable, T : Swift::Encodable
-  func update<T>(_ value: T, forKey key: CiscoDiskStorage::KeyBuilder) throws where T : Swift::Decodable, T : Swift::Encodable
+  func update(_ value: some Codable, forKey key: CiscoDiskStorage::KeyBuilder) throws
   func delete(forKey key: CiscoDiskStorage::KeyBuilder) throws
   func list(forKey key: CiscoDiskStorage::KeyBuilder) throws -> [CiscoDiskStorage::ItemInfo]
   func finalDestination(forKey key: CiscoDiskStorage::KeyBuilder) throws -> Foundation::URL
@@ -32,9 +32,9 @@ public struct DefaultPrefix : CiscoDiskStorage::Prefix {
     get
   }
   public init(prefix: any CiscoDiskStorage::Prefix, rules: CiscoDiskStorage::Rules, encryption: any CiscoEncryption::Encryption = DefaultEncryption(), useFileExtension: Swift::Bool = false)
-  final public func insert<T>(_ value: T, forKey key: CiscoDiskStorage::KeyBuilder) throws where T : Swift::Decodable, T : Swift::Encodable
+  final public func insert(_ value: some Codable, forKey key: CiscoDiskStorage::KeyBuilder) throws
   final public func read<T>(forKey key: CiscoDiskStorage::KeyBuilder) throws -> T? where T : Swift::Decodable, T : Swift::Encodable
-  final public func update<T>(_ value: T, forKey key: CiscoDiskStorage::KeyBuilder) throws where T : Swift::Decodable, T : Swift::Encodable
+  final public func update(_ value: some Codable, forKey key: CiscoDiskStorage::KeyBuilder) throws
   final public func delete(forKey key: CiscoDiskStorage::KeyBuilder) throws
   final public func list(forKey key: CiscoDiskStorage::KeyBuilder) throws -> [CiscoDiskStorage::ItemInfo]
   final public func finalDestination(forKey key: CiscoDiskStorage::KeyBuilder) throws -> Foundation::URL

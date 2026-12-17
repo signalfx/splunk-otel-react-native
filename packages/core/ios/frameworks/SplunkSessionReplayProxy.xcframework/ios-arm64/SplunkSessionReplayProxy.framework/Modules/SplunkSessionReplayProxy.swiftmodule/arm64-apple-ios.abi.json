@@ -1254,6 +1254,7 @@
           "Final"
         ],
         "isExternal": true,
+        "hasMissingDesignatedInitializers": true,
         "conformances": [
           {
             "kind": "Conformance",
@@ -1359,9 +1360,9 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/ruzicka\/.codex\/worktrees\/release-2-4-3\/splunk-otel-ios\/SplunkSessionReplayProxy\/Sources\/SplunkSessionReplayProxy\/SessionReplay+Module.swift",
+      "filePath": "\/tmp\/splunk-otel-ios-2.6.0-release\/SplunkSessionReplayProxy\/Sources\/SplunkSessionReplayProxy\/SessionReplay+Module.swift",
       "kind": "BooleanLiteral",
-      "offset": 3670,
+      "offset": 3597,
       "length": 4,
       "value": "true"
     }

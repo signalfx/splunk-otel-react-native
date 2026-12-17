@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		HPq4E3pFLSaeSSjLfSuKo/SR+yE=
+		SkAZNK4lTxA5ZnuWrnC6BQkoabE=
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		yn3X1NBHlUr/m1vhB1ThuBA761g=
+		kcHm4U/gqDthWGOiVQVTu6WjPD8=
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		DggDVvO0W267epca136rnoZ7NkM=
+		DziEgomz6xOsmPLmhCS7qhRuBT4=
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		uzqWoXcWaVT2zOqEUhwqfU6tGTo=
+		OmXvEvVnEgHxpBrChLoRwX+pGI4=
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		yn3X1NBHlUr/m1vhB1ThuBA761g=
+		kcHm4U/gqDthWGOiVQVTu6WjPD8=
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		IWRwuQbMqj0ki9QUvlTdY402RSc=
+		dunMv0SlwQkDGEkWUVYVkVu+ZeE=
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/CiscoLogger.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		lbcB4oMHTdXlGjGkkUo6FD1mXtk=
+		k9jMUN8anyDoG3ZQbR79BL+s2tM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -74,7 +74,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pTZM6I5E9gGlPdPUF0DqRytdvG7qzheACO+3IkfA59c=
+			lMzYSnhuTgC6JC757f/Q3q2svxdRea55jHrSPTs71Ug=
 			</data>
 		</dict>
 		<key>Modules/CiscoLogger.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -88,7 +88,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mM2PyDPNp+EF1AnUpSmO5jFVKWIQRiYAVkmBinHM6u8=
+			qRqkblIW+FaJgo0GnpsBdS+Fh+Tvx9sjhSnwxEfgHlw=
 			</data>
 		</dict>
 		<key>Modules/CiscoLogger.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -102,14 +102,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			X3bkckQ05xf8kFlbgGXQe2a3s1lFYYsOMLQj37U/kZU=
+			oNH6nmrmB1YfhoLPE49oPIMd9/4nV5ysFy1e+mRDah8=
 			</data>
 		</dict>
 		<key>Modules/CiscoLogger.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pTZM6I5E9gGlPdPUF0DqRytdvG7qzheACO+3IkfA59c=
+			lMzYSnhuTgC6JC757f/Q3q2svxdRea55jHrSPTs71Ug=
 			</data>
 		</dict>
 		<key>Modules/CiscoLogger.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -123,7 +123,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EhnMC38F175Wyr6FygeeYGEZY4BPkIAWjsV+xX4ng5s=
+			/doL/d1pzGvqs60dK30BdzgC5LZsMSL5Ki5C+0IdHwo=
 			</data>
 		</dict>
 		<key>Modules/CiscoLogger.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -137,7 +137,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wXgACpxupl3vZ2GxfSPbalIOidQUkvb3kfKT8u8DufE=
+			PE/4OBypGenlvhdiLUfmU0np4NB1Ef1aULvQAqhSFgE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -46,14 +46,19 @@ Pod::Spec.new do |s|
     "ios/frameworks/OpenTelemetrySdk.xcframework",
     "ios/frameworks/SplunkCrashReporter.xcframework",
     "ios/frameworks/CiscoCommon.xcframework",
+    "ios/frameworks/CiscoDataExporter.xcframework",
     "ios/frameworks/CiscoDiskStorage.xcframework",
     "ios/frameworks/CiscoEncryption.xcframework",
     "ios/frameworks/CiscoInstanceManager.xcframework",
     "ios/frameworks/CiscoInteractions.xcframework",
     "ios/frameworks/CiscoLogger.xcframework",
     "ios/frameworks/CiscoRuntimeCache.xcframework",
+    "ios/frameworks/CiscoScreenshot.xcframework",
     "ios/frameworks/CiscoSessionReplay.xcframework",
-    "ios/frameworks/CiscoSwizzling.xcframework"
+    "ios/frameworks/CiscoSnapshotManager.xcframework",
+    "ios/frameworks/CiscoSwizzling.xcframework",
+    "ios/frameworks/CiscoVideoEncoder.xcframework",
+    "ios/frameworks/CiscoWireframe.xcframework"
 
   s.pod_target_xcconfig = {
     "DEFINES_MODULE" => "YES",

@@ -10,51 +10,55 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		n6tzme8Mv0runFUZ+ByvuZmgX1I=
+		qLaJpSvumdJ2xIpibst/Dx5lMaU=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		xbUUy9t4U0WNKIJ/zQleC5zd8bQ=
+		Nq84eHU6XY4svzU7daQIXxuf+lU=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		stGYpNU8gRSXjqJafOSy8lVNV7o=
+		PelOC2FcxFViTZEkLTTLUsqTdyE=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Dvckv4g9cGKbTO2Oa2eYdNJ9C8U=
+		h9Rggb9WGA7iFE4pSG991fO9gFE=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		stGYpNU8gRSXjqJafOSy8lVNV7o=
+		PelOC2FcxFViTZEkLTTLUsqTdyE=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5dpzFm8hLuOO0UaN5ADNT4pwQN0=
+		9uzYbLK38iTCiyhapqEV34U8Fyg=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		xbUUy9t4U0WNKIJ/zQleC5zd8bQ=
+		Nq84eHU6XY4svzU7daQIXxuf+lU=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		sV9fM5JhXCOXTHi6S87FMHJD8VU=
+		rrmne9K9nwTr+52hJjECm53pLiM=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		3W8PmrPV/uldZ4rFOnCiHLj8fIU=
+		Csbc5i4rY+gMnKPvlu3XIBkjhgk=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		sV9fM5JhXCOXTHi6S87FMHJD8VU=
+		rrmne9K9nwTr+52hJjECm53pLiM=
 		</data>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mUD3usfNnngarcAEIpAxKOBbkM4=
+		sBki3L7AuXl+heWr8qywwvPD+7U=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
 		TlFcvx1TgsTHRrW7kuhmrEZcGH0=
+		</data>
+		<key>PrivacyInfo.xcprivacy</key>
+		<data>
+		5gc9zQZeojQDs7p40TAlkI2RnnM=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -70,70 +74,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qGSzK13yDbDp2I5u9qYPzzT/PS5w4nH0f3ze6LepnFw=
+			TguSWbvXdxw8ZrElPg5vnhHOVgVOEb3NdMwJiJy2p8E=
 			</data>
 		</dict>
 		<key>Modules/CiscoInstanceManager.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kFHeGLwLgJ59JsWCrdOe/k7xDipamMQ1pKE/GnLmDN4=
+			hXZwI/XZ07a+7xtXwdZFiG9brhwQgwGMszRDNvt8eR4=
 			</data>
 		</dict>
 		<key>Modules/CiscoInstanceManager.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gwxO+6vbrBLsgahIVLOYjWV4FOtHg8nhyST4YWo/WTo=
+			d3QoJfpRgrOjcmM8Figa+rt3QmRfgd0BCalMgsOczlQ=
 			</data>
 		</dict>
 		<key>Modules/CiscoInstanceManager.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kFHeGLwLgJ59JsWCrdOe/k7xDipamMQ1pKE/GnLmDN4=
+			hXZwI/XZ07a+7xtXwdZFiG9brhwQgwGMszRDNvt8eR4=
 			</data>
 		</dict>
 		<key>Modules/CiscoInstanceManager.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			t0isnNbmzxwFN8qtJYDhRKkxtf3LgfQSpYTgfhCqLVw=
+			IDuPN8PyUuEnt6Xt+OFxe7mN2N07vgtijbRxY4N5gGs=
 			</data>
 		</dict>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qGSzK13yDbDp2I5u9qYPzzT/PS5w4nH0f3ze6LepnFw=
+			TguSWbvXdxw8ZrElPg5vnhHOVgVOEb3NdMwJiJy2p8E=
 			</data>
 		</dict>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pqEKSQcyskf2BLgBV9mB2EToBHXYFP59FIGq/HY9JUM=
+			6BVViiBT4RXGi0Jf+OAhaBKGlaBM8kOnTfoleQSBdSU=
 			</data>
 		</dict>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Qh7BFVW7qMKX3o3k+P8Xf0atL4VwoNd82XlicFGTpEo=
+			KYx6xKIYxZDVgEQUZBo2L80y/O7UObLTQDxzeE765ts=
 			</data>
 		</dict>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pqEKSQcyskf2BLgBV9mB2EToBHXYFP59FIGq/HY9JUM=
+			6BVViiBT4RXGi0Jf+OAhaBKGlaBM8kOnTfoleQSBdSU=
 			</data>
 		</dict>
 		<key>Modules/CiscoInstanceManager.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Kk2hkk1vBhDpiUXsLLgPb0jVcht6FGTNuKoxYH8JDSA=
+			7jOaTZjgvJzrvFG8xqwSQvz2CogeDtoX5JSj4jvKRq8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -141,6 +145,13 @@
 			<key>hash2</key>
 			<data>
 			XbTR2PgbaV3BsJvg0Gf9xWh/wpEd3DtNyP3QfWQtCKE=
+			</data>
+		</dict>
+		<key>PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			l8oKONNQFp/HxezzGrjTADla3tLWkuLtJw3jij5RSsQ=
 			</data>
 		</dict>
 	</dict>

@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		vb5iq1TxkziyD5vPgOpO4Ly7fJA=
+		jpr5zuvu21g8usTX9HEIY4xAr2k=
 		</data>
 		<key>Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		q+dCoOwIJLLjyJGqLu1MF1eZd54=
+		lRfzXWGjflpJB1Qs6roV11BB2pk=
 		</data>
 		<key>Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		RBhQFb0eKHGc7crHFh8TujoFFF0=
+		8vmkvjeH1idO7jz1sW9e9TXlUyE=
 		</data>
 		<key>Modules/SplunkSlowFrameDetector.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		q+dCoOwIJLLjyJGqLu1MF1eZd54=
+		lRfzXWGjflpJB1Qs6roV11BB2pk=
 		</data>
 		<key>Modules/SplunkSlowFrameDetector.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/SplunkSlowFrameDetector.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Xe6/DY81pvLd7GfAgI3+Uz8tKf8=
+		QsAZE6iTRLa/WFYmcI6wic4S3Mw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LR/sPjm1x+THtYv7A18QKItlOho2Q1+FPe/CLG4QW+Y=
+			VNV6S17DyLXIONgFIjgfMVbOLp1E/QgaJiTy4pnESGc=
 			</data>
 		</dict>
 		<key>Modules/SplunkSlowFrameDetector.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JX5ovqUZrZRdd+UeP+N0GHWYPJqufqOrsBH6OanRZjc=
+			4tpiZVR5LCamrfqn4LhZMZFwMm8FJqtfWyOak/4mUO0=
 			</data>
 		</dict>
 		<key>Modules/SplunkSlowFrameDetector.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LR/sPjm1x+THtYv7A18QKItlOho2Q1+FPe/CLG4QW+Y=
+			VNV6S17DyLXIONgFIjgfMVbOLp1E/QgaJiTy4pnESGc=
 			</data>
 		</dict>
 		<key>Modules/SplunkSlowFrameDetector.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KBIcAOZVfWDWoUIR+vRM4Z51v4WkiVu5tbzrMB5jOPA=
+			Xcz05DswMnKrZ0mgbeE4YCro8v109yRP6pJQyZqOR0U=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -29,7 +29,10 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
-        "moduleName": "CiscoDiskStorage"
+        "moduleName": "CiscoDiskStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "TypeDecl",
@@ -124,7 +127,7 @@
             "mangledName": "$s16CiscoDiskStorage0bC0P6insert_6forKeyyqd___AA0F7BuilderCtKSeRd__SERd__lF",
             "moduleName": "CiscoDiskStorage",
             "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : CiscoDiskStorage.DiskStorage, τ_1_0 : Swift.Decodable, τ_1_0 : Swift.Encodable>",
-            "sugared_genericSig": "<Self, T where Self : CiscoDiskStorage.DiskStorage, T : Swift.Decodable, T : Swift.Encodable>",
+            "sugared_genericSig": "<Self where Self : CiscoDiskStorage.DiskStorage>",
             "protocolReq": true,
             "declAttributes": [
               "RawDocComment"
@@ -199,7 +202,7 @@
             "mangledName": "$s16CiscoDiskStorage0bC0P6update_6forKeyyqd___AA0F7BuilderCtKSeRd__SERd__lF",
             "moduleName": "CiscoDiskStorage",
             "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : CiscoDiskStorage.DiskStorage, τ_1_0 : Swift.Decodable, τ_1_0 : Swift.Encodable>",
-            "sugared_genericSig": "<Self, T where Self : CiscoDiskStorage.DiskStorage, T : Swift.Decodable, T : Swift.Encodable>",
+            "sugared_genericSig": "<Self where Self : CiscoDiskStorage.DiskStorage>",
             "protocolReq": true,
             "declAttributes": [
               "RawDocComment"
@@ -493,7 +496,8 @@
             "mangledName": "$s16CiscoDiskStorage13DefaultPrefixV4pathSSvp",
             "moduleName": "CiscoDiskStorage",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -771,7 +775,6 @@
             "mangledName": "$s16CiscoDiskStorage010FilesystembC0C6insert_6forKeyyx_AA0G7BuilderCtKSeRzSERzlF",
             "moduleName": "CiscoDiskStorage",
             "genericSig": "<τ_0_0 where τ_0_0 : Swift.Decodable, τ_0_0 : Swift.Encodable>",
-            "sugared_genericSig": "<T where T : Swift.Decodable, T : Swift.Encodable>",
             "declAttributes": [
               "Final",
               "AccessControl",
@@ -813,7 +816,8 @@
             "sugared_genericSig": "<T where T : Swift.Decodable, T : Swift.Encodable>",
             "declAttributes": [
               "Final",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "throwing": true,
             "funcSelfKind": "NonMutating"
@@ -845,10 +849,10 @@
             "mangledName": "$s16CiscoDiskStorage010FilesystembC0C6update_6forKeyyx_AA0G7BuilderCtKSeRzSERzlF",
             "moduleName": "CiscoDiskStorage",
             "genericSig": "<τ_0_0 where τ_0_0 : Swift.Decodable, τ_0_0 : Swift.Encodable>",
-            "sugared_genericSig": "<T where T : Swift.Decodable, T : Swift.Encodable>",
             "declAttributes": [
               "Final",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "throwing": true,
             "funcSelfKind": "NonMutating"
@@ -876,7 +880,8 @@
             "moduleName": "CiscoDiskStorage",
             "declAttributes": [
               "Final",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "throwing": true,
             "funcSelfKind": "NonMutating"
@@ -913,7 +918,8 @@
             "moduleName": "CiscoDiskStorage",
             "declAttributes": [
               "Final",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "throwing": true,
             "funcSelfKind": "NonMutating"
@@ -942,7 +948,8 @@
             "moduleName": "CiscoDiskStorage",
             "declAttributes": [
               "Final",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "throwing": true,
             "funcSelfKind": "NonMutating"
@@ -2200,7 +2207,10 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
-        "moduleName": "CiscoDiskStorage"
+        "moduleName": "CiscoDiskStorage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "TypeDecl",
@@ -2821,51 +2831,51 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoDiskStorage\/Sources\/Writer\/FilesystemWriter\/Statistics\/FilesystemStatisticsManager.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoDiskStorage\/Sources\/Writer\/FilesystemWriter\/Statistics\/FilesystemStatisticsManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 884,
+      "offset": 1453,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoDiskStorage\/Sources\/Models\/Prefix\/DefaultPrefix.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoDiskStorage\/Sources\/Models\/Prefix\/DefaultPrefix.swift",
       "kind": "StringLiteral",
-      "offset": 234,
+      "offset": 808,
       "length": 3,
       "value": "\"\/\""
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoDiskStorage\/Sources\/FilesystemDiskStorage\/FilesystemDiskStorage.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoDiskStorage\/Sources\/FilesystemDiskStorage\/FilesystemDiskStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 1000,
+      "offset": 1642,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoDiskStorage\/Sources\/Models\/Prefix\/FilesystemPrefix.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoDiskStorage\/Sources\/Models\/Prefix\/FilesystemPrefix.swift",
       "kind": "StringLiteral",
-      "offset": 449,
+      "offset": 988,
       "length": 3,
       "value": "\"\/\""
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoDiskStorage\/Sources\/Models\/Prefix\/FilesystemPrefix.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoDiskStorage\/Sources\/Models\/Prefix\/FilesystemPrefix.swift",
       "kind": "IntegerLiteral",
-      "offset": 1063,
+      "offset": 1568,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoDiskStorage\/Sources\/Models\/Prefix\/FilesystemPrefix.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoDiskStorage\/Sources\/Models\/Prefix\/FilesystemPrefix.swift",
       "kind": "StringLiteral",
-      "offset": 1085,
+      "offset": 1590,
       "length": 9,
       "value": "\"default\""
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoDiskStorage\/Sources\/Statistics\/DiskStorageStatistics.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoDiskStorage\/Sources\/Statistics\/DiskStorageStatistics.swift",
       "kind": "BooleanLiteral",
-      "offset": 391,
+      "offset": 1220,
       "length": 5,
       "value": "false"
     }

@@ -1,6 +1,6 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/OpenTelemetryXCFrameworks-fqcwqdildqjbeeecvbpeenbwaqbw/Build/Intermediates.noindex/ArchiveIntermediates/OpenTelemetryApi/InstallationBuildProductsLocation/Library/Frameworks/OpenTelemetryApi.framework/OpenTelemetryApi'
+binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/OpenTelemetryXCFrameworks-dmvwjfsfkarrcrbyegmzzljelfuc/Build/Intermediates.noindex/ArchiveIntermediates/OpenTelemetryApi/InstallationBuildProductsLocation/Library/Frameworks/OpenTelemetryApi.framework/OpenTelemetryApi'
 relocations:
   - { offset: 0x2D16D, size: 0x8, addend: 0x0, symName: _OpenTelemetryApiVersionString, symObjAddr: 0x0, symBinAddr: 0x48200, symSize: 0x0 }
   - { offset: 0x2D1A4, size: 0x8, addend: 0x0, symName: _OpenTelemetryApiVersionNumber, symObjAddr: 0x48, symBinAddr: 0x48248, symSize: 0x0 }

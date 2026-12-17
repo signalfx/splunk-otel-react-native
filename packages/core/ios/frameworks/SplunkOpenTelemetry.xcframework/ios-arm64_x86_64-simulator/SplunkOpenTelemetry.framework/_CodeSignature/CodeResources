@@ -10,15 +10,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		2uGpx7aARzu66BBcnTIjUKX4J60=
+		KpduhZWvS2o9dE2fHgvvxXAzyRI=
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Rdc/MX59dnSc+EPnGqG5KOH1lgg=
+		iiuflBLGHcrKD6ZB1M1uPVP55Eg=
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		7Hv5pMmu655RUksZxDFLJAR4tjU=
+		X81d+3vs4Cy4RG8y+JYvbF5eYCc=
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		bx2zE0kPclPildHhFONXlswViuM=
+		d9mgtCDyorOygMmq5XTydzbvp4g=
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		G1BjkNL0M1zPfSEKImyybEnuIdA=
+		lcyEYTWRhO01KBAbEB81buml1Kc=
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Rdc/MX59dnSc+EPnGqG5KOH1lgg=
+		iiuflBLGHcrKD6ZB1M1uPVP55Eg=
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		iJvc/pbKqhMcm4sbDIc30DY0M+I=
+		s3OEldYxwjWIM8JyV5V1fDeuFvw=
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Xem7HhjP71BKXi1WWWUtWSigW5o=
+		heaq9x6h4aYyl5t4OXQ6XUOYXtQ=
 		</data>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		3RDAd3Ic9Ib1aMhWQdDpX0NFDEE=
+		uTGDeYpTq+QTDuBohITE2W/Sk2M=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,14 +70,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			um8/zxw6AGaR8X7vcz9WEqt0eq9ASVjqLZdG6ojsq84=
+			dp0MEPx0lfRB74W2oz5MksFfjmgmPmDLquTdlSGv1CU=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AA8HxIrfa4FRvLZlEnpLg/o6uwCErYdtpoGJeDrZdao=
+			x+z/uv+0syM5KzFj3F214GUB6tDlwzjF3Jr+BOvahWQ=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -91,28 +91,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iFxwbqDDExWEDsQKcOZ7O9LMeB61WCod5ahgeUwiK1I=
+			uGK7k86H73khbvkxJkziewt1pGBEzwh5bBFb0UZ8kRE=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7ddRGFHz2YFVTHVoE5Q0Oun4S+ZrlzjzcGJtfiwxvxg=
+			Ky0Evjo7Pv/2k8TWDKQ3fmrAt4SM5mzOj5OsyjwIbZA=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			um8/zxw6AGaR8X7vcz9WEqt0eq9ASVjqLZdG6ojsq84=
+			dp0MEPx0lfRB74W2oz5MksFfjmgmPmDLquTdlSGv1CU=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			g8NpFS6AdSjFzlnwhaGbsoR7/THEF7eEpw2deX3VrrI=
+			PlIHasd8N9ebjZfUSBItDqvL/j0e7oICIsJrIbLrmhg=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -126,14 +126,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Mj9EY8GyKtLgcekltJmU+R8yQyUqIZuL326iGvuPKyU=
+			3f7WCPw7RcWF+t0Nlr2ruqxcj5AgYec2X8hxiAzGgfc=
 			</data>
 		</dict>
 		<key>Modules/SplunkOpenTelemetry.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7ywGmXkoGkgVYxvQ1ru3uJFZ+GMPz3lY4UVFDRXNeeo=
+			hb6IjY9Ux2rQrniGGdTax+oGfLMBhZIfdUXowLYhtFA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

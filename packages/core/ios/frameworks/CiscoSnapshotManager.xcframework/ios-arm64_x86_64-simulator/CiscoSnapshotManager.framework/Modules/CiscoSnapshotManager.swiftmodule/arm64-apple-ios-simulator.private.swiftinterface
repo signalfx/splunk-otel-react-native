@@ -1,0 +1,95 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CiscoSnapshotManager
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import CiscoCommon
+import CiscoLogger
+import CiscoScreenshot
+import CiscoWireframe
+import Foundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public protocol SnapshotContext : AnyObject {
+  var snapshotLogAgent: any CiscoLogger::LogAgent { get }
+  var recordingMask: [CiscoWireframe::MaskRegion]? { get }
+  var firstResponderId: Swift::String? { get }
+  var isFocusCaptureEnabled: Swift::Bool { get }
+  var overlayColor: CiscoCommon::PlatformColor? { get }
+  var wireframeContext: any CiscoWireframe::WireframeContext { get }
+}
+extension CiscoSnapshotManager::SnapshotContext {
+  public var isFocusCaptureEnabled: Swift::Bool {
+    get
+  }
+}
+public protocol OperationConfig : Swift::Sendable {
+  var recordId: Swift::String { get }
+  var recordStart: Foundation::Date { get }
+  var videoBitrate: Swift::Int { get }
+  var adaptiveFramerate: Swift::Bool { get }
+  var capturingMode: CiscoSnapshotManager::CapturingMode { get }
+  var previousCapturingMode: CiscoSnapshotManager::CapturingMode? { get }
+}
+extension Dispatch::DispatchQueue {
+  public func debounceAsync(interval: Dispatch::DispatchTimeInterval, frontlineName: Swift::String, action: @escaping () -> Swift::Void)
+}
+final public class SnapshotManager : CiscoWireframe::SnapshotCoordinator {
+  final public var logAgent: any CiscoLogger::LogAgent {
+    get
+  }
+  final public var overlayColor: CiscoCommon::PlatformColor? {
+    get
+  }
+  final public var recordingMask: [CiscoWireframe::MaskRegion]? {
+    get
+  }
+  final public var firstResponderId: Swift::String? {
+    get
+  }
+  final public var isFocusCaptureEnabled: Swift::Bool {
+    get
+  }
+  public init(context: any CiscoSnapshotManager::SnapshotContext)
+  @objc deinit
+  final public func cancelPendingSnapshots()
+  final public func requestSnapshot(mode: CiscoSnapshotManager::CapturingMode, completion: @escaping ([CiscoWireframe::ApplicationSnapshot]?, CiscoScreenshot::ApplicationScreenshot?) -> Swift::Void)
+  final public func addAsyncViewSnapshot(operation: CiscoWireframe::AsyncViewSnapshotOperation)
+  final public func addAsyncScreenshot(operation: CiscoScreenshot::AsyncScreenshotOperation)
+}
+extension CiscoSnapshotManager::OperationConfig {
+  public var shouldRenderVideo: Swift::Bool {
+    get
+  }
+}
+extension CiscoSnapshotManager::OperationConfig {
+  public var shouldProcessWireframe: Swift::Bool {
+    get
+  }
+}
+public enum CapturingMode : Swift::Codable, Swift::Equatable, Swift::Sendable {
+  case wireframe
+  case nativeAndWireframe
+  case nothing
+  public static func == (a: CiscoSnapshotManager::CapturingMode, b: CiscoSnapshotManager::CapturingMode) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoSnapshotManager::CapturingMode {
+  public static let `default`: CiscoSnapshotManager::CapturingMode
+}
+extension CiscoSnapshotManager::CapturingMode {
+  public var isInWireframesGroup: Swift::Bool {
+    get
+  }
+  public var isInNativeGroup: Swift::Bool {
+    get
+  }
+}
+extension CiscoSnapshotManager::CapturingMode : Swift::Hashable {}

@@ -1,0 +1,67 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CiscoVideoEncoder
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import AVFoundation
+import CiscoCommon
+import CiscoDiskStorage
+import CiscoLogger
+import CoreGraphics
+import Foundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+final public class VideoFrame {
+  final public let image: CoreGraphics::CGImage
+  final public let geometry: CiscoCommon::ScreenGeometry
+  public init(image: CoreGraphics::CGImage, geometry: CiscoCommon::ScreenGeometry)
+  final public func isApplicable(with geometry: CiscoCommon::ScreenGeometry) -> Swift::Bool
+  @objc deinit
+}
+extension CiscoVideoEncoder::VideoFrame : Swift::CustomDebugStringConvertible {
+  final public var debugDescription: Swift::String {
+    get
+  }
+}
+public enum FramePosition {
+  case particular(CoreMedia::CMTime)
+  case opening
+  case closing(CoreMedia::CMTime)
+}
+@objc final public class AddImageOperation : CiscoCommon::BaseOperation, @unchecked Swift::Sendable {
+  public init(context: any CiscoVideoEncoder::VideoEncodingContext, record: any CiscoVideoEncoder::VideoRecord, image: CoreGraphics::CGImage, position: CiscoVideoEncoder::FramePosition, isRepeatedKeyframe: Swift::Bool, cacheToDisk: Swift::Bool = true)
+  override final public func perform()
+  @objc deinit
+}
+public protocol VideoRecord {
+  var id: Swift::String { get }
+  func cache(screenshot: CoreGraphics::CGImage, at timeMs: Swift::Int, to storage: any CiscoDiskStorage::DiskStorage, on queue: Dispatch::DispatchQueue, logger: Any?)
+  func cache(lastKeyframeTime timeMs: Swift::Int, to storage: any CiscoDiskStorage::DiskStorage, on queue: Dispatch::DispatchQueue)
+  func videoUrl(using storage: any CiscoDiskStorage::DiskStorage) -> Foundation::URL?
+}
+public protocol VideoEncodingContext : AnyObject {
+  var videoLogAgent: any CiscoLogger::LogAgent { get }
+  var videoCaches: CiscoVideoEncoder::VideoCaches { get }
+  var diskCache: any CiscoDiskStorage::DiskStorage { get }
+  var recordCacheQueue: Dispatch::DispatchQueue { get }
+}
+public typealias VideoWriter = (writer: AVFoundation::AVAssetWriter, adaptor: AVFoundation::AVAssetWriterInputPixelBufferAdaptor)
+final public class VideoCaches {
+  final public var writers: CiscoCommon::SynchronizedDictionary<Swift::String, CiscoVideoEncoder::VideoWriter>
+  final public var framesCounter: CiscoCommon::SynchronizedDictionary<Swift::String, Swift::Int>
+  final public var lastFrames: CiscoCommon::SynchronizedDictionary<Swift::String, CoreMedia::CMTime>
+  final public var lastFrame: CiscoVideoEncoder::VideoFrame?
+  public init()
+  @objc deinit
+}
+extension CiscoVideoEncoder::VideoCaches {
+  final public func clean(for recordId: Swift::String)
+}
+@objc final public class CloseRecordVideoOperation : CiscoCommon::BaseOperation, @unchecked Swift::Sendable {
+  final public var success: Swift::Bool
+  public init(context: any CiscoVideoEncoder::VideoEncodingContext, for recordId: Swift::String, at closed: CoreMedia::CMTime)
+  override final public func perform() throws
+  @objc deinit
+}

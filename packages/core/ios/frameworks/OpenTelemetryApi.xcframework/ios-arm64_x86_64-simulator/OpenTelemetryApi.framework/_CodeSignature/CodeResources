@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		n2ZxjvYigB1gENqNV2FQdqx2Qe0=
+		TFE3XVxvq5hRYAnIxwSxzewK284=
 		</data>
 		<key>Modules/OpenTelemetryApi.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Cv+6yQaK8lw+y7ib2EQNxyHhHFw=
+		OTn9dFLl9go/3z9hDLQqe6XWjK4=
 		</data>
 		<key>Modules/OpenTelemetryApi.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/OpenTelemetryApi.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		hh3ol9fpiaFkIgpgaWCziFDxNSc=
+		1ezUXspAOuBQkYP+l2icmzSGPcI=
 		</data>
 		<key>Modules/OpenTelemetryApi.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Cv+6yQaK8lw+y7ib2EQNxyHhHFw=
+		OTn9dFLl9go/3z9hDLQqe6XWjK4=
 		</data>
 		<key>Modules/OpenTelemetryApi.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/OpenTelemetryApi.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		t9Mtop25XWcXsMAykHf+do4gOjw=
+		gooP1hbcDFtIQxMm25n4lu22KL0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RI/vf8QaufStrdSfIo8l2QggSzWDkijUu+8TsGPqCB4=
+			fSHV90vsVcsZn4xjJuIHcL5WAddTPypFLD+f9yqeP8Q=
 			</data>
 		</dict>
 		<key>Modules/OpenTelemetryApi.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9iMgJtbIeBDnDlI7uy7NeVQ1Wfece1+0MZVdmZwdLvo=
+			Qx+KYfTMD5RGgoz90wBYydb0GukUb5dcnmsgh6OMLQ8=
 			</data>
 		</dict>
 		<key>Modules/OpenTelemetryApi.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RI/vf8QaufStrdSfIo8l2QggSzWDkijUu+8TsGPqCB4=
+			fSHV90vsVcsZn4xjJuIHcL5WAddTPypFLD+f9yqeP8Q=
 			</data>
 		</dict>
 		<key>Modules/OpenTelemetryApi.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4l/hzUSLF24yoJGtOxAf/WWoqh5rW0MqAkfG5Zps3ac=
+			Fk63FABaueMivnAsayH89qupKxVPKHOfNxsUb0sh1Iw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

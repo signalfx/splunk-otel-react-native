@@ -1,6 +1,6 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/SplunkAgentXCFrameworks-gzhodphkjcqheqajbzoftcftuydx/Build/Intermediates.noindex/ArchiveIntermediates/SplunkNavigation/InstallationBuildProductsLocation/Library/Frameworks/SplunkNavigation.framework/SplunkNavigation'
+binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/SplunkAgentXCFrameworks-cpxufxelafxidwanjxfmoloetugz/Build/Intermediates.noindex/ArchiveIntermediates/SplunkNavigation/InstallationBuildProductsLocation/Library/Frameworks/SplunkNavigation.framework/SplunkNavigation'
 relocations:
   - { offset: 0x50C4F, size: 0x8, addend: 0x0, symName: _SplunkNavigationVersionString, symObjAddr: 0x0, symBinAddr: 0x13D40, symSize: 0x0 }
   - { offset: 0x50C86, size: 0x8, addend: 0x0, symName: _SplunkNavigationVersionNumber, symObjAddr: 0x48, symBinAddr: 0x13D88, symSize: 0x0 }

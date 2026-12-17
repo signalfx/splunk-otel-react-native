@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		4ZPktjS8G5KZpiUANw4k8IPVxLI=
+		asWcV7Ju4Nng/YhlWKUQYHcEPo4=
 		</data>
 		<key>Modules/SplunkCrashReports.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		3wEMejO1jBZGG+Sa+eHWw0BDgjw=
+		NAD8BkBAWa2s5I6PZlIizBSARvc=
 		</data>
 		<key>Modules/SplunkCrashReports.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SplunkCrashReports.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		zJOy55YXHCSv2vdl+/ZMwsKSAtc=
+		o1MDh8EyLykqPrPNiK4kkQ74KbM=
 		</data>
 		<key>Modules/SplunkCrashReports.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		3wEMejO1jBZGG+Sa+eHWw0BDgjw=
+		NAD8BkBAWa2s5I6PZlIizBSARvc=
 		</data>
 		<key>Modules/SplunkCrashReports.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/SplunkCrashReports.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		66GNAdbx22Pj+LDm8a6TJH889dw=
+		4EeOKZL1HNf56h5kVtPTJuDXVaE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IAfpQTYld/rPzWG3aKZK7n6uXjf4mroGhOz8eOPiBxg=
+			5ClKmmlCUYwVx8ngftsdjzEZ2gqlJ2IX7zSSk/1qMfg=
 			</data>
 		</dict>
 		<key>Modules/SplunkCrashReports.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CknUlGp7u3SrKqayDQbWmjNvpj3/BFttQEvvZPGI6eA=
+			AWS8Trm0BohmxniTvNoQ/e4+PLNit4pTy9ETG8azZS8=
 			</data>
 		</dict>
 		<key>Modules/SplunkCrashReports.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IAfpQTYld/rPzWG3aKZK7n6uXjf4mroGhOz8eOPiBxg=
+			5ClKmmlCUYwVx8ngftsdjzEZ2gqlJ2IX7zSSk/1qMfg=
 			</data>
 		</dict>
 		<key>Modules/SplunkCrashReports.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IRgq17/zlBBxysblMreXo4MdAa/lB4ioCgW9OMG4ZBE=
+			OPRFEIEO5wb5puBH0jvHI6Zi+iL/202pjdl7Hwu9jnk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -465,6 +465,19 @@ SWIFT_CLASS_NAMED("AgentTestingObjC")
 /// returns:
 /// A newly initialized agent instance.
 + (SPLKAgent * _Nonnull)buildTestAgentWith:(SPLKAgentConfiguration * _Nullable)configuration testNamed:(NSString * _Nullable)named SWIFT_WARN_UNUSED_RESULT;
+/// Private method for creating test instances of the agent with optional Session Replay support.
+/// <em>Warning:</em> This method is not meant for client applications and may produce
+/// unexpected results, which are not supported by the product.
+/// \param configuration A <code>SPLKAgentConfiguration</code> for the initial SDK setup.
+///
+/// \param sessionReplay Whether an operational Session Replay proxy should be linked with the agent.
+///
+/// \param named A <code>NSString</code> with the name of the test being performed.
+///
+///
+/// returns:
+/// A newly initialized agent instance.
++ (SPLKAgent * _Nonnull)buildTestAgentWith:(SPLKAgentConfiguration * _Nullable)configuration sessionReplay:(BOOL)sessionReplay testNamed:(NSString * _Nullable)named SWIFT_WARN_UNUSED_RESULT;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
@@ -1123,7 +1136,7 @@ SWIFT_CLASS_NAMED("SessionReplayConfigurationObjC")
 /// once per Agent lifecycle and is not re-evaluated on session rotation.
 /// <ul>
 ///   <li>
-///     <code>nil</code> means the sampling rate is ignored (equivalent to <code>1</code>).
+///     <code>nil</code> uses the default sampling rate of <code>0.2</code> (20%).
 ///   </li>
 ///   <li>
 ///     Values outside the <code><0, 1></code> range are clamped.
@@ -1145,7 +1158,7 @@ SWIFT_CLASS_NAMED("SessionReplayConfigurationObjC")
 ///
 /// \param samplingRate An optional probability value in the <code><0, 1></code> range
 /// that controls whether session replay recording is enabled for the
-/// current app launch. Pass <code>nil</code> to ignore sampling (equivalent to <code>1</code>).
+/// current app launch. Pass <code>nil</code> to use the default rate of <code>0.2</code>.
 ///
 - (nonnull instancetype)initWithEnabled:(BOOL)isEnabled samplingRate:(NSNumber * _Nullable)samplingRate OBJC_DESIGNATED_INITIALIZER;
 @end
@@ -1168,6 +1181,28 @@ SWIFT_CLASS_NAMED("SessionReplayModuleCustomIdObjC")
 /// \param view A <code>UIView</code> instance to add or remove custom ID.
 ///
 - (void)setCustomID:(NSString * _Nullable)customId forView:(UIView * _Nonnull)view;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
+/// The interaction capture object controls which detected interaction categories are captured.
+SWIFT_CLASS_NAMED("SessionReplayModuleInteractionCaptureObjC")
+@interface SPLKSessionReplayModuleInteractionCapture : NSObject
+/// Indicates whether soft keyboard interactions are captured.
+@property (nonatomic, getter=isKeyboardEnabled) BOOL keyboardEnabled;
+/// Indicates whether pointer and touch interactions are captured.
+@property (nonatomic, getter=isTouchEnabled) BOOL touchEnabled;
+/// Indicates whether recognized gesture interactions are captured.
+/// Rage tap interactions are controlled separately by <code>rageTapEnabled</code>.
+@property (nonatomic, getter=isGestureEnabled) BOOL gestureEnabled;
+/// Indicates whether focus-change interactions are captured.
+@property (nonatomic, getter=isFocusEnabled) BOOL focusEnabled;
+/// Indicates whether rage tap interactions are captured.
+@property (nonatomic, getter=isRageTapEnabled) BOOL rageTapEnabled;
+/// Enables capture for every configurable interaction category.
+- (void)enableAll;
+/// Disables capture for every configurable interaction category.
+- (void)disableAll;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
@@ -1204,6 +1239,8 @@ SWIFT_CLASS_NAMED("SessionReplayModuleObjC")
 /// The Session Replay preferences object represents the preferred settings related to the module.
 SWIFT_CLASS_NAMED("SessionReplayModulePreferencesObjC")
 @interface SPLKSessionReplayModulePreferences : NSObject
+/// Configuration that controls which detected interaction categories are captured.
+@property (nonatomic, readonly, strong) SPLKSessionReplayModuleInteractionCapture * _Nonnull interactionCapture;
 /// The video rendering mode for captured data.
 /// A <code>NSNumber</code> which value can be mapped to the <code>SPLKRenderingMode</code> constants.
 @property (nonatomic, strong) NSNumber * _Nullable renderingMode;
@@ -1287,7 +1324,7 @@ SWIFT_CLASS_NAMED("SessionReplayModuleStateObjC")
 /// the session replay recording is enabled for the current app launch.
 /// The sampling decision is made once per Agent lifecycle and is not
 /// re-evaluated on session rotation.
-/// A value in the <code><0, 1></code> range. Defaults to <code>1.0</code>.
+/// A value in the <code><0, 1></code> range. Defaults to <code>0.2</code>.
 @property (nonatomic, readonly) double samplingRate;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");

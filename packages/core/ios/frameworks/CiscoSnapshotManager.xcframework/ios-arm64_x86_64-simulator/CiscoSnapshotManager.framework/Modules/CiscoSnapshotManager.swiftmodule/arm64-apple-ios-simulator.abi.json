@@ -1,0 +1,2314 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "CiscoSnapshotManager",
+    "printedName": "CiscoSnapshotManager",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoScreenshot",
+        "printedName": "CiscoScreenshot",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoWireframe",
+        "printedName": "CiscoWireframe",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoLogger",
+        "printedName": "CiscoLogger",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoWireframe",
+        "printedName": "CiscoWireframe",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SnapshotContext",
+        "printedName": "SnapshotContext",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "snapshotLogAgent",
+            "printedName": "snapshotLogAgent",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LogAgent",
+                "printedName": "any CiscoLogger.LogAgent",
+                "usr": "s:11CiscoLogger8LogAgentP"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0B7ContextP16snapshotLogAgent0A6Logger0fG0_pvp",
+            "mangledName": "$s20CiscoSnapshotManager0B7ContextP16snapshotLogAgent0A6Logger0fG0_pvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LogAgent",
+                    "printedName": "any CiscoLogger.LogAgent",
+                    "usr": "s:11CiscoLogger8LogAgentP"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0B7ContextP16snapshotLogAgent0A6Logger0fG0_pvg",
+                "mangledName": "$s20CiscoSnapshotManager0B7ContextP16snapshotLogAgent0A6Logger0fG0_pvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.SnapshotContext>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.SnapshotContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "recordingMask",
+            "printedName": "recordingMask",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[CiscoWireframe.MaskRegion]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CiscoWireframe.MaskRegion]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MaskRegion",
+                        "printedName": "CiscoWireframe.MaskRegion",
+                        "usr": "s:14CiscoWireframe10MaskRegionV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0B7ContextP13recordingMaskSay0A9Wireframe0F6RegionVGSgvp",
+            "mangledName": "$s20CiscoSnapshotManager0B7ContextP13recordingMaskSay0A9Wireframe0F6RegionVGSgvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[CiscoWireframe.MaskRegion]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[CiscoWireframe.MaskRegion]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "MaskRegion",
+                            "printedName": "CiscoWireframe.MaskRegion",
+                            "usr": "s:14CiscoWireframe10MaskRegionV"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0B7ContextP13recordingMaskSay0A9Wireframe0F6RegionVGSgvg",
+                "mangledName": "$s20CiscoSnapshotManager0B7ContextP13recordingMaskSay0A9Wireframe0F6RegionVGSgvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.SnapshotContext>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.SnapshotContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "firstResponderId",
+            "printedName": "firstResponderId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0B7ContextP16firstResponderIdSSSgvp",
+            "mangledName": "$s20CiscoSnapshotManager0B7ContextP16firstResponderIdSSSgvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0B7ContextP16firstResponderIdSSSgvg",
+                "mangledName": "$s20CiscoSnapshotManager0B7ContextP16firstResponderIdSSSgvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.SnapshotContext>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.SnapshotContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isFocusCaptureEnabled",
+            "printedName": "isFocusCaptureEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0B7ContextP21isFocusCaptureEnabledSbvp",
+            "mangledName": "$s20CiscoSnapshotManager0B7ContextP21isFocusCaptureEnabledSbvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0B7ContextP21isFocusCaptureEnabledSbvg",
+                "mangledName": "$s20CiscoSnapshotManager0B7ContextP21isFocusCaptureEnabledSbvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.SnapshotContext>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.SnapshotContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "overlayColor",
+            "printedName": "overlayColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0B7ContextP12overlayColorSo7UIColorCSgvp",
+            "mangledName": "$s20CiscoSnapshotManager0B7ContextP12overlayColorSo7UIColorCSgvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIColor?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIColor",
+                        "printedName": "UIKit.UIColor",
+                        "usr": "c:objc(cs)UIColor"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0B7ContextP12overlayColorSo7UIColorCSgvg",
+                "mangledName": "$s20CiscoSnapshotManager0B7ContextP12overlayColorSo7UIColorCSgvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.SnapshotContext>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.SnapshotContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "wireframeContext",
+            "printedName": "wireframeContext",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WireframeContext",
+                "printedName": "any CiscoWireframe.WireframeContext",
+                "usr": "s:14CiscoWireframe0B7ContextP"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0B7ContextP09wireframeD00A9Wireframe0fD0_pvp",
+            "mangledName": "$s20CiscoSnapshotManager0B7ContextP09wireframeD00A9Wireframe0fD0_pvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WireframeContext",
+                    "printedName": "any CiscoWireframe.WireframeContext",
+                    "usr": "s:14CiscoWireframe0B7ContextP"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0B7ContextP09wireframeD00A9Wireframe0fD0_pvg",
+                "mangledName": "$s20CiscoSnapshotManager0B7ContextP09wireframeD00A9Wireframe0fD0_pvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.SnapshotContext>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.SnapshotContext>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isFocusCaptureEnabled",
+            "printedName": "isFocusCaptureEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0B7ContextPAAE21isFocusCaptureEnabledSbvp",
+            "mangledName": "$s20CiscoSnapshotManager0B7ContextPAAE21isFocusCaptureEnabledSbvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0B7ContextPAAE21isFocusCaptureEnabledSbvg",
+                "mangledName": "$s20CiscoSnapshotManager0B7ContextPAAE21isFocusCaptureEnabledSbvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.SnapshotContext>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.SnapshotContext>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:20CiscoSnapshotManager0B7ContextP",
+        "mangledName": "$s20CiscoSnapshotManager0B7ContextP",
+        "moduleName": "CiscoSnapshotManager",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OperationConfig",
+        "printedName": "OperationConfig",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "recordId",
+            "printedName": "recordId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager15OperationConfigP8recordIdSSvp",
+            "mangledName": "$s20CiscoSnapshotManager15OperationConfigP8recordIdSSvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager15OperationConfigP8recordIdSSvg",
+                "mangledName": "$s20CiscoSnapshotManager15OperationConfigP8recordIdSSvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.OperationConfig>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.OperationConfig>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "recordStart",
+            "printedName": "recordStart",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager15OperationConfigP11recordStart10Foundation4DateVvp",
+            "mangledName": "$s20CiscoSnapshotManager15OperationConfigP11recordStart10Foundation4DateVvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager15OperationConfigP11recordStart10Foundation4DateVvg",
+                "mangledName": "$s20CiscoSnapshotManager15OperationConfigP11recordStart10Foundation4DateVvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.OperationConfig>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.OperationConfig>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "videoBitrate",
+            "printedName": "videoBitrate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager15OperationConfigP12videoBitrateSivp",
+            "mangledName": "$s20CiscoSnapshotManager15OperationConfigP12videoBitrateSivp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager15OperationConfigP12videoBitrateSivg",
+                "mangledName": "$s20CiscoSnapshotManager15OperationConfigP12videoBitrateSivg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.OperationConfig>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.OperationConfig>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "adaptiveFramerate",
+            "printedName": "adaptiveFramerate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager15OperationConfigP17adaptiveFramerateSbvp",
+            "mangledName": "$s20CiscoSnapshotManager15OperationConfigP17adaptiveFramerateSbvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager15OperationConfigP17adaptiveFramerateSbvg",
+                "mangledName": "$s20CiscoSnapshotManager15OperationConfigP17adaptiveFramerateSbvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.OperationConfig>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.OperationConfig>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "capturingMode",
+            "printedName": "capturingMode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CapturingMode",
+                "printedName": "CiscoSnapshotManager.CapturingMode",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager15OperationConfigP13capturingModeAA09CapturingG0Ovp",
+            "mangledName": "$s20CiscoSnapshotManager15OperationConfigP13capturingModeAA09CapturingG0Ovp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CapturingMode",
+                    "printedName": "CiscoSnapshotManager.CapturingMode",
+                    "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager15OperationConfigP13capturingModeAA09CapturingG0Ovg",
+                "mangledName": "$s20CiscoSnapshotManager15OperationConfigP13capturingModeAA09CapturingG0Ovg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.OperationConfig>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.OperationConfig>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "previousCapturingMode",
+            "printedName": "previousCapturingMode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CiscoSnapshotManager.CapturingMode?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CapturingMode",
+                    "printedName": "CiscoSnapshotManager.CapturingMode",
+                    "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager15OperationConfigP21previousCapturingModeAA0gH0OSgvp",
+            "mangledName": "$s20CiscoSnapshotManager15OperationConfigP21previousCapturingModeAA0gH0OSgvp",
+            "moduleName": "CiscoSnapshotManager",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CiscoSnapshotManager.CapturingMode?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CapturingMode",
+                        "printedName": "CiscoSnapshotManager.CapturingMode",
+                        "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager15OperationConfigP21previousCapturingModeAA0gH0OSgvg",
+                "mangledName": "$s20CiscoSnapshotManager15OperationConfigP21previousCapturingModeAA0gH0OSgvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.OperationConfig>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.OperationConfig>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "shouldRenderVideo",
+            "printedName": "shouldRenderVideo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager15OperationConfigPAAE17shouldRenderVideoSbvp",
+            "mangledName": "$s20CiscoSnapshotManager15OperationConfigPAAE17shouldRenderVideoSbvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager15OperationConfigPAAE17shouldRenderVideoSbvg",
+                "mangledName": "$s20CiscoSnapshotManager15OperationConfigPAAE17shouldRenderVideoSbvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.OperationConfig>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.OperationConfig>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "shouldProcessWireframe",
+            "printedName": "shouldProcessWireframe",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager15OperationConfigPAAE22shouldProcessWireframeSbvp",
+            "mangledName": "$s20CiscoSnapshotManager15OperationConfigPAAE22shouldProcessWireframeSbvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager15OperationConfigPAAE22shouldProcessWireframeSbvg",
+                "mangledName": "$s20CiscoSnapshotManager15OperationConfigPAAE22shouldProcessWireframeSbvg",
+                "moduleName": "CiscoSnapshotManager",
+                "genericSig": "<τ_0_0 where τ_0_0 : CiscoSnapshotManager.OperationConfig>",
+                "sugared_genericSig": "<Self where Self : CiscoSnapshotManager.OperationConfig>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:20CiscoSnapshotManager15OperationConfigP",
+        "mangledName": "$s20CiscoSnapshotManager15OperationConfigP",
+        "moduleName": "CiscoSnapshotManager",
+        "genericSig": "<τ_0_0 : Swift.Sendable>",
+        "sugared_genericSig": "<Self : Swift.Sendable>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoLogger",
+        "printedName": "CiscoLogger",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoScreenshot",
+        "printedName": "CiscoScreenshot",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoWireframe",
+        "printedName": "CiscoWireframe",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoScreenshot",
+        "printedName": "CiscoScreenshot",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoWireframe",
+        "printedName": "CiscoWireframe",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoLogger",
+        "printedName": "CiscoLogger",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoScreenshot",
+        "printedName": "CiscoScreenshot",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoWireframe",
+        "printedName": "CiscoWireframe",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SnapshotManager",
+        "printedName": "SnapshotManager",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "logAgent",
+            "printedName": "logAgent",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LogAgent",
+                "printedName": "any CiscoLogger.LogAgent",
+                "usr": "s:11CiscoLogger8LogAgentP"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0bC0C8logAgent0A6Logger03LogE0_pvp",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C8logAgent0A6Logger03LogE0_pvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LogAgent",
+                    "printedName": "any CiscoLogger.LogAgent",
+                    "usr": "s:11CiscoLogger8LogAgentP"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0bC0C8logAgent0A6Logger03LogE0_pvg",
+                "mangledName": "$s20CiscoSnapshotManager0bC0C8logAgent0A6Logger03LogE0_pvg",
+                "moduleName": "CiscoSnapshotManager",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "overlayColor",
+            "printedName": "overlayColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0bC0C12overlayColorSo7UIColorCSgvp",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C12overlayColorSo7UIColorCSgvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIColor?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIColor",
+                        "printedName": "UIKit.UIColor",
+                        "usr": "c:objc(cs)UIColor"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0bC0C12overlayColorSo7UIColorCSgvg",
+                "mangledName": "$s20CiscoSnapshotManager0bC0C12overlayColorSo7UIColorCSgvg",
+                "moduleName": "CiscoSnapshotManager",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "recordingMask",
+            "printedName": "recordingMask",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[CiscoWireframe.MaskRegion]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CiscoWireframe.MaskRegion]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MaskRegion",
+                        "printedName": "CiscoWireframe.MaskRegion",
+                        "usr": "s:14CiscoWireframe10MaskRegionV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0bC0C13recordingMaskSay0A9Wireframe0E6RegionVGSgvp",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C13recordingMaskSay0A9Wireframe0E6RegionVGSgvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[CiscoWireframe.MaskRegion]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[CiscoWireframe.MaskRegion]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "MaskRegion",
+                            "printedName": "CiscoWireframe.MaskRegion",
+                            "usr": "s:14CiscoWireframe10MaskRegionV"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0bC0C13recordingMaskSay0A9Wireframe0E6RegionVGSgvg",
+                "mangledName": "$s20CiscoSnapshotManager0bC0C13recordingMaskSay0A9Wireframe0E6RegionVGSgvg",
+                "moduleName": "CiscoSnapshotManager",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "firstResponderId",
+            "printedName": "firstResponderId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0bC0C16firstResponderIdSSSgvp",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C16firstResponderIdSSSgvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0bC0C16firstResponderIdSSSgvg",
+                "mangledName": "$s20CiscoSnapshotManager0bC0C16firstResponderIdSSSgvg",
+                "moduleName": "CiscoSnapshotManager",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isFocusCaptureEnabled",
+            "printedName": "isFocusCaptureEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager0bC0C21isFocusCaptureEnabledSbvp",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C21isFocusCaptureEnabledSbvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager0bC0C21isFocusCaptureEnabledSbvg",
+                "mangledName": "$s20CiscoSnapshotManager0bC0C21isFocusCaptureEnabledSbvg",
+                "moduleName": "CiscoSnapshotManager",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SnapshotManager",
+                "printedName": "CiscoSnapshotManager.SnapshotManager",
+                "usr": "s:20CiscoSnapshotManager0bC0C"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SnapshotContext",
+                "printedName": "any CiscoSnapshotManager.SnapshotContext",
+                "usr": "s:20CiscoSnapshotManager0B7ContextP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:20CiscoSnapshotManager0bC0C7contextAcA0B7Context_p_tcfc",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C7contextAcA0B7Context_p_tcfc",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "cancelPendingSnapshots",
+            "printedName": "cancelPendingSnapshots()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20CiscoSnapshotManager0bC0C22cancelPendingSnapshotsyyF",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C22cancelPendingSnapshotsyyF",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "requestSnapshot",
+            "printedName": "requestSnapshot(mode:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CapturingMode",
+                "printedName": "CiscoSnapshotManager.CapturingMode",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([CiscoWireframe.ApplicationSnapshot]?, CiscoScreenshot.ApplicationScreenshot?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "([CiscoWireframe.ApplicationSnapshot]?, CiscoScreenshot.ApplicationScreenshot?)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "[CiscoWireframe.ApplicationSnapshot]?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Array",
+                            "printedName": "[CiscoWireframe.ApplicationSnapshot]",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "ApplicationSnapshot",
+                                "printedName": "CiscoWireframe.ApplicationSnapshot",
+                                "usr": "s:14CiscoWireframe19ApplicationSnapshotC"
+                              }
+                            ],
+                            "usr": "s:Sa"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "CiscoScreenshot.ApplicationScreenshot?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "ApplicationScreenshot",
+                            "printedName": "CiscoScreenshot.ApplicationScreenshot",
+                            "usr": "s:15CiscoScreenshot011ApplicationB0C"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20CiscoSnapshotManager0bC0C07requestB04mode10completionyAA13CapturingModeO_ySay0A9Wireframe011ApplicationB0CGSg_0A10Screenshot0jK0CSgtctF",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C07requestB04mode10completionyAA13CapturingModeO_ySay0A9Wireframe011ApplicationB0CGSg_0A10Screenshot0jK0CSgtctF",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addAsyncViewSnapshot",
+            "printedName": "addAsyncViewSnapshot(operation:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AsyncViewSnapshotOperation",
+                "printedName": "CiscoWireframe.AsyncViewSnapshotOperation",
+                "usr": "c:@M@CiscoWireframe@objc(cs)AsyncViewSnapshotOperation"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20CiscoSnapshotManager0bC0C012addAsyncViewB09operationy0A9Wireframe0efB9OperationC_tF",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C012addAsyncViewB09operationy0A9Wireframe0efB9OperationC_tF",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addAsyncScreenshot",
+            "printedName": "addAsyncScreenshot(operation:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AsyncScreenshotOperation",
+                "printedName": "CiscoScreenshot.AsyncScreenshotOperation",
+                "usr": "c:@M@CiscoScreenshot@objc(cs)AsyncScreenshotOperation"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20CiscoSnapshotManager0bC0C18addAsyncScreenshot9operationy0aF00eF9OperationC_tF",
+            "mangledName": "$s20CiscoSnapshotManager0bC0C18addAsyncScreenshot9operationy0aF00eF9OperationC_tF",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:20CiscoSnapshotManager0bC0C",
+        "mangledName": "$s20CiscoSnapshotManager0bC0C",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "SnapshotCoordinator",
+            "printedName": "SnapshotCoordinator",
+            "usr": "s:14CiscoWireframe19SnapshotCoordinatorP",
+            "mangledName": "$s14CiscoWireframe19SnapshotCoordinatorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ScreenshotCoordinating",
+            "printedName": "ScreenshotCoordinating",
+            "usr": "s:15CiscoScreenshot0B12CoordinatingP",
+            "mangledName": "$s15CiscoScreenshot0B12CoordinatingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CapturingMode",
+        "printedName": "CapturingMode",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "wireframe",
+            "printedName": "wireframe",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoSnapshotManager.CapturingMode.Type) -> CiscoSnapshotManager.CapturingMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CapturingMode",
+                    "printedName": "CiscoSnapshotManager.CapturingMode",
+                    "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoSnapshotManager.CapturingMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CapturingMode",
+                        "printedName": "CiscoSnapshotManager.CapturingMode",
+                        "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO9wireframeyA2CmF",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO9wireframeyA2CmF",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "nativeAndWireframe",
+            "printedName": "nativeAndWireframe",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoSnapshotManager.CapturingMode.Type) -> CiscoSnapshotManager.CapturingMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CapturingMode",
+                    "printedName": "CiscoSnapshotManager.CapturingMode",
+                    "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoSnapshotManager.CapturingMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CapturingMode",
+                        "printedName": "CiscoSnapshotManager.CapturingMode",
+                        "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO18nativeAndWireframeyA2CmF",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO18nativeAndWireframeyA2CmF",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "nothing",
+            "printedName": "nothing",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoSnapshotManager.CapturingMode.Type) -> CiscoSnapshotManager.CapturingMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CapturingMode",
+                    "printedName": "CiscoSnapshotManager.CapturingMode",
+                    "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoSnapshotManager.CapturingMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CapturingMode",
+                        "printedName": "CiscoSnapshotManager.CapturingMode",
+                        "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO7nothingyA2CmF",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO7nothingyA2CmF",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO9hashValueSivp",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO9hashValueSivp",
+            "moduleName": "CiscoSnapshotManager",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO9hashValueSivg",
+                "mangledName": "$s20CiscoSnapshotManager13CapturingModeO9hashValueSivg",
+                "moduleName": "CiscoSnapshotManager",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO4hash4intoys6HasherVz_tF",
+            "moduleName": "CiscoSnapshotManager",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CapturingMode",
+                "printedName": "CiscoSnapshotManager.CapturingMode",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO4fromACs7Decoder_p_tKcfc",
+            "moduleName": "CiscoSnapshotManager",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO6encode2toys7Encoder_p_tKF",
+            "moduleName": "CiscoSnapshotManager",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CapturingMode",
+                "printedName": "CiscoSnapshotManager.CapturingMode",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CapturingMode",
+                "printedName": "CiscoSnapshotManager.CapturingMode",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO2eeoiySbAC_ACtFZ",
+            "moduleName": "CiscoSnapshotManager",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "default",
+            "printedName": "default",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CapturingMode",
+                "printedName": "CiscoSnapshotManager.CapturingMode",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO7defaultACvpZ",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO7defaultACvpZ",
+            "moduleName": "CiscoSnapshotManager",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CapturingMode",
+                    "printedName": "CiscoSnapshotManager.CapturingMode",
+                    "usr": "s:20CiscoSnapshotManager13CapturingModeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO7defaultACvgZ",
+                "mangledName": "$s20CiscoSnapshotManager13CapturingModeO7defaultACvgZ",
+                "moduleName": "CiscoSnapshotManager",
+                "static": true,
+                "implicit": true,
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInWireframesGroup",
+            "printedName": "isInWireframesGroup",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO19isInWireframesGroupSbvp",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO19isInWireframesGroupSbvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO19isInWireframesGroupSbvg",
+                "mangledName": "$s20CiscoSnapshotManager13CapturingModeO19isInWireframesGroupSbvg",
+                "moduleName": "CiscoSnapshotManager",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInNativeGroup",
+            "printedName": "isInNativeGroup",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20CiscoSnapshotManager13CapturingModeO15isInNativeGroupSbvp",
+            "mangledName": "$s20CiscoSnapshotManager13CapturingModeO15isInNativeGroupSbvp",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20CiscoSnapshotManager13CapturingModeO15isInNativeGroupSbvg",
+                "mangledName": "$s20CiscoSnapshotManager13CapturingModeO15isInNativeGroupSbvg",
+                "moduleName": "CiscoSnapshotManager",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:20CiscoSnapshotManager13CapturingModeO",
+        "mangledName": "$s20CiscoSnapshotManager13CapturingModeO",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoWireframe",
+        "printedName": "CiscoWireframe",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoWireframe",
+        "printedName": "CiscoWireframe",
+        "declKind": "Import",
+        "moduleName": "CiscoSnapshotManager",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DispatchQueue",
+        "printedName": "DispatchQueue",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "debounceAsync",
+            "printedName": "debounceAsync(interval:frontlineName:action:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DispatchTimeInterval",
+                "printedName": "Dispatch.DispatchTimeInterval",
+                "usr": "s:8Dispatch0A12TimeIntervalO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:So17OS_dispatch_queueC20CiscoSnapshotManagerE13debounceAsync8interval13frontlineName6actiony8Dispatch0M12TimeIntervalO_SSyyctF",
+            "mangledName": "$sSo17OS_dispatch_queueC20CiscoSnapshotManagerE13debounceAsync8interval13frontlineName6actiony8Dispatch0M12TimeIntervalO_SSyyctF",
+            "moduleName": "CiscoSnapshotManager",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:objc(cs)OS_dispatch_queue",
+        "moduleName": "Dispatch",
+        "isOpen": true,
+        "objc_name": "OS_dispatch_queue",
+        "declAttributes": [
+          "ObjC",
+          "SynthesizedProtocol",
+          "HasMissingDesignatedInitializers",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)OS_dispatch_object",
+        "isExternal": true,
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "Dispatch.DispatchObject",
+          "os_object.OS_object",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Scheduler",
+            "printedName": "Scheduler",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "SchedulerTimeType",
+                "printedName": "SchedulerTimeType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SchedulerTimeType",
+                    "printedName": "Dispatch.DispatchQueue.SchedulerTimeType",
+                    "usr": "s:So17OS_dispatch_queueC8DispatchE17SchedulerTimeTypeV"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "SchedulerOptions",
+                "printedName": "SchedulerOptions",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SchedulerOptions",
+                    "printedName": "Dispatch.DispatchQueue.SchedulerOptions",
+                    "usr": "s:So17OS_dispatch_queueC8DispatchE16SchedulerOptionsV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7Combine9SchedulerP",
+            "mangledName": "$s7Combine9SchedulerP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Executor",
+            "printedName": "Executor",
+            "usr": "s:ScF",
+            "mangledName": "$sScF"
+          },
+          {
+            "kind": "Conformance",
+            "name": "TaskExecutor",
+            "printedName": "TaskExecutor",
+            "usr": "s:Sch",
+            "mangledName": "$sSch"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSnapshotManager\/Sources\/Extensions\/DispatchQueue+Debounce.swift",
+      "kind": "StringLiteral",
+      "offset": 760,
+      "length": 15,
+      "value": "\"debounceTimes\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSnapshotManager\/Sources\/SnapshotCaptureSession.swift",
+      "kind": "Array",
+      "offset": 1911,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSnapshotManager\/Sources\/SnapshotCaptureSession.swift",
+      "kind": "Array",
+      "offset": 2011,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSnapshotManager\/Sources\/SnapshotCaptureSession.swift",
+      "kind": "Dictionary",
+      "offset": 2063,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSnapshotManager\/Sources\/SnapshotCaptureSession.swift",
+      "kind": "StringLiteral",
+      "offset": 2354,
+      "length": 37,
+      "value": "\"SnapshotCaptureSession.Coordination\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSnapshotManager\/Sources\/SnapshotCaptureSession.swift",
+      "kind": "StringLiteral",
+      "offset": 2450,
+      "length": 35,
+      "value": "\"SnapshotCaptureSession.Operations\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSnapshotManager\/Sources\/SnapshotCaptureSession.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2511,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSnapshotManager\/Sources\/SnapshotCaptureSession.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2607,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSnapshotManager\/Sources\/SnapshotManager.swift",
+      "kind": "StringLiteral",
+      "offset": 1617,
+      "length": 27,
+      "value": "\"SnapshotManager.Lifecycle\""
+    }
+  ]
+}
