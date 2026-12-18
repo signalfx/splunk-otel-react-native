@@ -16,6 +16,7 @@
 
 import { createRunOncePlugin, type ConfigPlugin } from '@expo/config-plugins';
 import { withSplunkAndroid } from './withSplunkAndroid';
+import { withSplunkOkHttp } from './withSplunkOkHttp';
 
 // Read the package version to tag the plugin
 const pkg = require('../../package.json');
@@ -26,6 +27,8 @@ export interface SplunkOtelPluginProps {
    * Defaults to the official Splunk repository.
    */
   androidMavenRepository?: string;
+  /** Enable build-time OkHttp instrumentation in the generated Android app. */
+  androidOkHttpInstrumentation?: boolean;
 }
 
 /**
@@ -40,9 +43,10 @@ const withSplunkOtel: ConfigPlugin<SplunkOtelPluginProps | void> = (
 ) => {
   const pluginProps: SplunkOtelPluginProps = props ?? {};
 
-  config = withSplunkAndroid(config, pluginProps);
-
-  return config;
+  if (pluginProps.androidOkHttpInstrumentation === true) {
+    config = withSplunkOkHttp(config, pluginProps);
+  }
+  return withSplunkAndroid(config, pluginProps);
 };
 
 export default createRunOncePlugin(withSplunkOtel, pkg.name, pkg.version);
