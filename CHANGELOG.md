@@ -4,6 +4,30 @@
 
 * TBD
 
+## 1.4.1
+
+### `@splunk/otel-react-native`
+
+#### Added
+* **OkHttp request tracing for Expo Android apps.** Set `androidOkHttpInstrumentation: true` in the Splunk Expo config plugin options and prebuild adds the Splunk OkHttp Gradle plugin to the generated Android build files, at the version that matches the bundled Splunk Android RUM SDK. This traces requests made through OkHttp, including Expo's `fetch` and React Native's `XMLHttpRequest`. The option is off by default and requires Groovy Gradle files. After upgrading the SDK or turning the option off, run `npx expo prebuild --clean --platform android` to regenerate the Gradle setup.
+
+#### Changed
+* Bumped the native iOS RUM SDK to `2.6.0`. The pod now also vendors the `CiscoDataExporter`, `CiscoScreenshot`, `CiscoSnapshotManager`, `CiscoVideoEncoder` and `CiscoWireframe` frameworks that this SDK version depends on.
+* Bumped the native Splunk Android RUM SDK to `2.5.0`.
+
+#### Fixed
+* **Expo Android builds now enable core library desugaring.** During prebuild, the config plugin turns on `coreLibraryDesugaringEnabled` in the generated app `build.gradle` and adds the `desugar_jdk_libs` `2.1.5` dependency when the app does not declare one. Previously Expo apps failed the Android build unless they added this by hand. If the app Gradle file uses Kotlin DSL, has an unrecognized layout, or explicitly disables desugaring, prebuild leaves it unchanged and prints a warning pointing to the manual Android setup.
+* **Android empty attribute arrays are no longer ignored.** Setting a global attribute to an empty array previously did nothing on Android, so the old value kept being sent with telemetry. Empty arrays are now stored and replace the previous value, matching iOS. This applies to `setArray`, `setValue`, `setAll`, `setAllInNamespace` and initial `globalAttributes` in the agent configuration, and empty arrays in custom event, workflow, error and navigation attributes are now sent instead of dropped. To remove an attribute, use `remove` or pass `null`.
+
+#### Security
+* Updated development, build and example-app dependencies to resolve security advisories in `body-parser`, `cross-spawn`, `glob`, `joi`, `minimatch`, `node-gyp`, `plist`, `qs`, `tar` and `ws`, updated the Node.js toolchain to `22.23.4`, and removed expired audit exceptions ([#225](https://github.com/signalfx/splunk-otel-react-native/pull/225), [#226](https://github.com/signalfx/splunk-otel-react-native/pull/226), [#249](https://github.com/signalfx/splunk-otel-react-native/pull/249), [#250](https://github.com/signalfx/splunk-otel-react-native/pull/250), [#252](https://github.com/signalfx/splunk-otel-react-native/pull/252)). The runtime dependencies of the published packages are unchanged.
+
+### `@splunk/otel-session-replay-react-native`
+
+#### Changed
+* Uses the native iOS RUM SDK `2.6.0`, provided through `@splunk/otel-react-native`.
+* Bumped the native Splunk Android session replay SDK to `2.5.0`.
+
 ## 1.4.0
 
 ### `@splunk/otel-react-native`

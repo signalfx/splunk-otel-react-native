@@ -1939,7 +1939,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - SplunkOtelReactNative (1.4.0):
+  - SplunkOtelReactNative (1.4.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -1961,7 +1961,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - SplunkSessionReplay (1.4.0):
+  - SplunkSessionReplay (1.4.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
