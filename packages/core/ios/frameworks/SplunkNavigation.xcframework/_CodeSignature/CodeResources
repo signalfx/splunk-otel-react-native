@@ -10,11 +10,11 @@
 		</data>
 		<key>ios-arm64/SplunkNavigation.framework/Info.plist</key>
 		<data>
-		z1j7fCwxKBfVoke7pd/4BlqErZ8=
+		qRPBfF8cIQtZoe/0SmbDHdLxXjc=
 		</data>
 		<key>ios-arm64/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		yeBy4mv4XapLa7C4jI4oiOrQPzo=
+		dZMGy9P3edO2abM1/mRGjN7qcpI=
 		</data>
 		<key>ios-arm64/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64/SplunkNavigation.framework/SplunkNavigation</key>
 		<data>
-		yMCxJfB2PutDY1FNiqaFKmypg0c=
+		CjBQbMkdDWNEw3no0Teh8v220ug=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -42,11 +42,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/DWARF/SplunkNavigation</key>
 		<data>
-		6faCCWe7f2SGfrgUQA51Z+qrLSs=
+		ORfVim6DYRN4pjt5duBDdeLWEQQ=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkNavigation.yml</key>
 		<data>
-		HULoAxaaEbynghPbPpgYYHdzJl4=
+		AmWmOrlfn0UZwd+lmuDkDMdXT0w=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSwizzling.swiftinterface</key>
 		<data>
-		J3whYGqaM+ZnQheCGXXBGsA2awU=
+		fHK4Gy5y5x9JDPm4BYHELo/mtBo=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
 		<data>
@@ -66,11 +66,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/Info.plist</key>
 		<data>
-		yLoNDJXrXbQymtiaq8WqUfUVdDA=
+		sNHkPvwGuJYhunK4dY9tvmR1WXI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		yeBy4mv4XapLa7C4jI4oiOrQPzo=
+		dZMGy9P3edO2abM1/mRGjN7qcpI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -86,7 +86,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		yeBy4mv4XapLa7C4jI4oiOrQPzo=
+		dZMGy9P3edO2abM1/mRGjN7qcpI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -106,11 +106,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/SplunkNavigation</key>
 		<data>
-		vM/1g1xTni0v0MH4/vUxn7NtILo=
+		Inqqb7H1RvwtWKLxjk8RpFrhF3M=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/_CodeSignature/CodeResources</key>
 		<data>
-		zy7D2yQ6agmZTeQagdzjU0GuWUY=
+		eyg7HWbL9D+1WpEelva2mbGhsag=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -118,15 +118,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/DWARF/SplunkNavigation</key>
 		<data>
-		40RWsX7LBk2nGdM5ynZrMSftL1A=
+		82MrW/NlbFJrygAl38PDLVP9Y2k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkNavigation.yml</key>
 		<data>
-		n3ILB/pvdaaCHSeraUSWbJj91uc=
+		bHQD6RQT+ExtLVE89mwmoDlNXtE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkNavigation.yml</key>
 		<data>
-		QDCR77eX/sCPn1Nv/7cHCUUMZQ4=
+		0nVM0aUY/dhtCHK9MoTTStVn7VI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
 		<data>
@@ -134,7 +134,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSwizzling.swiftinterface</key>
 		<data>
-		RFbQI+SoDa8D0MOyw2Cno6S4hvk=
+		+/ucwVqxsvSL9+jR624oSkVYBCk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
 		<data>
@@ -146,7 +146,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/x86_64/CiscoSwizzling.swiftinterface</key>
 		<data>
-		lquM/gklJ6qT4wmM43A9h9Z0Eq4=
+		8sySX7sD+R3eEiT73ef+/YSbyZM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/x86_64/OpenTelemetryApi.swiftinterface</key>
 		<data>
@@ -166,14 +166,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VEtGPsbn2y4X53IWKRYpMZ7fJtJbzrlbMIHYkYcdexE=
+			rtxwUwQz854jBz9cSkwsyb+3/KHLjc7NRS2ut/dcinU=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			E5UT80gEBvlo/JgfH54hs3vnGLyxXfxp46MdcxTknVA=
+			p1tf4ZLnk13Vwe0POumb2r/TP31RKl+rqOC4FEWNXn8=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -208,7 +208,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YBFEbpAhvWpyL01lELe58YrJWCU5J+31/a0MUaj4onk=
+			VE2Vr9f8Q/vPtI0qkbJ6087pmS4NCzqQe/63O2tV1wY=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Info.plist</key>
@@ -222,14 +222,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			D0O4cGNJucTOg8Ca0IQFYlzAAqKJsLVkknJVnroJ9rw=
+			IjbF2gkEOw9ZCzFPBpaaiTefYEHkVbGCUdwjvHjWaoU=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkNavigation.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Mu8Yo4AyzYcHEFWk8n+AChZ0py4hTkowsVk7zoSXYss=
+			VcKWpoDHmn5v9C07bv4LIJJXx7s15Ro4sk7XFoZ8lHU=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
@@ -243,7 +243,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oB+iwK9P56aKPn8AtK/ckdOvfihtNB5SSmyt9jMv9Go=
+			DJDlX2TULirsKuhHO6HYuGGxG/6bgirsYLpjIUOqspw=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
@@ -264,14 +264,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			F9+3nxdyvLCEvpzWAGmXCHL2jR3ZpLZdwKSf5UzLpEk=
+			j+B16HVJwbYV0LtxJBmjRsNgA4P/jkbz3suK/j+h8dI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			E5UT80gEBvlo/JgfH54hs3vnGLyxXfxp46MdcxTknVA=
+			p1tf4ZLnk13Vwe0POumb2r/TP31RKl+rqOC4FEWNXn8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -299,7 +299,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			E5UT80gEBvlo/JgfH54hs3vnGLyxXfxp46MdcxTknVA=
+			p1tf4ZLnk13Vwe0POumb2r/TP31RKl+rqOC4FEWNXn8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/Modules/SplunkNavigation.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -334,14 +334,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			01oKWj0P0ZHIxUxp9kYPABJmbJxWdM8ILQ7X08P8s4Y=
+			G8C2v2WLcn2x9IGHu34i1ySF01qMhLOt/go6szjgYsE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkNavigation.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rkWKFx5K8lZo05/JnzPUWjrMexH76mappRg0tYC6xfw=
+			gdL6RdO62ub/IFhcpvOZ5AO9YokjNqkA0/iFjcbbnzk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Info.plist</key>
@@ -355,21 +355,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BLcQjRY/5ITknxCAFNHDG+InNwAgDLWSM39eMAYcc0g=
+			y4/oOAn11+qS0p7A9qAu/vP5TtbnpKw+KCmnyiOXzZg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkNavigation.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ij/2lb/GW5aEPjunoG9sHh4wXshn/u8ELwGH9vr2Vi0=
+			FH9HGDmkWXKuKvOl8gbiv87omVpjVYKlrLLSut5VfKI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkNavigation.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CKBnRBZNNDKHHaVRcaPj5wLIDHkPuwS+CocNNqLKCy4=
+			Oyr565ATyDIVbI0CeBTswbE2UpUvTMShbFjF5gYEv1Q=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
@@ -383,7 +383,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NxxvFW7FF+8lB9280zUKJ3xZBNjeF22fMgytiyNLzIc=
+			orNd6PWSSZxgcoBPaXxoD9/gpGx00orJFCtBEuSl83E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
@@ -404,7 +404,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Pi94vtQFEWlfv4O9aZ1JsA77sjhGy8fG2h6+7pEzXfo=
+			outpvkxZQf/B0oD+BA1s9pbAgOhD9o7JDmbwCaXYt1s=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkNavigation.framework.dSYM/Contents/Resources/Swift/x86_64/OpenTelemetryApi.swiftinterface</key>

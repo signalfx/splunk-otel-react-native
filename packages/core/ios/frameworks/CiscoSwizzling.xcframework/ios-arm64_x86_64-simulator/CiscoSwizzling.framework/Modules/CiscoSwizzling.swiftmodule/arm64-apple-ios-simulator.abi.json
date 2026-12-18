@@ -146,7 +146,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling25NavigationActionEventTypeO11viewDidLoadyA2CmF",
             "mangledName": "$s14CiscoSwizzling25NavigationActionEventTypeO11viewDidLoadyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -183,7 +186,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling25NavigationActionEventTypeO13viewDidAppearyA2CmF",
             "mangledName": "$s14CiscoSwizzling25NavigationActionEventTypeO13viewDidAppearyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -220,7 +226,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling25NavigationActionEventTypeO16viewDidDisappearyA2CmF",
             "mangledName": "$s14CiscoSwizzling25NavigationActionEventTypeO16viewDidDisappearyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -257,7 +266,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling25NavigationActionEventTypeO18viewWillTransitionyA2CmF",
             "mangledName": "$s14CiscoSwizzling25NavigationActionEventTypeO18viewWillTransitionyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -294,7 +306,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling25NavigationActionEventTypeO17viewDidTransitionyA2CmF",
             "mangledName": "$s14CiscoSwizzling25NavigationActionEventTypeO17viewDidTransitionyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -331,7 +346,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling25NavigationActionEventTypeO31willTransitionToTraitCollectionyA2CmF",
             "mangledName": "$s14CiscoSwizzling25NavigationActionEventTypeO31willTransitionToTraitCollectionyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -368,7 +386,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling25NavigationActionEventTypeO30didTransitionToTraitCollectionyA2CmF",
             "mangledName": "$s14CiscoSwizzling25NavigationActionEventTypeO30didTransitionToTraitCollectionyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -405,7 +426,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling25NavigationActionEventTypeO28navigationControllerWillShowyA2CmF",
             "mangledName": "$s14CiscoSwizzling25NavigationActionEventTypeO28navigationControllerWillShowyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -442,7 +466,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling25NavigationActionEventTypeO27navigationControllerDidShowyA2CmF",
             "mangledName": "$s14CiscoSwizzling25NavigationActionEventTypeO27navigationControllerDidShowyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Function",
@@ -880,6 +907,10 @@
             "usr": "s:14CiscoSwizzling21NavigationActionEventPAAE30navigationControllerIdentifierSOSgvp",
             "mangledName": "$s14CiscoSwizzling21NavigationActionEventPAAE30navigationControllerIdentifierSOSgvp",
             "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
             "isFromExtension": true,
             "accessors": [
               {
@@ -1002,7 +1033,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27PresentationActionEventTypeO21presentationWillBeginyA2CmF",
             "mangledName": "$s14CiscoSwizzling27PresentationActionEventTypeO21presentationWillBeginyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -1039,7 +1073,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27PresentationActionEventTypeO18presentationDidEndyA2CmF",
             "mangledName": "$s14CiscoSwizzling27PresentationActionEventTypeO18presentationDidEndyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -1076,7 +1113,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27PresentationActionEventTypeO18dismissalWillBeginyA2CmF",
             "mangledName": "$s14CiscoSwizzling27PresentationActionEventTypeO18dismissalWillBeginyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -1113,7 +1153,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27PresentationActionEventTypeO15dismissalDidEndyA2CmF",
             "mangledName": "$s14CiscoSwizzling27PresentationActionEventTypeO15dismissalDidEndyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Function",
@@ -1690,7 +1733,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27LayoutUpdateActionEventTypeO08setNeedsC0yA2CmF",
             "mangledName": "$s14CiscoSwizzling27LayoutUpdateActionEventTypeO08setNeedsC0yA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -1727,7 +1773,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27LayoutUpdateActionEventTypeO15setNeedsDisplayyA2CmF",
             "mangledName": "$s14CiscoSwizzling27LayoutUpdateActionEventTypeO15setNeedsDisplayyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -1764,7 +1813,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27LayoutUpdateActionEventTypeO13didAddSubviewyA2CmF",
             "mangledName": "$s14CiscoSwizzling27LayoutUpdateActionEventTypeO13didAddSubviewyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -1801,7 +1853,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27LayoutUpdateActionEventTypeO17willRemoveSubviewyA2CmF",
             "mangledName": "$s14CiscoSwizzling27LayoutUpdateActionEventTypeO17willRemoveSubviewyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -1838,7 +1893,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27LayoutUpdateActionEventTypeO12addAnimationyA2CmF",
             "mangledName": "$s14CiscoSwizzling27LayoutUpdateActionEventTypeO12addAnimationyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -1875,7 +1933,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27LayoutUpdateActionEventTypeO15removeAnimationyA2CmF",
             "mangledName": "$s14CiscoSwizzling27LayoutUpdateActionEventTypeO15removeAnimationyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -1912,7 +1973,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27LayoutUpdateActionEventTypeO19removeAllAnimationsyA2CmF",
             "mangledName": "$s14CiscoSwizzling27LayoutUpdateActionEventTypeO19removeAllAnimationsyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Function",
@@ -2581,7 +2645,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27InteractionsActionEventTypeO04sendE0yA2CmF",
             "mangledName": "$s14CiscoSwizzling27InteractionsActionEventTypeO04sendE0yA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2618,7 +2685,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27InteractionsActionEventTypeO19interactWithElementyA2CmF",
             "mangledName": "$s14CiscoSwizzling27InteractionsActionEventTypeO19interactWithElementyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2655,7 +2725,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27InteractionsActionEventTypeO10enterFocusyA2CmF",
             "mangledName": "$s14CiscoSwizzling27InteractionsActionEventTypeO10enterFocusyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2692,7 +2765,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27InteractionsActionEventTypeO10leaveFocusyA2CmF",
             "mangledName": "$s14CiscoSwizzling27InteractionsActionEventTypeO10leaveFocusyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2729,7 +2805,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27InteractionsActionEventTypeO9selectRowyA2CmF",
             "mangledName": "$s14CiscoSwizzling27InteractionsActionEventTypeO9selectRowyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2766,7 +2845,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27InteractionsActionEventTypeO15actionTriggeredyA2CmF",
             "mangledName": "$s14CiscoSwizzling27InteractionsActionEventTypeO15actionTriggeredyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2803,7 +2885,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27InteractionsActionEventTypeO12keyboardShowyA2CmF",
             "mangledName": "$s14CiscoSwizzling27InteractionsActionEventTypeO12keyboardShowyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -2840,7 +2925,10 @@
             "declKind": "EnumElement",
             "usr": "s:14CiscoSwizzling27InteractionsActionEventTypeO12keyboardHideyA2CmF",
             "mangledName": "$s14CiscoSwizzling27InteractionsActionEventTypeO12keyboardHideyA2CmF",
-            "moduleName": "CiscoSwizzling"
+            "moduleName": "CiscoSwizzling",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Function",
@@ -3657,6 +3745,8 @@
         "usr": "s:14CiscoSwizzling0B0P",
         "mangledName": "$s14CiscoSwizzling0B0P",
         "moduleName": "CiscoSwizzling",
+        "genericSig": "<τ_0_0 : Swift.Sendable>",
+        "sugared_genericSig": "<Self : Swift.Sendable>",
         "declAttributes": [
           "AccessControl",
           "Custom",
@@ -3676,6 +3766,20 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -5613,16 +5717,6 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "CiscoSwizzling",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -7041,16 +7135,6 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "CiscoSwizzling",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
         "name": "CiscoCommon",
         "printedName": "CiscoCommon",
         "declKind": "Import",
@@ -7071,7 +7155,10 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
-        "moduleName": "CiscoSwizzling"
+        "moduleName": "CiscoSwizzling",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -7807,6 +7894,13 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -7842,135 +7936,135 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 369,
+      "offset": 873,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 441,
+      "offset": 945,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 532,
+      "offset": 1036,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 589,
+      "offset": 1093,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 698,
+      "offset": 1202,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 790,
+      "offset": 1294,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 878,
+      "offset": 1382,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/TouchData.swift",
       "kind": "IntegerLiteral",
-      "offset": 961,
+      "offset": 1465,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
       "kind": "IntegerLiteral",
-      "offset": 376,
+      "offset": 866,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
       "kind": "IntegerLiteral",
-      "offset": 450,
+      "offset": 940,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
       "kind": "IntegerLiteral",
-      "offset": 555,
+      "offset": 1045,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
       "kind": "IntegerLiteral",
-      "offset": 655,
+      "offset": 1145,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
       "kind": "IntegerLiteral",
-      "offset": 739,
+      "offset": 1229,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
       "kind": "IntegerLiteral",
-      "offset": 836,
+      "offset": 1326,
       "length": 2,
       "value": "11"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/Models\/InteractionData.swift",
       "kind": "IntegerLiteral",
-      "offset": 955,
+      "offset": 1445,
       "length": 2,
       "value": "14"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/SwizzleStreams\/Streams\/KeyboardSwizzleStream.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/SwizzleStreams\/Streams\/KeyboardSwizzleStream.swift",
       "kind": "BooleanLiteral",
-      "offset": 448,
+      "offset": 966,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/SwizzleStreams\/Streams\/UINavigationControllerSwizzleStream.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/SwizzleStreams\/Streams\/UINavigationControllerSwizzleStream.swift",
       "kind": "IntegerLiteral",
-      "offset": 800,
+      "offset": 1665,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/SwizzleStreams\/Streams\/UIWindowSwizzleStream.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/SwizzleStreams\/Streams\/UIWindowSwizzleStream.swift",
       "kind": "Array",
-      "offset": 623,
+      "offset": 1577,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoSwizzling\/Sources\/SwizzleStreams\/SwizzleUtils.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoSwizzling\/Sources\/SwizzleStreams\/SwizzleUtils.swift",
       "kind": "StringLiteral",
-      "offset": 3637,
+      "offset": 4155,
       "length": 28,
       "value": "\"__sl_inside_swizzle_flag__\""
     }

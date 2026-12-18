@@ -10,11 +10,11 @@
 		</data>
 		<key>ios-arm64/SplunkCustomTracking.framework/Info.plist</key>
 		<data>
-		7DQ2o04jTBlnbyp8tLNKIobEkJE=
+		0e6gHciSezHEcn4pYNeoNKoFcQk=
 		</data>
 		<key>ios-arm64/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		qKP1co+L1Rs3LiZs2BOb+WJt01k=
+		HweeDR9UNm/r4MDCuw2eCQ9zyZ8=
 		</data>
 		<key>ios-arm64/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64/SplunkCustomTracking.framework/SplunkCustomTracking</key>
 		<data>
-		jzv2jfI1b9iAF2ioZG9q3B42vEE=
+		HZSSrNkP7xPu1jrg8e9NdUBnNxE=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -42,11 +42,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/DWARF/SplunkCustomTracking</key>
 		<data>
-		CyznD62ELsow5eUHfOlDl+rpW0w=
+		OD8hIn2tQ799QDMZPoLBoDG6FHE=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkCustomTracking.yml</key>
 		<data>
-		5fWvN8BLZ7i7VTZhN0kCm4lZhHI=
+		39jOkkcx+mfCtvtRLNVGkeIfNyM=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/Info.plist</key>
 		<data>
-		U2sErYfx19xhJ5b/ehuOtmd6PVk=
+		D9HQ+2n/2j0To+1AGYVP/ptVWKg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		qKP1co+L1Rs3LiZs2BOb+WJt01k=
+		HweeDR9UNm/r4MDCuw2eCQ9zyZ8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		7mA4D9Gkq/cWdS+8XWB2X2lkYwc=
+		2PuW80xwnC/+Mlv6w2FWZmg6FX4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -102,11 +102,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/SplunkCustomTracking</key>
 		<data>
-		g7OsA6q38cEqrF3rt5/RJBWPBvg=
+		o36CRlyrn5u0VLvNLmmHnOndgkg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/_CodeSignature/CodeResources</key>
 		<data>
-		fTzRFBWHdWlIvsIjVg5yvgZtcbg=
+		hFI/e008ekKGnRB16mPZurDx1IA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -114,15 +114,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/DWARF/SplunkCustomTracking</key>
 		<data>
-		ZV2Sv7H6ggW0KVKhTrgfYqWRyRo=
+		v1Ik6E8cvUTdYe3eiMqh/Yj7J1I=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkCustomTracking.yml</key>
 		<data>
-		hHUNz2ddAmC5puigHKzgvvrQ+Q4=
+		t/RZvaMxWor97jHxkHJaTVwgSJo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkCustomTracking.yml</key>
 		<data>
-		yChpTEHx6xU9l4t/KDHvfD0o11A=
+		L03UJfreq/T7bO273V2/BD/CQQk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
 		<data>
@@ -154,14 +154,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TaFO6Yl5SyXECZGJzlg7av9G9e4Sna9Yur27XNBhnDw=
+			tUwpZJO17YNamLBsec+2fcNj14FWuGEpO+sn52FMNyk=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KV+2BFyS5xHqTB+71OzZw793+Y7+kPQUi1JogJSo7rU=
+			rMxgEesQGeTn8mDFl8NEhOluGa6cvPj23zCcYb/mVPA=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -196,7 +196,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gHfQblzI4+5w1TBDmpLfCZfCNeJDiJB/UFdyQQaHSEo=
+			q8/s+NPKKYLwZqLNAg3X17Q/lrZIQ2bNvpgIget6/68=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Info.plist</key>
@@ -210,14 +210,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1q231AorT+/BT/hVh/UIjvWYSMAp8O62ToEaTf3s/wU=
+			nONnAR0UlVaNIkgJfrZw/DTfmeykYgjAj8S+Czhzb7w=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkCustomTracking.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			B/qciqlZd3kKtzLifwJfvvIH/zoBCTEDSJy5ddB/5eA=
+			Ez9cd1N8Y6/14Zfuhspn5fx2o94VyOGlVO69Oj87Zvs=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
@@ -245,14 +245,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pQ9jeatLocHh4KQNpIrxlIRtmEL7xEhbU7zrymV+/38=
+			yfZse9b59g1goFYj7EvPq/azWqKm7t3KziwjbQ8A6is=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KV+2BFyS5xHqTB+71OzZw793+Y7+kPQUi1JogJSo7rU=
+			rMxgEesQGeTn8mDFl8NEhOluGa6cvPj23zCcYb/mVPA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -280,7 +280,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hjjmewedOcPV8n9ZPsukZWJb1e53KCzwsR6GlZohAbw=
+			x4AjJGvPAu5Ith156IKaytPVQJR8HmkxgpHlw29NGQ0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/Modules/SplunkCustomTracking.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -315,14 +315,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			arGGKSG6SsoRhdwfhrnW2M/O42IaOa5Nnc/liqAME9I=
+			2PUgQ6UesIi0wp/o3VILof36jxo25Xa6sg3qSTI0F4A=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkCustomTracking.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6ph1iYrj348C0SLXgRvSmUonCLdsWJ2gqI2ajsB5Mq8=
+			7iG102o58b64yAw0ZeGBevRFM/vK/7eWlqrrsxxKuRc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Info.plist</key>
@@ -336,21 +336,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GWwhAEOkEsS5xJeZlGzDwsjmFHA1WfSc5vQmTQN0zLI=
+			qhFTHm+q7MjSJGXNUh8OXuSlI0fb0NC7qRw3e+VpCX4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkCustomTracking.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZvHTN5fro89Zheta9tFHUON0PcbhNxIXMlUJrAcyReY=
+			SWgesdD19n/iAtAWcbBW/ZlLflNN14N0YkbFKefoMBQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkCustomTracking.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oDI9kPFXzt5flljxDGBEjpV6R/Dk4xJ564smTdYfpWU=
+			+R8UqgynNUl77C8aPTL+/WIqvrCNiMvPCvO0rJ4kzlY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkCustomTracking.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>

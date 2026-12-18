@@ -6,8 +6,25 @@
     "children": [
       {
         "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoRuntimeCache",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoRuntimeCache"
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
         "declKind": "Import",
         "moduleName": "CiscoRuntimeCache",
         "declAttributes": [
@@ -19,10 +36,7 @@
         "name": "CiscoLogger",
         "printedName": "CiscoLogger",
         "declKind": "Import",
-        "moduleName": "CiscoRuntimeCache",
-        "declAttributes": [
-          "RawDocComment"
-        ]
+        "moduleName": "CiscoRuntimeCache"
       },
       {
         "kind": "Import",
@@ -638,12 +652,1039 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
         "declKind": "Import",
         "moduleName": "CiscoRuntimeCache",
         "declAttributes": [
           "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoRuntimeCache"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ObjectCache",
+        "printedName": "ObjectCache",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "name",
+            "printedName": "name",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C4nameSSSgvp",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C4nameSSSgvp",
+            "moduleName": "CiscoRuntimeCache",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC0C4nameSSSgvg",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC0C4nameSSSgvg",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC0C4nameSSSgvs",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC0C4nameSSSgvs",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC0C4nameSSSgvM",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC0C4nameSSSgvM",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "count",
+            "printedName": "count",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C5countSivp",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C5countSivp",
+            "moduleName": "CiscoRuntimeCache",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC0C5countSivg",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC0C5countSivg",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isEmpty",
+            "printedName": "isEmpty",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C7isEmptySbvp",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C7isEmptySbvp",
+            "moduleName": "CiscoRuntimeCache",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC0C7isEmptySbvg",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC0C7isEmptySbvg",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(name:garbageCollectionCount:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ObjectCache",
+                "printedName": "CiscoRuntimeCache.ObjectCache<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:17CiscoRuntimeCache06ObjectC0C"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C4name22garbageCollectionCountACyxGSSSg_Sitcfc",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C4name22garbageCollectionCountACyxGSSSg_Sitcfc",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "append",
+            "printedName": "append(value:for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "AnyObject"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C6append5value3foryxSg_yXltF",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C6append5value3foryxSg_yXltF",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "append",
+            "printedName": "append(value:for:with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "AnyObject"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ObjectIdentifier",
+                "printedName": "Swift.ObjectIdentifier",
+                "usr": "s:SO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C6append5value3for4withyxSg_yXlSOtF",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C6append5value3for4withyxSg_yXlSOtF",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "append",
+            "printedName": "append(item:with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ObjectCacheItem",
+                "printedName": "CiscoRuntimeCache.ObjectCacheItem<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.ObjectIdentifier?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ObjectIdentifier",
+                    "printedName": "Swift.ObjectIdentifier",
+                    "usr": "s:SO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C6append4item4withyAA0dC4ItemCyxG_SOSgtF",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C6append4item4withyAA0dC4ItemCyxG_SOSgtF",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "reset",
+            "printedName": "reset()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C5resetyyF",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C5resetyyF",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "value",
+            "printedName": "value(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "AnyObject"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C5value3forxSgyXl_tF",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C5value3forxSgyXl_tF",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "value",
+            "printedName": "value(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ObjectIdentifier",
+                "printedName": "Swift.ObjectIdentifier",
+                "usr": "s:SO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C5value3forxSgSO_tF",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C5value3forxSgSO_tF",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "owner",
+            "printedName": "owner(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "AnyObject?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "AnyObject"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ObjectIdentifier",
+                "printedName": "Swift.ObjectIdentifier",
+                "usr": "s:SO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C5owner3foryXlSgSO_tF",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C5owner3foryXlSgSO_tF",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "readValue",
+            "printedName": "readValue(for:orGenerate:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "AnyObject"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "τ_0_0?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C9readValue3for10orGeneratexSgyXl_AGyXEtF",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C9readValue3for10orGeneratexSgyXl_AGyXEtF",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "requestGarbageCollection",
+            "printedName": "requestGarbageCollection(force:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C24requestGarbageCollection5forceySb_tF",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C24requestGarbageCollection5forceySb_tF",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "customMirror",
+            "printedName": "customMirror",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Mirror",
+                "printedName": "Swift.Mirror",
+                "usr": "s:s6MirrorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoRuntimeCache06ObjectC0C12customMirrors0F0Vvp",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC0C12customMirrors0F0Vvp",
+            "moduleName": "CiscoRuntimeCache",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Mirror",
+                    "printedName": "Swift.Mirror",
+                    "usr": "s:s6MirrorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC0C12customMirrors0F0Vvg",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC0C12customMirrors0F0Vvg",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:17CiscoRuntimeCache06ObjectC0C",
+        "mangledName": "$s17CiscoRuntimeCache06ObjectC0C",
+        "moduleName": "CiscoRuntimeCache",
+        "genericSig": "<τ_0_0>",
+        "sugared_genericSig": "<T>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomReflectable",
+            "printedName": "CustomReflectable",
+            "usr": "s:s17CustomReflectableP",
+            "mangledName": "$ss17CustomReflectableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CiscoCommon",
+        "printedName": "CiscoCommon",
+        "declKind": "Import",
+        "moduleName": "CiscoRuntimeCache",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ObjectCacheItem",
+        "printedName": "ObjectCacheItem",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "owner",
+            "printedName": "owner",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Weak",
+                "printedName": "CiscoCommon.Weak<AnyObject>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "AnyObject"
+                  }
+                ],
+                "usr": "s:11CiscoCommon4WeakC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC5owner0A6Common4WeakCyyXlGvp",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC5owner0A6Common4WeakCyyXlGvp",
+            "moduleName": "CiscoRuntimeCache",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Weak",
+                    "printedName": "CiscoCommon.Weak<AnyObject>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "AnyObject"
+                      }
+                    ],
+                    "usr": "s:11CiscoCommon4WeakC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC5owner0A6Common4WeakCyyXlGvg",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC5owner0A6Common4WeakCyyXlGvg",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "value",
+            "printedName": "value",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC5valuexSgvp",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC5valuexSgvp",
+            "moduleName": "CiscoRuntimeCache",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "τ_0_0?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC5valuexSgvg",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC5valuexSgvg",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "τ_0_0?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC5valuexSgvs",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC5valuexSgvs",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC5valuexSgvM",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC5valuexSgvM",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isGarbage",
+            "printedName": "isGarbage",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC9isGarbageSbvp",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC9isGarbageSbvp",
+            "moduleName": "CiscoRuntimeCache",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC9isGarbageSbvg",
+                "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC9isGarbageSbvg",
+                "moduleName": "CiscoRuntimeCache",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<T>",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ObjectCacheItem",
+                "printedName": "CiscoRuntimeCache.ObjectCacheItem<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "AnyObject"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC_3forACyxGxSg_yXltcfc",
+            "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC_3forACyxGxSg_yXltcfc",
+            "moduleName": "CiscoRuntimeCache",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:17CiscoRuntimeCache06ObjectC4ItemC",
+        "mangledName": "$s17CiscoRuntimeCache06ObjectC4ItemC",
+        "moduleName": "CiscoRuntimeCache",
+        "genericSig": "<τ_0_0>",
+        "sugared_genericSig": "<T>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       }
     ],
@@ -651,30 +1692,58 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoRuntimeCache\/Sources\/RuntimeCache.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoRuntimeCache\/Sources\/RuntimeCache.swift",
+      "kind": "Dictionary",
+      "offset": 1635,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoRuntimeCache\/Sources\/RuntimeCache.swift",
       "kind": "IntegerLiteral",
-      "offset": 1148,
+      "offset": 1671,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoRuntimeCache\/Sources\/RuntimeCache.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoRuntimeCache\/Sources\/RuntimeCache.swift",
       "kind": "StringLiteral",
-      "offset": 1781,
+      "offset": 2292,
       "length": 14,
       "value": "\"RuntimeCache\""
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoRuntimeCache\/Sources\/RuntimeCache.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoRuntimeCache\/Sources\/RuntimeCache.swift",
       "kind": "IntegerLiteral",
-      "offset": 1837,
-      "length": 4,
+      "offset": 2348,
+      "length": 5,
       "value": "3000"
     },
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoRuntimeCache\/Sources\/RuntimeCache.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoRuntimeCache\/Sources\/RuntimeCache.swift",
       "kind": "BooleanLiteral",
-      "offset": 5591,
+      "offset": 6318,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoRuntimeCache\/Sources\/ObjectCache.swift",
+      "kind": "Dictionary",
+      "offset": 1069,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoRuntimeCache\/Sources\/ObjectCache.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1105,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoRuntimeCache\/Sources\/ObjectCache.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6696,
       "length": 5,
       "value": "false"
     }

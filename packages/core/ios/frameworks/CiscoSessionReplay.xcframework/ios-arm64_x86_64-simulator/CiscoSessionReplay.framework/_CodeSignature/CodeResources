@@ -6,51 +6,51 @@
 	<dict>
 		<key>Headers/CiscoSessionReplay-Swift.h</key>
 		<data>
-		kCFW5UES96ijACtT3PIN4a5klv8=
+		d6RijkQ9EKe4o5Z/zVz+0OJOjOo=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		UEy7zClo6emqM7ErjHWv78Dxt3Y=
+		R99f8oEENUCz9enfDxJKkZuMZok=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		b8FUeIXctC1icODhoLUFT5cQBrA=
+		upSuwuL3fQ8j5+24A4a51f8WsMg=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		nyW+gkH/W7/ogv5uKLynowPFoU4=
+		cHxnsnBhIrlErF8PnMN4XpG+86s=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		6WvfWbXDwptXqXRGDKbO42IctFQ=
+		pU2oAx8JEVKoFEXuzygwOnd5X30=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		nyW+gkH/W7/ogv5uKLynowPFoU4=
+		cHxnsnBhIrlErF8PnMN4XpG+86s=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		HieCMOcw2c2yGgrdq3+8b0EoPC0=
+		uRd5C+r7ZYCLya911MogsaBzEUc=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		b8FUeIXctC1icODhoLUFT5cQBrA=
+		upSuwuL3fQ8j5+24A4a51f8WsMg=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		7kLTLepBrLcM19bCnx1rzzXVaKs=
+		YJRSHdh/BOgDqPrWbvC5BP4YA+E=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		DkvH6xE334o3A0VWneHjSsksLY0=
+		Cv6SoaGH9RCr4Ln9vcERE7cXhHg=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		7kLTLepBrLcM19bCnx1rzzXVaKs=
+		YJRSHdh/BOgDqPrWbvC5BP4YA+E=
 		</data>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		sW+1szgYFPeBUZEimSmECkkQW0Y=
+		6A+VF+ytzeU3onKFzOBKOGfQs28=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -67,77 +67,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kEefHBLHMXHdhCDu+1AIzNQ1s9QtmsxZbQMva6gNK7k=
+			Zw/oze08/tNq4w/0QjqI3GL36HoijCKJHevs0HlpTvY=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			j8Ua9T0LTL/1RRLSwKAbrs4aeTHUixdlifrGZwbB+J8=
+			WcEP9Kkrlzc5HtoktCqaAsyS7TRC6fsmMvpCz+6TWaE=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gbF5K0iNXr8jtE69zyQErOoVgyYTqEBhGMMHVIX8NQc=
+			Snc1RcEskcpa6TIDh/dzOWAjE1V++b3xSYee+GbGXzA=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZEphDfWNH0JteWSccMh59iqT6DlIqIauXq2oMvj/x1s=
+			Phib5B/cSW9606RD6WPppJsq3gnijY1p5aO4j866ifM=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gbF5K0iNXr8jtE69zyQErOoVgyYTqEBhGMMHVIX8NQc=
+			Snc1RcEskcpa6TIDh/dzOWAjE1V++b3xSYee+GbGXzA=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			s6TZNmpMO4ilpCzDZyvhpxn0AhAOYv+JLkfjV9DeB/E=
+			LhdyaJAegE9k2sSHOsJkHH3n14XjHpXub4L/4elbRGA=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			j8Ua9T0LTL/1RRLSwKAbrs4aeTHUixdlifrGZwbB+J8=
+			WcEP9Kkrlzc5HtoktCqaAsyS7TRC6fsmMvpCz+6TWaE=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			swN+sfTmT7qOiir8KS8xCZQP5rHZ6mYPMX22eyIrAVA=
+			vWVYYGdevjJIDnNV+m1uU0oBynl4kay9ijFcrGsSraU=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jEkX07beYQ2SsGRqYdlR/N8HLO1nGUE+tPHP3TlXb54=
+			2rzHoJ6nRp0J0g1/s3FQO4fAVfo5I/mtTkR9ulMGI9A=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			swN+sfTmT7qOiir8KS8xCZQP5rHZ6mYPMX22eyIrAVA=
+			vWVYYGdevjJIDnNV+m1uU0oBynl4kay9ijFcrGsSraU=
 			</data>
 		</dict>
 		<key>Modules/CiscoSessionReplay.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RJNStMPo1gJcBEbrLUE7IACUy4M28K5MkyZ/kjjj11s=
+			9mPNbkmV/o7dU1L4+iE203OlJKBI0IYzi+x8u59ozdo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

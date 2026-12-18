@@ -4,41 +4,34 @@
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
 import AVFoundation
 import CiscoCommon
+import CiscoDataExporter
 import CiscoDiskStorage
 import CiscoEncryption
 import CiscoInteractions
 import CiscoLogger
+import CiscoRuntimeCache
+import CiscoScreenshot
+import CiscoSnapshotManager
 import CiscoSwizzling
+import CiscoVideoEncoder
+import CiscoWireframe
 import Combine
 import CoreGraphics
-import CoreMedia
 import Foundation
-import MapKit
-import MetalKit
 import QuartzCore
-import SceneKit
-import SpriteKit
 import Swift
 import SwiftUI
 import UIKit
 import UIKit
 import UIKit
-import Vision
 import WebKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
-@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class AsyncViewSnapshotOperation : CiscoSessionReplay::BaseOperation {
-  @objc deinit
-}
-@objc @_hasMissingDesignatedInitializers public class AsyncScreenshotOperation : CiscoSessionReplay::BaseOperation {
-  @objc deinit
-}
 @_hasMissingDesignatedInitializers final public class Log {
   final public func onLog(block: ((CiscoSessionReplay::LogMessage) -> Swift::Void)?)
   @objc deinit
 }
-infix operator ?+ : AdditionPrecedence
 @_hasMissingDesignatedInitializers public class Sensitivity {
   public subscript(view: UIKit::UIView) -> Swift::Bool? {
     get
@@ -89,9 +82,6 @@ extension CiscoSessionReplay::RenderingMode : Swift::CustomStringConvertible, Sw
     get
   }
 }
-extension Dispatch::DispatchTimeInterval : @retroactive Swift::Comparable {
-  public static func < (lhs: Dispatch::DispatchTimeInterval, rhs: Dispatch::DispatchTimeInterval) -> Swift::Bool
-}
 extension UIKit::UIView {
   @_Concurrency::MainActor @preconcurrency public var customId: Swift::String? {
     get
@@ -127,7 +117,40 @@ extension CiscoSessionReplay::SessionReplay {
   final public func onPublish(data block: @escaping (CiscoSessionReplay::Metadata, Foundation::Data) -> Swift::Void)
   final public func deleteData(for metadata: CiscoSessionReplay::Metadata)
 }
+final public class InteractionCapture : Swift::Codable {
+  final public var isKeyboardEnabled: Swift::Bool {
+    get
+    set
+  }
+  final public var isTouchEnabled: Swift::Bool {
+    get
+    set
+  }
+  final public var isGestureEnabled: Swift::Bool {
+    get
+    set
+  }
+  final public var isFocusEnabled: Swift::Bool {
+    get
+    set
+  }
+  final public var isRageTapEnabled: Swift::Bool {
+    get
+    set
+  }
+  public init()
+  final public func enableAll()
+  final public func disableAll()
+  @objc deinit
+}
+extension CiscoSessionReplay::InteractionCapture {
+  convenience public init(from decoder: any Swift::Decoder) throws
+  final public func encode(to encoder: any Swift::Encoder) throws
+}
 @_hasMissingDesignatedInitializers final public class Preferences : Swift::Codable {
+  final public var interactionCapture: CiscoSessionReplay::InteractionCapture {
+    get
+  }
   final public var framerate: Swift::Int? {
     get
     set
@@ -153,11 +176,14 @@ extension CiscoSessionReplay::SessionReplay {
   @discardableResult
   final public func renderingMode(_ renderingMode: CiscoSessionReplay::RenderingMode?) -> CiscoSessionReplay::Preferences
   @objc deinit
-  final public func encode(to encoder: any Swift::Encoder) throws
-  public init(from decoder: any Swift::Decoder) throws
 }
 extension CiscoSessionReplay::Preferences {
   convenience public init(framerate: Swift::Int? = nil, useAdaptiveFramerate: Swift::Bool? = nil, renderingMode: CiscoSessionReplay::RenderingMode)
+  convenience public init(framerate: Swift::Int? = nil, useAdaptiveFramerate: Swift::Bool? = nil, renderingMode: CiscoSessionReplay::RenderingMode, interactionCapture: CiscoSessionReplay::InteractionCapture)
+}
+extension CiscoSessionReplay::Preferences {
+  convenience public init(from decoder: any Swift::Decoder) throws
+  final public func encode(to encoder: any Swift::Encoder) throws
 }
 public enum LogLevel : Swift::Int {
   case debug
@@ -201,10 +227,6 @@ public struct RecordingMask : Swift::Codable, Swift::Equatable {
   public func encode(to encoder: any Swift::Encoder) throws
   public init(from decoder: any Swift::Decoder) throws
 }
-public protocol SnapshotCoordinator : AnyObject {
-  func addAsyncScreenshot(operation: CiscoSessionReplay::AsyncScreenshotOperation)
-  func addAsyncViewSnapshot(operation: CiscoSessionReplay::AsyncViewSnapshotOperation)
-}
 extension CiscoSessionReplay::SessionReplay {
   final public var recordingMask: CiscoSessionReplay::RecordingMask? {
     get
@@ -220,25 +242,6 @@ extension CiscoSessionReplay::SessionReplay {
   }
   @discardableResult
   final public func preferences(_ preferences: CiscoSessionReplay::Preferences) -> CiscoSessionReplay::SessionReplay
-}
-@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class BaseOperation : Foundation::Operation {
-  @objc override dynamic public var isFinished: Swift::Bool {
-    @objc get
-  }
-  @objc override dynamic public var isExecuting: Swift::Bool {
-    @objc get
-  }
-  @objc override final public func start()
-  @objc override final public func main()
-  @objc deinit
-}
-extension CiscoSessionReplay::BaseOperation {
-  @objc override dynamic public var description: Swift::String {
-    @objc get
-  }
-  @objc override dynamic public var debugDescription: Swift::String {
-    @objc get
-  }
 }
 extension CiscoSessionReplay::SessionReplay {
   @discardableResult
@@ -297,12 +300,7 @@ public enum Status : Swift::Equatable {
   public typealias ObjectWillChangePublisher = Combine::ObservableObjectPublisher
   @objc deinit
 }
-extension QuartzCore::CATransform3D : @retroactive Swift::Codable, @retroactive Swift::Equatable {
-  public init(from decoder: any Swift::Decoder) throws
-  public func encode(to encoder: any Swift::Encoder) throws
-  public static func == (lhs: QuartzCore::CATransform3D, rhs: QuartzCore::CATransform3D) -> Swift::Bool
-}
-final public class SessionReplay : Combine::ObservableObject {
+@_hasMissingDesignatedInitializers final public class SessionReplay : Combine::ObservableObject {
   public init()
   final public var state: CiscoSessionReplay::RuntimeState {
     get
@@ -317,13 +315,17 @@ final public class SessionReplay : Combine::ObservableObject {
   @objc deinit
 }
 extension CiscoSessionReplay::SessionReplay {
+  public static let shared: CiscoSessionReplay::SessionReplay
+  public static var isSharedInitialized: Swift::Bool {
+    get
+  }
   public static var instance: CiscoSessionReplay::SessionReplay {
     get
   }
-  public static var isInstanceInitialized: Swift::Bool {
-    get
-  }
 }
+extension CiscoSessionReplay::MaskElement.CiscoSessionReplay::MaskType : Swift::Equatable {}
+extension CiscoSessionReplay::MaskElement.CiscoSessionReplay::MaskType : Swift::Hashable {}
+extension CiscoSessionReplay::MaskElement.CiscoSessionReplay::MaskType : Swift::RawRepresentable {}
 extension CiscoSessionReplay::RecordingQuality : Swift::Equatable {}
 extension CiscoSessionReplay::RecordingQuality : Swift::Hashable {}
 extension CiscoSessionReplay::RecordingQuality : Swift::RawRepresentable {}
@@ -331,8 +333,5 @@ extension CiscoSessionReplay::RenderingMode : Swift::Hashable {}
 extension CiscoSessionReplay::LogLevel : Swift::Equatable {}
 extension CiscoSessionReplay::LogLevel : Swift::Hashable {}
 extension CiscoSessionReplay::LogLevel : Swift::RawRepresentable {}
-extension CiscoSessionReplay::MaskElement.CiscoSessionReplay::MaskType : Swift::Equatable {}
-extension CiscoSessionReplay::MaskElement.CiscoSessionReplay::MaskType : Swift::Hashable {}
-extension CiscoSessionReplay::MaskElement.CiscoSessionReplay::MaskType : Swift::RawRepresentable {}
 extension CiscoSessionReplay::Status.CiscoSessionReplay::Cause : Swift::Equatable {}
 extension CiscoSessionReplay::Status.CiscoSessionReplay::Cause : Swift::Hashable {}

@@ -1,6 +1,6 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/OpenTelemetryXCFrameworks-fqcwqdildqjbeeecvbpeenbwaqbw/Build/Intermediates.noindex/ArchiveIntermediates/OpenTelemetrySdk/InstallationBuildProductsLocation/Library/Frameworks/OpenTelemetrySdk.framework/OpenTelemetrySdk'
+binary-path:     '/Users/ruzicka/Library/Developer/Xcode/DerivedData/OpenTelemetryXCFrameworks-dmvwjfsfkarrcrbyegmzzljelfuc/Build/Intermediates.noindex/ArchiveIntermediates/OpenTelemetrySdk/InstallationBuildProductsLocation/Library/Frameworks/OpenTelemetrySdk.framework/OpenTelemetrySdk'
 relocations:
   - { offset: 0x2A6E9, size: 0x8, addend: 0x0, symName: _OpenTelemetrySdkVersionString, symObjAddr: 0x0, symBinAddr: 0x6D900, symSize: 0x0 }
   - { offset: 0x2A720, size: 0x8, addend: 0x0, symName: _OpenTelemetrySdkVersionNumber, symObjAddr: 0x48, symBinAddr: 0x6D948, symSize: 0x0 }
@@ -1707,7 +1707,7 @@ relocations:
   - { offset: 0x70CA0, size: 0x8, addend: 0x0, symName: '_$s16OpenTelemetrySdk020ObservableInstrumentC0VMa', symObjAddr: 0x1D0, symBinAddr: 0x3FE9C, symSize: 0x10 }
   - { offset: 0x70CC0, size: 0x8, addend: 0x0, symName: '_$s16OpenTelemetrySdk020ObservableInstrumentC0V5closeyyF', symObjAddr: 0x0, symBinAddr: 0x3FCFC, symSize: 0x24 }
   - { offset: 0x70DA7, size: 0x8, addend: 0x0, symName: '_$s16OpenTelemetrySdk16RegisteredReaderC2ids5Int32Vvg', symObjAddr: 0x0, symBinAddr: 0x3FEB4, symSize: 0x8 }
-  - { offset: 0x70DCB, size: 0x8, addend: 0x0, symName: '_$s16OpenTelemetrySdk16RegisteredReaderC10id_counters5Int32VvpZ', symObjAddr: 0x3BE0, symBinAddr: 0xB6460, symSize: 0x0 }
+  - { offset: 0x70DCB, size: 0x8, addend: 0x0, symName: '_$s16OpenTelemetrySdk16RegisteredReaderC10id_counters5Int32VvpZ', symObjAddr: 0x3B90, symBinAddr: 0xB6460, symSize: 0x0 }
   - { offset: 0x70F58, size: 0x8, addend: 0x0, symName: '_$s16OpenTelemetrySdk16RegisteredReaderCSHAASQWb', symObjAddr: 0x298, symBinAddr: 0x40078, symSize: 0x4 }
   - { offset: 0x70F6C, size: 0x8, addend: 0x0, symName: '_$s16OpenTelemetrySdk16RegisteredReaderCACSQAAWl', symObjAddr: 0x29C, symBinAddr: 0x4007C, symSize: 0x40 }
   - { offset: 0x70F80, size: 0x8, addend: 0x0, symName: '_$s16OpenTelemetrySdk16RegisteredReaderCMa', symObjAddr: 0x2DC, symBinAddr: 0x400BC, symSize: 0x20 }

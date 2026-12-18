@@ -10,11 +10,11 @@
 		</data>
 		<key>ios-arm64/SplunkInteractions.framework/Info.plist</key>
 		<data>
-		YaPIOrBhGWbKAKdSO0wfFS6LAiw=
+		BdH00JHHNZ7NmoaUVjIE6yzvdAA=
 		</data>
 		<key>ios-arm64/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		0XX7D4MhR0e1lQ8KBFL20BFibUg=
+		QoWVnUxnEtOoF1GDLziv4dXX+hg=
 		</data>
 		<key>ios-arm64/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64/SplunkInteractions.framework/SplunkInteractions</key>
 		<data>
-		q7UCTnukY26nrTZc0WkM8VH5oms=
+		h1TH7BeR2+/EYHnEI/Xftvhjj2Q=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -42,15 +42,15 @@
 		</data>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/DWARF/SplunkInteractions</key>
 		<data>
-		rzt7S4XFRcHO4gloTaWSotKa5qs=
+		K0Qjah0ZT2/bYV4JiGfQxEnHBC4=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkInteractions.yml</key>
 		<data>
-		EAzwjXi28g9DWfzZp66hVdv+2fo=
+		/azfMiXX2DGylg3le6K+7Iz+MfU=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoInteractions.swiftinterface</key>
 		<data>
-		dKrnutid1BZeoFrHkcp9kd8RDzg=
+		aDzsQ7TmdfobcRwZidl5gLKbaKc=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
 		<data>
@@ -58,11 +58,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoRuntimeCache.swiftinterface</key>
 		<data>
-		P/9tpQdVW4bu+dbtZ1C4T9Vn/ro=
+		d8UST9ZqBP9fsSslkq5vS/rtOEs=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSwizzling.swiftinterface</key>
 		<data>
-		J3whYGqaM+ZnQheCGXXBGsA2awU=
+		fHK4Gy5y5x9JDPm4BYHELo/mtBo=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
 		<data>
@@ -74,11 +74,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/Info.plist</key>
 		<data>
-		2bDVwLztVoIfhGV9Ra/7ob8rp9M=
+		IkmQj6X4emv5xd1qIqkWznpv/fk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		0XX7D4MhR0e1lQ8KBFL20BFibUg=
+		QoWVnUxnEtOoF1GDLziv4dXX+hg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -94,7 +94,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		0XX7D4MhR0e1lQ8KBFL20BFibUg=
+		QoWVnUxnEtOoF1GDLziv4dXX+hg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -114,11 +114,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/SplunkInteractions</key>
 		<data>
-		O4Kvy++QLWmHSk1taTQmoOCyAfY=
+		Z8WRv3x7izJTC/6Y7UGbA9dmCgA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/_CodeSignature/CodeResources</key>
 		<data>
-		UtMPUR/L2iHZuK3oJMQYk4ZOiQI=
+		GGjFYFuWUAL+5XMpm/9jcap8oWA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -126,19 +126,19 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/DWARF/SplunkInteractions</key>
 		<data>
-		rST7vfX9vdQZINpKWJhKzg7F9hI=
+		UmxPCAhg+m1CHH+s1a3J43zc1JY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkInteractions.yml</key>
 		<data>
-		ITfg/walc/qfnHWOJe6sx+/yIqk=
+		LXU5mnYEa2MFt793zN65hAz+BCY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkInteractions.yml</key>
 		<data>
-		Aig09H8KfKwLI70OQ1Jf6jT2kM0=
+		uMN0Cj9pETZ61ojGOwLYXJJlwSI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoInteractions.swiftinterface</key>
 		<data>
-		A3fE1/a42lFGwZmqvT6s3K5+HD0=
+		BZ/BSIPEeAd8if3VnGZlM8RWno8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
 		<data>
@@ -146,11 +146,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoRuntimeCache.swiftinterface</key>
 		<data>
-		x5uA5VFmi8bQ/z9ynn0AnfpF7Bw=
+		RZZe1GlzWuEhm/u+7CWYHRCbjD8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSwizzling.swiftinterface</key>
 		<data>
-		RFbQI+SoDa8D0MOyw2Cno6S4hvk=
+		+/ucwVqxsvSL9+jR624oSkVYBCk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
 		<data>
@@ -158,7 +158,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/x86_64/CiscoInteractions.swiftinterface</key>
 		<data>
-		620nu5lp9BRk+FS6ZK+eP4Tqamc=
+		S4c/KxfIVrpA3SO63TWEQIkGRuI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/x86_64/CiscoLogger.swiftinterface</key>
 		<data>
@@ -166,11 +166,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/x86_64/CiscoRuntimeCache.swiftinterface</key>
 		<data>
-		50qo1VUBh8mbu1UZox+vtXmiRUk=
+		Gto/RNxdw86vWuSYwWPB8nZraC0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/x86_64/CiscoSwizzling.swiftinterface</key>
 		<data>
-		lquM/gklJ6qT4wmM43A9h9Z0Eq4=
+		8sySX7sD+R3eEiT73ef+/YSbyZM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/x86_64/OpenTelemetryApi.swiftinterface</key>
 		<data>
@@ -190,14 +190,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RcmWJa/pu7wEgIIjSK51ukFdl2dhSbQHIYTPoh6FyXs=
+			Oq5mOFXGUn7sWw9QRQ6hLrJ5ay9bM8J1LsQZ4HkkPy4=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fpaXUD4zQv1QstLuD3Iundg3skz5eyYiFpDAKn7Gcn0=
+			ztp1e65WJuNNijN2V0pRmccAUXBqrdRIF63nzzcdHEk=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -232,7 +232,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cofBoXQCSmVTLPXg7DeP//Cf5dSewnP5GgbR+GONxuc=
+			NSh+ORLQ+xDgw+rS7EgYxxHKpv4IE43oZy70qxBDO0U=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Info.plist</key>
@@ -246,21 +246,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			g05krdgwPy6lD8hkpHNfW+iRTahTyAjdsK2uNfSVfSw=
+			qnl+uA7nzDP00bD0I/BCz6VTeyJa8ZmnKDwNk+NDJmA=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkInteractions.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KB/uuRXmk97HAOvfbogqONfMGY1A9VNg4xRjTJqmkA0=
+			uDlwlR/fj3SfrkhLSTQIxNTYgHOPxqYx8fDECnQJYhQ=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoInteractions.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wN9tvRMy1XcPMOB0/vLu8rAkRxc4NAYzqJ+MFvMICMA=
+			wR8QpNhC8pk1SATv2QEHuk6cFti90U9IEh7JhoLUgiI=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
@@ -274,14 +274,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			T1S2UzhIYC8vl/BaneWPI94xUgmSC5XJ6O8nnqeWBF4=
+			0iTTHrdwh1Ugy2j5o+fKcxyYj1HcXYX8i1Ng3843Vz4=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSwizzling.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oB+iwK9P56aKPn8AtK/ckdOvfihtNB5SSmyt9jMv9Go=
+			DJDlX2TULirsKuhHO6HYuGGxG/6bgirsYLpjIUOqspw=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
@@ -302,14 +302,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			s/1dMDpHAuQFsM3hgCvE3Euv1Oq90MKJ7R6QkYV2xdA=
+			+nis9ivx/n6tma90ef/KALYfRNsl4rUPsZzmxyGJb6k=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fpaXUD4zQv1QstLuD3Iundg3skz5eyYiFpDAKn7Gcn0=
+			ztp1e65WJuNNijN2V0pRmccAUXBqrdRIF63nzzcdHEk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -337,7 +337,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fpaXUD4zQv1QstLuD3Iundg3skz5eyYiFpDAKn7Gcn0=
+			ztp1e65WJuNNijN2V0pRmccAUXBqrdRIF63nzzcdHEk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/Modules/SplunkInteractions.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -372,14 +372,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			o9XiwXy1xkSjIzAoGSuBJQsKJ8iQiQtleRFJ3eEs2bE=
+			NTnIVO5Zyf5I2J162atD4k1lf3m+LCwMQgDmGRGY+t4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkInteractions.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XDSnnB+xZ2s0DlRBzC4oeitEWy3Es0B13yCKn8hXRf8=
+			RkGaMMDYF0vGDkIX+UA2dmz7FwmiNLcekW+qrTdDqCo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Info.plist</key>
@@ -393,28 +393,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q9Htt/jDa+1cdUczLhX9dkz5hkMxyaxjnO4bT7LnYig=
+			Y+j3kYmw7SujFQ656b3CusocZr3Msx1EcDJtuKjli+E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkInteractions.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BeI+DrVwU0oLUcPap8jLw42GpPxwzRirNw60wRreTsA=
+			nVI7VpLkpJsIC5n+T9qaRbJYl1tlv/6Ka29ItMN1wWg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkInteractions.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			g6h7uObv4GXY7jeKUtjwGbGI/0SyQUeYRiMON1ZwK4w=
+			EkQtSTwgz/8/QQIUSyeZ2A/z+mRCVG9RFd1GofnKHrw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoInteractions.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8MbdhW/JVNLTe+/lTTeQdbdlz0pRm0kI3lpT09fL+vY=
+			rNwwbV7dK8c8AkMGGyV9gd1N6JbwBpYdanmA5PQ27sk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoLogger.swiftinterface</key>
@@ -428,14 +428,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			z3p3JoFlzTRON1oDTM6LayijCsc8uXispTttCrXrU18=
+			yOCckqQRiyUzBNZ8QbpMaVEwxbgtwmI4KAQydmV4YBM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSwizzling.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NxxvFW7FF+8lB9280zUKJ3xZBNjeF22fMgytiyNLzIc=
+			orNd6PWSSZxgcoBPaXxoD9/gpGx00orJFCtBEuSl83E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/aarch64/OpenTelemetryApi.swiftinterface</key>
@@ -449,7 +449,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			s50z/OBw+zTPz8k2deS5MonBYUlrqJlG6mCgcfAgqTA=
+			zbSGe/y4cXg2qq3YA5X0BZlqZBaRCNtpE8oxun+yOfM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/x86_64/CiscoLogger.swiftinterface</key>
@@ -463,14 +463,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ySUQVt+PnANQJ+yDw7E1Gd2hwt1bqVbK0bAPKkFcgW4=
+			4MSY1kld+554TCg7N0CiLngsI3dGGdUBUjRSGxRWXpQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/x86_64/CiscoSwizzling.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Pi94vtQFEWlfv4O9aZ1JsA77sjhGy8fG2h6+7pEzXfo=
+			outpvkxZQf/B0oD+BA1s9pbAgOhD9o7JDmbwCaXYt1s=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkInteractions.framework.dSYM/Contents/Resources/Swift/x86_64/OpenTelemetryApi.swiftinterface</key>

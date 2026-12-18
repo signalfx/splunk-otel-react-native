@@ -1,0 +1,3 @@
+framework module CiscoDataExporter {
+  header "CiscoDataExporter-Swift.h"
+}

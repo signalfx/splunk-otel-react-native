@@ -2,12 +2,57 @@
 // swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
 // swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CiscoCommon
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import CoreGraphics
 import Foundation
 import Swift
 import UIKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
+public actor AsyncStreamBroadcaster<Element> where Element : Swift::Sendable {
+  public init()
+  nonisolated public func stream() -> _Concurrency::AsyncStream<Element>
+  public func makeStream() -> _Concurrency::AsyncStream<Element>
+  public func yield(_ value: Element)
+  @objc deinit
+  @_semantics("defaultActor") nonisolated final public var unownedExecutor: _Concurrency::UnownedSerialExecutor {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers open class BaseOperation : Foundation::Operation, @unchecked Swift::Sendable {
+  @objc override dynamic public var isFinished: Swift::Bool {
+    @objc get
+  }
+  @objc override dynamic public var isExecuting: Swift::Bool {
+    @objc get
+  }
+  public func startExecuting()
+  public func endExecuting()
+  @objc override final public func start()
+  @objc override final public func main()
+  open func perform() throws
+  @objc override dynamic public init()
+  @objc deinit
+}
+extension CiscoCommon::BaseOperation {
+  public var operationName: Swift::String {
+    get
+  }
+  public var qualifiedName: Swift::String {
+    get
+  }
+}
+extension CiscoCommon::BaseOperation {
+  @objc override dynamic public var description: Swift::String {
+    @objc get
+  }
+  @objc override dynamic public var debugDescription: Swift::String {
+    @objc get
+  }
+}
+extension Foundation::OperationQueue {
+  convenience public init(_ queueName: Swift::String, maxConcurrents: Swift::Int, qualityOfService quality: Foundation::QualityOfService)
+}
 public typealias PlatformApplication = UIKit::UIApplication
 public typealias PlatformResponder = UIKit::UIResponder
 public typealias PlatformImage = UIKit::UIImage
@@ -40,13 +85,78 @@ public typealias PlatformSwitch = UIKit::UISwitch
 public typealias PlatformSlider = UIKit::UISlider
 public typealias PlatformStepper = UIKit::UIStepper
 public typealias PlatformDatePicker = UIKit::UIDatePicker
-public actor AsyncStreamBroadcaster<Element> where Element : Swift::Sendable {
-  public init()
-  nonisolated public func stream() -> _Concurrency::AsyncStream<Element>
-  public func makeStream() -> _Concurrency::AsyncStream<Element>
-  public func yield(_ value: Element)
-  @objc deinit
-  @_semantics("defaultActor") nonisolated final public var unownedExecutor: _Concurrency::UnownedSerialExecutor {
+public enum InterfaceOrientation : Swift::Int, Swift::Codable, Swift::Equatable, Swift::Sendable {
+  case portrait
+  case landscapeRight
+  case portraitUpsideDown
+  case landscapeLeft
+  public var isLandscape: Swift::Bool {
+    get
+  }
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
     get
   }
 }
+public struct ScreenGeometry : Swift::Codable, Swift::Equatable, Swift::Sendable {
+  public let orientation: CiscoCommon::InterfaceOrientation
+  public let size: CoreFoundation::CGSize?
+  public let scale: CoreFoundation::CGFloat?
+  public var videoSize: CoreFoundation::CGSize?
+  public var videoScale: CoreFoundation::CGPoint?
+  public init(orientation: CiscoCommon::InterfaceOrientation, size: CoreFoundation::CGSize?, scale: CoreFoundation::CGFloat?, videoSize: CoreFoundation::CGSize? = nil, videoScale: CoreFoundation::CGPoint? = nil)
+  public var targetRect: CoreFoundation::CGRect? {
+    get
+  }
+  public var targetTransform: CoreFoundation::CGAffineTransform? {
+    get
+  }
+  public static func == (a: CiscoCommon::ScreenGeometry, b: CiscoCommon::ScreenGeometry) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
+extension CiscoCommon::InterfaceOrientation : Swift::CustomDebugStringConvertible {
+  public var debugDescription: Swift::String {
+    get
+  }
+}
+@propertyWrapper final public class Synchronized<Value> {
+  public init(wrappedValue: Value)
+  final public var wrappedValue: Value {
+    get
+    set
+  }
+  final public var projectedValue: CiscoCommon::Synchronized<Value> {
+    get
+  }
+  @discardableResult
+  final public func mutate<Result>(_ transform: (inout Value) throws -> Result) rethrows -> Result
+  @objc deinit
+}
+public class SynchronizedDictionary<K, T> where K : Swift::Hashable {
+  public init(named name: Swift::String)
+  public subscript(index: K) -> T? {
+    get
+    set
+  }
+  @discardableResult
+  public func mutate<Result>(_ transform: (inout [K : T]) throws -> Result) rethrows -> Result
+  public func removeValue(forKey key: K)
+  @objc deinit
+}
+final public class Weak<T> : @unchecked Swift::Sendable where T : AnyObject {
+  weak final public var value: T? {
+    get
+  }
+  final public var isGarbage: Swift::Bool {
+    get
+  }
+  final public var identifier: Swift::ObjectIdentifier? {
+    get
+  }
+  public init(_ value: T)
+  @objc deinit
+}
+extension CiscoCommon::InterfaceOrientation : Swift::Hashable {}
+extension CiscoCommon::InterfaceOrientation : Swift::RawRepresentable {}

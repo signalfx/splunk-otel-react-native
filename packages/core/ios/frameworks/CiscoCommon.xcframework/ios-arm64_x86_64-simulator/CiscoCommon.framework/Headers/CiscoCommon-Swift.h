@@ -346,6 +346,7 @@ extern "C" {
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
+@import Foundation;
 #endif
 
 #endif // defined(__OBJC__)
@@ -368,6 +369,48 @@ extern "C" {
 #endif
 
 #if defined(__OBJC__)
+
+/// Custom operation to be used in an <code>OperationQueue</code>.
+/// https://developer.apple.com/documentation/foundation/operation
+/// Because this class replaces both <code>main()</code> and <code>start()</code>, it also explicitly controls these states:
+/// <ul>
+///   <li>
+///     <code>isExecuting</code> - must be set <code>true</code> when the operation performs its work.
+///   </li>
+///   <li>
+///     <code>isFinished</code> - must be set <code>true</code> after the execution ends, or when the operation is cancelled.
+///   </li>
+/// </ul>
+/// Subclasses implement operation work by overriding <code>perform()</code>. Unless it <code>throws</code> an <code>Error</code>,
+/// <code>perform()</code> <em>must</em> call <code>endExecuting()</code> when the work is done.
+/// <code>endExecuting()</code> sets the <code>isFinished</code> state to <code>true</code>, too.
+/// Generally, cancellation handling is not mandatory for <code>Operation</code> subclasses. In <code>BaseOperation</code>,
+/// cancellation is handled by the <code>start()</code> method internally, operations cancelled
+/// before the execution starts do not call its <code>perform()</code> method.
+/// If a derived class handles cancellation in its <code>perform()</code> method, it <em>must</em> ensure <code>endExecuting()</code>
+/// is called at the end.
+SWIFT_CLASS("_TtC11CiscoCommon13BaseOperation")
+@interface BaseOperation : NSOperation
+/// Indicates whether the operation has finished executing.
+@property (nonatomic, readonly, getter=isFinished) BOOL finished;
+/// Indicates whether the operation is currently executing.
+@property (nonatomic, readonly, getter=isExecuting) BOOL executing;
+/// Overridden <code>start()</code> requires explicit <code>isExecuting</code> and <code>isFinished</code> state control
+/// by this class or derived classes.
+- (void)start;
+/// <code>main()</code> is final, it handles operation cancellation and sets <code>isExecuting</code> before
+/// calling <code>perform()</code> that should be overridden to implement the operation work.
+- (void)main;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class NSString;
+@interface BaseOperation (SWIFT_EXTENSION(CiscoCommon))
+/// A textual representation of the operation state.
+@property (nonatomic, readonly, copy) NSString * _Nonnull description;
+/// A debug textual representation of the operation state.
+@property (nonatomic, readonly, copy) NSString * _Nonnull debugDescription;
+@end
 
 #endif // defined(__OBJC__)
 #if __has_attribute(external_source_symbol)
@@ -725,6 +768,7 @@ extern "C" {
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
+@import Foundation;
 #endif
 
 #endif // defined(__OBJC__)
@@ -747,6 +791,48 @@ extern "C" {
 #endif
 
 #if defined(__OBJC__)
+
+/// Custom operation to be used in an <code>OperationQueue</code>.
+/// https://developer.apple.com/documentation/foundation/operation
+/// Because this class replaces both <code>main()</code> and <code>start()</code>, it also explicitly controls these states:
+/// <ul>
+///   <li>
+///     <code>isExecuting</code> - must be set <code>true</code> when the operation performs its work.
+///   </li>
+///   <li>
+///     <code>isFinished</code> - must be set <code>true</code> after the execution ends, or when the operation is cancelled.
+///   </li>
+/// </ul>
+/// Subclasses implement operation work by overriding <code>perform()</code>. Unless it <code>throws</code> an <code>Error</code>,
+/// <code>perform()</code> <em>must</em> call <code>endExecuting()</code> when the work is done.
+/// <code>endExecuting()</code> sets the <code>isFinished</code> state to <code>true</code>, too.
+/// Generally, cancellation handling is not mandatory for <code>Operation</code> subclasses. In <code>BaseOperation</code>,
+/// cancellation is handled by the <code>start()</code> method internally, operations cancelled
+/// before the execution starts do not call its <code>perform()</code> method.
+/// If a derived class handles cancellation in its <code>perform()</code> method, it <em>must</em> ensure <code>endExecuting()</code>
+/// is called at the end.
+SWIFT_CLASS("_TtC11CiscoCommon13BaseOperation")
+@interface BaseOperation : NSOperation
+/// Indicates whether the operation has finished executing.
+@property (nonatomic, readonly, getter=isFinished) BOOL finished;
+/// Indicates whether the operation is currently executing.
+@property (nonatomic, readonly, getter=isExecuting) BOOL executing;
+/// Overridden <code>start()</code> requires explicit <code>isExecuting</code> and <code>isFinished</code> state control
+/// by this class or derived classes.
+- (void)start;
+/// <code>main()</code> is final, it handles operation cancellation and sets <code>isExecuting</code> before
+/// calling <code>perform()</code> that should be overridden to implement the operation work.
+- (void)main;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class NSString;
+@interface BaseOperation (SWIFT_EXTENSION(CiscoCommon))
+/// A textual representation of the operation state.
+@property (nonatomic, readonly, copy) NSString * _Nonnull description;
+/// A debug textual representation of the operation state.
+@property (nonatomic, readonly, copy) NSString * _Nonnull debugDescription;
+@end
 
 #endif // defined(__OBJC__)
 #if __has_attribute(external_source_symbol)

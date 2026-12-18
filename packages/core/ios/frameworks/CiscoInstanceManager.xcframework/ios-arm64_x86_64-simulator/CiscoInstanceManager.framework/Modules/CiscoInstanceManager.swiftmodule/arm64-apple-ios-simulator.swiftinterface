@@ -4,11 +4,9 @@
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
 @preconcurrency import CiscoDiskStorage
 import CiscoEncryption
-import CiscoLogger
 import CryptoKit
 import Foundation
 import Swift
-import UIKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
@@ -20,12 +18,6 @@ public struct DefaultInstances<Instance> : CiscoInstanceManager::Instances where
     get
   }
   public func byName(_ instanceName: Swift::String) -> Instance?
-}
-extension UIKit::UIView {
-  @_Concurrency::MainActor @preconcurrency public func replayTestMethod(param: Swift::String)
-  @_Concurrency::MainActor @preconcurrency public func replayTestMethod(param: Swift::String, instanceName: Swift::String)
-}
-public struct ReplayApi : Swift::Sendable {
 }
 @_hasMissingDesignatedInitializers final public class DefaultInstanceManager<Instance> where Instance : CiscoInstanceManager::Restorable {
   final public let instances: any CiscoInstanceManager::Instances<Instance>
@@ -42,7 +34,7 @@ public protocol Instances<Instance> : Swift::Sendable {
   var all: [Self.Instance] { get }
   func byName(_ instanceName: Swift::String) -> Self.Instance?
 }
-public protocol SecureDescriptor : Swift::Hashable {
+public protocol SecureDescriptor : Swift::Hashable, Swift::Sendable {
   var value: Swift::String { get }
   init?(instanceName: Swift::String, ofType type: any Any.Type)
   init?(securedValue: Swift::String)
@@ -55,10 +47,5 @@ public protocol Restorable : Swift::Hashable {
   init()
   func restoreInstance(with securedPrefix: Swift::String)
   func isRemovableInstance() -> Swift::Bool
-}
-public class ClientApp {
-  public init()
-  public func applicationDidFinishLaunching()
-  @objc deinit
 }
 extension CiscoInstanceManager::DefaultInstanceManager : Swift::Sendable {}

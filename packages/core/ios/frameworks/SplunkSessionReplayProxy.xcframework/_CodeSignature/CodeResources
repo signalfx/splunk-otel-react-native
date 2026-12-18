@@ -10,11 +10,11 @@
 		</data>
 		<key>ios-arm64/SplunkSessionReplayProxy.framework/Info.plist</key>
 		<data>
-		azAtMpVKK16pkIQ0V8v6z3/ZtcI=
+		BcMSel3U7P71nk3AE+S9PdCkDwE=
 		</data>
 		<key>ios-arm64/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		EKTNFGju920TSbN86oM3/bJaEkE=
+		9YxqusQ6Ps8kii2CKjIztUs6lww=
 		</data>
 		<key>ios-arm64/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>ios-arm64/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		A0ZBWbbE2QXyaeVe84ErYcRHDek=
+		P9sLokRNLn4BxXyd1QrO3zrMJiM=
 		</data>
 		<key>ios-arm64/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64/SplunkSessionReplayProxy.framework/SplunkSessionReplayProxy</key>
 		<data>
-		MUt7/E2a1LnfmKB9GgLi2IJAnLI=
+		km67TXOO4FBuPhC9/fozoNpUXdc=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -42,15 +42,15 @@
 		</data>
 		<key>ios-arm64/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/DWARF/SplunkSessionReplayProxy</key>
 		<data>
-		XUgquunsoXp3xAltkaa2J4cKB5w=
+		lZhppBrSEfR2VIgS82mcm1CeUic=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkSessionReplayProxy.yml</key>
 		<data>
-		GpKL56CjJZFVb423e0nRGS+Q2Uw=
+		XW+A9Arjh1HwYWweuU/SVyZOY/U=
 		</data>
 		<key>ios-arm64/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSessionReplay.swiftinterface</key>
 		<data>
-		d++Ghay3wW/4HCHe1dc4v1GBh1k=
+		CFCVWkvK8EH9oolQebOForn9OJ0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Headers/SplunkSessionReplayProxy-Swift.h</key>
 		<data>
@@ -58,11 +58,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Info.plist</key>
 		<data>
-		XqGd10NauTlkAFZTQsO8tZxwnhA=
+		NIDUmsalO64CRQqHDrJ7zRznS/s=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		EKTNFGju920TSbN86oM3/bJaEkE=
+		9YxqusQ6Ps8kii2CKjIztUs6lww=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		LCVOVlGbOcRvnlJe+cq0qw6mcyw=
+		woI4KJ+Y3vIjSyYvkrtq3kWdtWg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -78,7 +78,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		EKTNFGju920TSbN86oM3/bJaEkE=
+		9YxqusQ6Ps8kii2CKjIztUs6lww=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -86,7 +86,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Ecu0xf/n3gmet3sIJkLkKW3vncU=
+		43LB3MLSDUzrbpBJ6OMap8fS0hY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -98,11 +98,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/SplunkSessionReplayProxy</key>
 		<data>
-		Xc64w30m12KKtjpH+lW8hxqMiJI=
+		YiiiHPwuSSNwCxrXRmv91vb3Voo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/_CodeSignature/CodeResources</key>
 		<data>
-		VOvgheo+/LJS4/lHdU8ZLF7ly8I=
+		CLIeBho16YFKPo4wgEOxaQWAFZQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -110,23 +110,23 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/DWARF/SplunkSessionReplayProxy</key>
 		<data>
-		vmR6KaOgVmt3DzQe3Y3cDbFkMFw=
+		MiC6X3w2OVozGF0EhH08zhhHSo8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkSessionReplayProxy.yml</key>
 		<data>
-		8m35ffqts+KjlK2boeV55/UEFac=
+		gvp5FbvBA8nM1QqTDaUPNvBEPts=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkSessionReplayProxy.yml</key>
 		<data>
-		EKt6JZT9zYBP2bgf/1KqEZHJVwU=
+		UfOQs1C40FHU3FidtFRogdkXvUw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSessionReplay.swiftinterface</key>
 		<data>
-		nyW+gkH/W7/ogv5uKLynowPFoU4=
+		cHxnsnBhIrlErF8PnMN4XpG+86s=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Swift/x86_64/CiscoSessionReplay.swiftinterface</key>
 		<data>
-		7kLTLepBrLcM19bCnx1rzzXVaKs=
+		YJRSHdh/BOgDqPrWbvC5BP4YA+E=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -142,14 +142,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hsxbYqNaSj3QlB9AS6W2+ztrKbTZqTrT6GkISyrmi/A=
+			Y8KucZEalZzetxxN/Nom15x0eXQ61sevxSlBILbDXHQ=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VScn8k5r7I5qZtPFDOHg/r1Ebk+20wmd6NSiIhaZEpI=
+			4fqPWSwuKm95mr1S8b/NLLez7X+aCipRLrVQIVvX/cg=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -163,7 +163,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LtIZ5XVwb8oJ8EuFguy7K8oLd0kiqJ0QUKWXMP+mXSA=
+			GH8z/20QBHraK5M/P/9xhMmrs8JhtJnBeoK0jmnfuBk=
 			</data>
 		</dict>
 		<key>ios-arm64/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios.swiftinterface</key>
@@ -184,7 +184,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			13zUSXDX5IVMQr/mfrLmB8pnvofc2cU4BR53pEnSHCw=
+			8XMTmVpBsrWCT4MR60U9uvErwYk2hrHgleMRmn987PM=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Info.plist</key>
@@ -198,21 +198,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ia0MiNEfjM11xqYuFYetuAbVJLH2dyaJHHcelHjlvwE=
+			yBn0lfPdvR9S/Mc7NYxsA6+L4ab9kCCJaaVcVMauPno=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkSessionReplayProxy.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cMG51xVGZJPXnga0oaG0okhYGYeAXsRi8bnaTYonZQg=
+			kmKCJMn+uLwFM1kWhkjC3f4mrpZDLvY1z5K1VIe8a34=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSessionReplay.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nPUKUp0vUFi9qyNlRy9YRqbWq1NKvja5LWJvVcZPoUY=
+			gq+QknNDo9Z/UIGMSJ1ZvZQgaTMgQEeb/LJBQpcM9fI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Headers/SplunkSessionReplayProxy-Swift.h</key>
@@ -226,14 +226,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FVAO9jWtWGpQKtxqUwjuOfQZ46JoKyU3SFjAuKHoNIg=
+			yszw8zLzc6UJKW6BgmQnaqe7bnfQn6l7COGzlkN7/RE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VScn8k5r7I5qZtPFDOHg/r1Ebk+20wmd6NSiIhaZEpI=
+			4fqPWSwuKm95mr1S8b/NLLez7X+aCipRLrVQIVvX/cg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -247,7 +247,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gNlwKcgRVcdEgdyEXyeqO9GdWb+k+lxMFX53JIkhhb0=
+			GOCzSvsywUMZjwA+i/lH4faNPSSMXtFY387jTnXEICc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -261,7 +261,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VScn8k5r7I5qZtPFDOHg/r1Ebk+20wmd6NSiIhaZEpI=
+			4fqPWSwuKm95mr1S8b/NLLez7X+aCipRLrVQIVvX/cg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -275,7 +275,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			++hutw7vwOgdDceaKko+5RO17NJxZmP0rjeqbnVlcy4=
+			ROpeNCOeAbIWZFzV7/QVpNLVP9KAkqIeF+y3xnNwJDA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/Modules/SplunkSessionReplayProxy.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -296,14 +296,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M8WpAMPGdUVJvnaSqcH41/OKVCNsu8l9LGB/cqTDpgw=
+			8ei7j/nP8Se4JvEtPj4TPdIXg7p4UcxQrrRu7rzq89M=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SplunkSessionReplayProxy.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NBWZ3CNTd9P0h6cyEKOHFht0g35/J0vmXkOXt4bdKCo=
+			Yi5lz6rgTL3NEdu9Fhameh7zabonFaiymCS+6Nrbz5c=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Info.plist</key>
@@ -317,35 +317,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			esMH/B94O9qEx8mJcUofxWqXma/wZv/2Th3WA7z7iok=
+			V7qiTcXBOa8xD0UVgDiR3v+h15brWTYkIUpnlJTt3fM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Relocations/aarch64/SplunkSessionReplayProxy.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TroawD+5UhsUQFOUO8piRK/P+JBzFPdsvu1tB5zI0bE=
+			2HjpFDce0z+tqKzkXWsy80rvpz/CoM8uupnkNWAMaEI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Relocations/x86_64/SplunkSessionReplayProxy.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rlLa4Nq2E7c/9Iqqq4IeLa/3BFvhFRdj9fJ2MyUHwXg=
+			d5l3tYJrUVFiUeyJb9H6JC7m+dldPvWaoPeGIWBa71U=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Swift/aarch64/CiscoSessionReplay.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gbF5K0iNXr8jtE69zyQErOoVgyYTqEBhGMMHVIX8NQc=
+			Snc1RcEskcpa6TIDh/dzOWAjE1V++b3xSYee+GbGXzA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/SplunkSessionReplayProxy.framework.dSYM/Contents/Resources/Swift/x86_64/CiscoSessionReplay.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			swN+sfTmT7qOiir8KS8xCZQP5rHZ6mYPMX22eyIrAVA=
+			vWVYYGdevjJIDnNV+m1uU0oBynl4kay9ijFcrGsSraU=
 			</data>
 		</dict>
 	</dict>

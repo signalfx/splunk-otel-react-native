@@ -6,16 +6,6 @@
     "children": [
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "CiscoCommon",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -248,16 +238,2873 @@
             "mangledName": "$ss16SendableMetatypeP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoCommon",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BaseOperation",
+        "printedName": "BaseOperation",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "isFinished",
+            "printedName": "isFinished",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@CiscoCommon@objc(cs)BaseOperation(py)finished",
+            "mangledName": "$s11CiscoCommon13BaseOperationC10isFinishedSbvp",
+            "moduleName": "CiscoCommon",
+            "overriding": true,
+            "objc_name": "finished",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@CiscoCommon@objc(cs)BaseOperation(im)isFinished",
+                "mangledName": "$s11CiscoCommon13BaseOperationC10isFinishedSbvg",
+                "moduleName": "CiscoCommon",
+                "overriding": true,
+                "objc_name": "isFinished",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isExecuting",
+            "printedName": "isExecuting",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@CiscoCommon@objc(cs)BaseOperation(py)executing",
+            "mangledName": "$s11CiscoCommon13BaseOperationC11isExecutingSbvp",
+            "moduleName": "CiscoCommon",
+            "overriding": true,
+            "objc_name": "executing",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@CiscoCommon@objc(cs)BaseOperation(im)isExecuting",
+                "mangledName": "$s11CiscoCommon13BaseOperationC11isExecutingSbvg",
+                "moduleName": "CiscoCommon",
+                "overriding": true,
+                "objc_name": "isExecuting",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "startExecuting",
+            "printedName": "startExecuting()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11CiscoCommon13BaseOperationC14startExecutingyyF",
+            "mangledName": "$s11CiscoCommon13BaseOperationC14startExecutingyyF",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "endExecuting",
+            "printedName": "endExecuting()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11CiscoCommon13BaseOperationC12endExecutingyyF",
+            "mangledName": "$s11CiscoCommon13BaseOperationC12endExecutingyyF",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@CiscoCommon@objc(cs)BaseOperation(im)start",
+            "mangledName": "$s11CiscoCommon13BaseOperationC5startyyF",
+            "moduleName": "CiscoCommon",
+            "overriding": true,
+            "objc_name": "start",
+            "declAttributes": [
+              "ObjC",
+              "Final",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "main",
+            "printedName": "main()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@CiscoCommon@objc(cs)BaseOperation(im)main",
+            "mangledName": "$s11CiscoCommon13BaseOperationC4mainyyF",
+            "moduleName": "CiscoCommon",
+            "overriding": true,
+            "objc_name": "main",
+            "declAttributes": [
+              "ObjC",
+              "Final",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "perform",
+            "printedName": "perform()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11CiscoCommon13BaseOperationC7performyyKF",
+            "mangledName": "$s11CiscoCommon13BaseOperationC7performyyKF",
+            "moduleName": "CiscoCommon",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BaseOperation",
+                "printedName": "CiscoCommon.BaseOperation",
+                "usr": "c:@M@CiscoCommon@objc(cs)BaseOperation"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@CiscoCommon@objc(cs)BaseOperation(im)init",
+            "mangledName": "$s11CiscoCommon13BaseOperationCACycfc",
+            "moduleName": "CiscoCommon",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "operationName",
+            "printedName": "operationName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon13BaseOperationC13operationNameSSvp",
+            "mangledName": "$s11CiscoCommon13BaseOperationC13operationNameSSvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon13BaseOperationC13operationNameSSvg",
+                "mangledName": "$s11CiscoCommon13BaseOperationC13operationNameSSvg",
+                "moduleName": "CiscoCommon",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "qualifiedName",
+            "printedName": "qualifiedName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon13BaseOperationC13qualifiedNameSSvp",
+            "mangledName": "$s11CiscoCommon13BaseOperationC13qualifiedNameSSvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon13BaseOperationC13qualifiedNameSSvg",
+                "mangledName": "$s11CiscoCommon13BaseOperationC13qualifiedNameSSvg",
+                "moduleName": "CiscoCommon",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "description",
+            "printedName": "description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@CiscoCommon@objc(cs)BaseOperation(py)description",
+            "mangledName": "$s11CiscoCommon13BaseOperationC11descriptionSSvp",
+            "moduleName": "CiscoCommon",
+            "overriding": true,
+            "objc_name": "description",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@CiscoCommon@objc(cs)BaseOperation(im)description",
+                "mangledName": "$s11CiscoCommon13BaseOperationC11descriptionSSvg",
+                "moduleName": "CiscoCommon",
+                "overriding": true,
+                "objc_name": "description",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "debugDescription",
+            "printedName": "debugDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@CiscoCommon@objc(cs)BaseOperation(py)debugDescription",
+            "mangledName": "$s11CiscoCommon13BaseOperationC16debugDescriptionSSvp",
+            "moduleName": "CiscoCommon",
+            "overriding": true,
+            "objc_name": "debugDescription",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl",
+              "Override",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@CiscoCommon@objc(cs)BaseOperation(im)debugDescription",
+                "mangledName": "$s11CiscoCommon13BaseOperationC16debugDescriptionSSvg",
+                "moduleName": "CiscoCommon",
+                "overriding": true,
+                "objc_name": "debugDescription",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@CiscoCommon@objc(cs)BaseOperation",
+        "mangledName": "$s11CiscoCommon13BaseOperationC",
+        "moduleName": "CiscoCommon",
+        "isOpen": true,
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSOperation",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "Foundation.Operation",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoCommon",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "CiscoCommon",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "CiscoCommon",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "InterfaceOrientation",
+        "printedName": "InterfaceOrientation",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "portrait",
+            "printedName": "portrait",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoCommon.InterfaceOrientation.Type) -> CiscoCommon.InterfaceOrientation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InterfaceOrientation",
+                    "printedName": "CiscoCommon.InterfaceOrientation",
+                    "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoCommon.InterfaceOrientation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InterfaceOrientation",
+                        "printedName": "CiscoCommon.InterfaceOrientation",
+                        "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11CiscoCommon20InterfaceOrientationO8portraityA2CmF",
+            "mangledName": "$s11CiscoCommon20InterfaceOrientationO8portraityA2CmF",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "landscapeRight",
+            "printedName": "landscapeRight",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoCommon.InterfaceOrientation.Type) -> CiscoCommon.InterfaceOrientation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InterfaceOrientation",
+                    "printedName": "CiscoCommon.InterfaceOrientation",
+                    "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoCommon.InterfaceOrientation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InterfaceOrientation",
+                        "printedName": "CiscoCommon.InterfaceOrientation",
+                        "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11CiscoCommon20InterfaceOrientationO14landscapeRightyA2CmF",
+            "mangledName": "$s11CiscoCommon20InterfaceOrientationO14landscapeRightyA2CmF",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "portraitUpsideDown",
+            "printedName": "portraitUpsideDown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoCommon.InterfaceOrientation.Type) -> CiscoCommon.InterfaceOrientation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InterfaceOrientation",
+                    "printedName": "CiscoCommon.InterfaceOrientation",
+                    "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoCommon.InterfaceOrientation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InterfaceOrientation",
+                        "printedName": "CiscoCommon.InterfaceOrientation",
+                        "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11CiscoCommon20InterfaceOrientationO18portraitUpsideDownyA2CmF",
+            "mangledName": "$s11CiscoCommon20InterfaceOrientationO18portraitUpsideDownyA2CmF",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "landscapeLeft",
+            "printedName": "landscapeLeft",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CiscoCommon.InterfaceOrientation.Type) -> CiscoCommon.InterfaceOrientation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InterfaceOrientation",
+                    "printedName": "CiscoCommon.InterfaceOrientation",
+                    "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CiscoCommon.InterfaceOrientation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InterfaceOrientation",
+                        "printedName": "CiscoCommon.InterfaceOrientation",
+                        "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11CiscoCommon20InterfaceOrientationO13landscapeLeftyA2CmF",
+            "mangledName": "$s11CiscoCommon20InterfaceOrientationO13landscapeLeftyA2CmF",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isLandscape",
+            "printedName": "isLandscape",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon20InterfaceOrientationO11isLandscapeSbvp",
+            "mangledName": "$s11CiscoCommon20InterfaceOrientationO11isLandscapeSbvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon20InterfaceOrientationO11isLandscapeSbvg",
+                "mangledName": "$s11CiscoCommon20InterfaceOrientationO11isLandscapeSbvg",
+                "moduleName": "CiscoCommon",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CiscoCommon.InterfaceOrientation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InterfaceOrientation",
+                    "printedName": "CiscoCommon.InterfaceOrientation",
+                    "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11CiscoCommon20InterfaceOrientationO8rawValueACSgSi_tcfc",
+            "mangledName": "$s11CiscoCommon20InterfaceOrientationO8rawValueACSgSi_tcfc",
+            "moduleName": "CiscoCommon",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon20InterfaceOrientationO8rawValueSivp",
+            "mangledName": "$s11CiscoCommon20InterfaceOrientationO8rawValueSivp",
+            "moduleName": "CiscoCommon",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon20InterfaceOrientationO8rawValueSivg",
+                "mangledName": "$s11CiscoCommon20InterfaceOrientationO8rawValueSivg",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "debugDescription",
+            "printedName": "debugDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon20InterfaceOrientationO16debugDescriptionSSvp",
+            "mangledName": "$s11CiscoCommon20InterfaceOrientationO16debugDescriptionSSvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon20InterfaceOrientationO16debugDescriptionSSvg",
+                "mangledName": "$s11CiscoCommon20InterfaceOrientationO16debugDescriptionSSvg",
+                "moduleName": "CiscoCommon",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:11CiscoCommon20InterfaceOrientationO",
+        "mangledName": "$s11CiscoCommon20InterfaceOrientationO",
+        "moduleName": "CiscoCommon",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ScreenGeometry",
+        "printedName": "ScreenGeometry",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "orientation",
+            "printedName": "orientation",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "InterfaceOrientation",
+                "printedName": "CiscoCommon.InterfaceOrientation",
+                "usr": "s:11CiscoCommon20InterfaceOrientationO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon14ScreenGeometryV11orientationAA20InterfaceOrientationOvp",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV11orientationAA20InterfaceOrientationOvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InterfaceOrientation",
+                    "printedName": "CiscoCommon.InterfaceOrientation",
+                    "usr": "s:11CiscoCommon20InterfaceOrientationO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV11orientationAA20InterfaceOrientationOvg",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV11orientationAA20InterfaceOrientationOvg",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "size",
+            "printedName": "size",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGSize?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon14ScreenGeometryV4sizeSo6CGSizeVSgvp",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV4sizeSo6CGSizeVSgvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreFoundation.CGSize?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGSize",
+                        "printedName": "CoreFoundation.CGSize",
+                        "usr": "c:@S@CGSize"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV4sizeSo6CGSizeVSgvg",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV4sizeSo6CGSizeVSgvg",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "scale",
+            "printedName": "scale",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreGraphics.CGFloat?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon14ScreenGeometryV5scale14CoreFoundation7CGFloatVSgvp",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV5scale12CoreGraphics7CGFloatVSgvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreGraphics.CGFloat?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGFloat",
+                        "printedName": "CoreGraphics.CGFloat",
+                        "usr": "s:14CoreFoundation7CGFloatV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV5scale14CoreFoundation7CGFloatVSgvg",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV5scale12CoreGraphics7CGFloatVSgvg",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "videoSize",
+            "printedName": "videoSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGSize?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon14ScreenGeometryV9videoSizeSo6CGSizeVSgvp",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV9videoSizeSo6CGSizeVSgvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreFoundation.CGSize?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGSize",
+                        "printedName": "CoreFoundation.CGSize",
+                        "usr": "c:@S@CGSize"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV9videoSizeSo6CGSizeVSgvg",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV9videoSizeSo6CGSizeVSgvg",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreFoundation.CGSize?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGSize",
+                        "printedName": "CoreFoundation.CGSize",
+                        "usr": "c:@S@CGSize"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV9videoSizeSo6CGSizeVSgvs",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV9videoSizeSo6CGSizeVSgvs",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV9videoSizeSo6CGSizeVSgvM",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV9videoSizeSo6CGSizeVSgvM",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "videoScale",
+            "printedName": "videoScale",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGPoint?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGPoint",
+                    "printedName": "CoreFoundation.CGPoint",
+                    "usr": "c:@S@CGPoint"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon14ScreenGeometryV10videoScaleSo7CGPointVSgvp",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV10videoScaleSo7CGPointVSgvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreFoundation.CGPoint?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGPoint",
+                        "printedName": "CoreFoundation.CGPoint",
+                        "usr": "c:@S@CGPoint"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV10videoScaleSo7CGPointVSgvg",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV10videoScaleSo7CGPointVSgvg",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreFoundation.CGPoint?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGPoint",
+                        "printedName": "CoreFoundation.CGPoint",
+                        "usr": "c:@S@CGPoint"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV10videoScaleSo7CGPointVSgvs",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV10videoScaleSo7CGPointVSgvs",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV10videoScaleSo7CGPointVSgvM",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV10videoScaleSo7CGPointVSgvM",
+                "moduleName": "CiscoCommon",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(orientation:size:scale:videoSize:videoScale:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "InterfaceOrientation",
+                "printedName": "CiscoCommon.InterfaceOrientation",
+                "usr": "s:11CiscoCommon20InterfaceOrientationO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGSize?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreGraphics.CGFloat?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGSize?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGPoint?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGPoint",
+                    "printedName": "CoreFoundation.CGPoint",
+                    "usr": "c:@S@CGPoint"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11CiscoCommon14ScreenGeometryV11orientation4size5scale9videoSize0H5ScaleAcA20InterfaceOrientationO_So6CGSizeVSg14CoreFoundation7CGFloatVSgAMSo7CGPointVSgtcfc",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV11orientation4size5scale9videoSize0H5ScaleAcA20InterfaceOrientationO_So6CGSizeVSg12CoreGraphics7CGFloatVSgAMSo7CGPointVSgtcfc",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "targetRect",
+            "printedName": "targetRect",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGRect?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGRect",
+                    "printedName": "CoreFoundation.CGRect",
+                    "usr": "c:@S@CGRect"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon14ScreenGeometryV10targetRectSo6CGRectVSgvp",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV10targetRectSo6CGRectVSgvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreFoundation.CGRect?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGRect",
+                        "printedName": "CoreFoundation.CGRect",
+                        "usr": "c:@S@CGRect"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV10targetRectSo6CGRectVSgvg",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV10targetRectSo6CGRectVSgvg",
+                "moduleName": "CiscoCommon",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "targetTransform",
+            "printedName": "targetTransform",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGAffineTransform?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGAffineTransform",
+                    "printedName": "CoreFoundation.CGAffineTransform",
+                    "usr": "c:@S@CGAffineTransform"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon14ScreenGeometryV15targetTransformSo08CGAffineF0VSgvp",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV15targetTransformSo08CGAffineF0VSgvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreFoundation.CGAffineTransform?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGAffineTransform",
+                        "printedName": "CoreFoundation.CGAffineTransform",
+                        "usr": "c:@S@CGAffineTransform"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon14ScreenGeometryV15targetTransformSo08CGAffineF0VSgvg",
+                "mangledName": "$s11CiscoCommon14ScreenGeometryV15targetTransformSo08CGAffineF0VSgvg",
+                "moduleName": "CiscoCommon",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11CiscoCommon14ScreenGeometryV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "CiscoCommon",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11CiscoCommon14ScreenGeometryV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV6encode2toys7Encoder_p_tKF",
+            "moduleName": "CiscoCommon",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ScreenGeometry",
+                "printedName": "CiscoCommon.ScreenGeometry",
+                "usr": "s:11CiscoCommon14ScreenGeometryV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11CiscoCommon14ScreenGeometryV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s11CiscoCommon14ScreenGeometryV2eeoiySbAC_ACtFZ",
+            "moduleName": "CiscoCommon",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:11CiscoCommon14ScreenGeometryV",
+        "mangledName": "$s11CiscoCommon14ScreenGeometryV",
+        "moduleName": "CiscoCommon",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoCommon",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Synchronized",
+        "printedName": "Synchronized",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(wrappedValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Synchronized",
+                "printedName": "CiscoCommon.Synchronized<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:11CiscoCommon12SynchronizedC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11CiscoCommon12SynchronizedC12wrappedValueACyxGx_tcfc",
+            "mangledName": "$s11CiscoCommon12SynchronizedC12wrappedValueACyxGx_tcfc",
+            "moduleName": "CiscoCommon",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Value>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "wrappedValue",
+            "printedName": "wrappedValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon12SynchronizedC12wrappedValuexvp",
+            "mangledName": "$s11CiscoCommon12SynchronizedC12wrappedValuexvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon12SynchronizedC12wrappedValuexvg",
+                "mangledName": "$s11CiscoCommon12SynchronizedC12wrappedValuexvg",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<Value>",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon12SynchronizedC12wrappedValuexvs",
+                "mangledName": "$s11CiscoCommon12SynchronizedC12wrappedValuexvs",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<Value>",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon12SynchronizedC12wrappedValuexvM",
+                "mangledName": "$s11CiscoCommon12SynchronizedC12wrappedValuexvM",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<Value>",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "projectedValue",
+            "printedName": "projectedValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Synchronized",
+                "printedName": "CiscoCommon.Synchronized<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:11CiscoCommon12SynchronizedC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon12SynchronizedC14projectedValueACyxGvp",
+            "mangledName": "$s11CiscoCommon12SynchronizedC14projectedValueACyxGvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Synchronized",
+                    "printedName": "CiscoCommon.Synchronized<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:11CiscoCommon12SynchronizedC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon12SynchronizedC14projectedValueACyxGvg",
+                "mangledName": "$s11CiscoCommon12SynchronizedC14projectedValueACyxGvg",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<Value>",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "mutate",
+            "printedName": "mutate(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(inout τ_0_0) throws -> τ_1_0",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11CiscoCommon12SynchronizedC6mutateyqd__qd__xzKXEKlF",
+            "mangledName": "$s11CiscoCommon12SynchronizedC6mutateyqd__qd__xzKXEKlF",
+            "moduleName": "CiscoCommon",
+            "genericSig": "<τ_0_0, τ_1_0>",
+            "sugared_genericSig": "<Value, Result>",
+            "declAttributes": [
+              "Final",
+              "Rethrows",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:11CiscoCommon12SynchronizedC",
+        "mangledName": "$s11CiscoCommon12SynchronizedC",
+        "moduleName": "CiscoCommon",
+        "genericSig": "<τ_0_0>",
+        "sugared_genericSig": "<Value>",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "PropertyWrapper",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoCommon",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SynchronizedDictionary",
+        "printedName": "SynchronizedDictionary",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(named:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SynchronizedDictionary",
+                "printedName": "CiscoCommon.SynchronizedDictionary<τ_0_0, τ_0_1>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_1"
+                  }
+                ],
+                "usr": "s:11CiscoCommon22SynchronizedDictionaryC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11CiscoCommon22SynchronizedDictionaryC5namedACyxq_GSS_tcfc",
+            "mangledName": "$s11CiscoCommon22SynchronizedDictionaryC5namedACyxq_GSS_tcfc",
+            "moduleName": "CiscoCommon",
+            "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : Swift.Hashable>",
+            "sugared_genericSig": "<K, T where K : Swift.Hashable>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Subscript",
+            "name": "subscript",
+            "printedName": "subscript(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_1?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_1"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              }
+            ],
+            "declKind": "Subscript",
+            "usr": "s:11CiscoCommon22SynchronizedDictionaryCyq_Sgxcip",
+            "mangledName": "$s11CiscoCommon22SynchronizedDictionaryCyq_Sgxcip",
+            "moduleName": "CiscoCommon",
+            "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : Swift.Hashable>",
+            "sugared_genericSig": "<K, T where K : Swift.Hashable>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "τ_0_1?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_1"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon22SynchronizedDictionaryCyq_Sgxcig",
+                "mangledName": "$s11CiscoCommon22SynchronizedDictionaryCyq_Sgxcig",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : Swift.Hashable>",
+                "sugared_genericSig": "<K, T where K : Swift.Hashable>",
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "τ_0_1?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_1"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon22SynchronizedDictionaryCyq_Sgxcis",
+                "mangledName": "$s11CiscoCommon22SynchronizedDictionaryCyq_Sgxcis",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : Swift.Hashable>",
+                "sugared_genericSig": "<K, T where K : Swift.Hashable>",
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon22SynchronizedDictionaryCyq_SgxciM",
+                "mangledName": "$s11CiscoCommon22SynchronizedDictionaryCyq_SgxciM",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : Swift.Hashable>",
+                "sugared_genericSig": "<K, T where K : Swift.Hashable>",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "mutate",
+            "printedName": "mutate(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(inout [τ_0_0 : τ_0_1]) throws -> τ_1_0",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[τ_0_0 : τ_0_1]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_1"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11CiscoCommon22SynchronizedDictionaryC6mutateyqd__qd__SDyxq_GzKXEKlF",
+            "mangledName": "$s11CiscoCommon22SynchronizedDictionaryC6mutateyqd__qd__SDyxq_GzKXEKlF",
+            "moduleName": "CiscoCommon",
+            "genericSig": "<τ_0_0, τ_0_1, τ_1_0 where τ_0_0 : Swift.Hashable>",
+            "sugared_genericSig": "<K, T, Result where K : Swift.Hashable>",
+            "declAttributes": [
+              "Rethrows",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeValue",
+            "printedName": "removeValue(forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11CiscoCommon22SynchronizedDictionaryC11removeValue6forKeyyx_tF",
+            "mangledName": "$s11CiscoCommon22SynchronizedDictionaryC11removeValue6forKeyyx_tF",
+            "moduleName": "CiscoCommon",
+            "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : Swift.Hashable>",
+            "sugared_genericSig": "<K, T where K : Swift.Hashable>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:11CiscoCommon22SynchronizedDictionaryC",
+        "mangledName": "$s11CiscoCommon22SynchronizedDictionaryC",
+        "moduleName": "CiscoCommon",
+        "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : Swift.Hashable>",
+        "sugared_genericSig": "<K, T where K : Swift.Hashable>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CiscoCommon",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Weak",
+        "printedName": "Weak",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "value",
+            "printedName": "value",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WeakStorage",
+                "printedName": "τ_0_0?"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon4WeakC5valuexSgvp",
+            "mangledName": "$s11CiscoCommon4WeakC5valuexSgvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "ReferenceOwnership",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "ownership": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "τ_0_0?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon4WeakC5valuexSgvg",
+                "mangledName": "$s11CiscoCommon4WeakC5valuexSgvg",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0 where τ_0_0 : AnyObject>",
+                "sugared_genericSig": "<T where T : AnyObject>",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isGarbage",
+            "printedName": "isGarbage",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon4WeakC9isGarbageSbvp",
+            "mangledName": "$s11CiscoCommon4WeakC9isGarbageSbvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon4WeakC9isGarbageSbvg",
+                "mangledName": "$s11CiscoCommon4WeakC9isGarbageSbvg",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0 where τ_0_0 : AnyObject>",
+                "sugared_genericSig": "<T where T : AnyObject>",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "identifier",
+            "printedName": "identifier",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.ObjectIdentifier?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ObjectIdentifier",
+                    "printedName": "Swift.ObjectIdentifier",
+                    "usr": "s:SO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11CiscoCommon4WeakC10identifierSOSgvp",
+            "mangledName": "$s11CiscoCommon4WeakC10identifierSOSgvp",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.ObjectIdentifier?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ObjectIdentifier",
+                        "printedName": "Swift.ObjectIdentifier",
+                        "usr": "s:SO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11CiscoCommon4WeakC10identifierSOSgvg",
+                "mangledName": "$s11CiscoCommon4WeakC10identifierSOSgvg",
+                "moduleName": "CiscoCommon",
+                "genericSig": "<τ_0_0 where τ_0_0 : AnyObject>",
+                "sugared_genericSig": "<T where T : AnyObject>",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Weak",
+                "printedName": "CiscoCommon.Weak<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:11CiscoCommon4WeakC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11CiscoCommon4WeakCyACyxGxcfc",
+            "mangledName": "$s11CiscoCommon4WeakCyACyxGxcfc",
+            "moduleName": "CiscoCommon",
+            "genericSig": "<τ_0_0 where τ_0_0 : AnyObject>",
+            "sugared_genericSig": "<T where T : AnyObject>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:11CiscoCommon4WeakC",
+        "mangledName": "$s11CiscoCommon4WeakC",
+        "moduleName": "CiscoCommon",
+        "genericSig": "<τ_0_0 where τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<T where T : AnyObject>",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OperationQueue",
+        "printedName": "OperationQueue",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:maxConcurrents:qualityOfService:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OperationQueue",
+                "printedName": "Foundation.OperationQueue",
+                "usr": "c:objc(cs)NSOperationQueue"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "QualityOfService",
+                "printedName": "Foundation.QualityOfService",
+                "usr": "c:@E@NSQualityOfService"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:So16NSOperationQueueC11CiscoCommonE_14maxConcurrents16qualityOfServiceABSS_SiSo09NSQualityhI0Vtcfc",
+            "mangledName": "$sSo16NSOperationQueueC11CiscoCommonE_14maxConcurrents16qualityOfServiceABSS_SiSo09NSQualityhI0Vtcfc",
+            "moduleName": "CiscoCommon",
+            "declAttributes": [
+              "Convenience",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Convenience"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:objc(cs)NSOperationQueue",
+        "moduleName": "Foundation",
+        "isOpen": true,
+        "intro_iOS": "2.0",
+        "objc_name": "NSOperationQueue",
+        "declAttributes": [
+          "Available",
+          "ObjC",
+          "SynthesizedProtocol",
+          "NonSendable",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Scheduler",
+            "printedName": "Scheduler",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "SchedulerTimeType",
+                "printedName": "SchedulerTimeType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SchedulerTimeType",
+                    "printedName": "Foundation.OperationQueue.SchedulerTimeType",
+                    "usr": "s:So16NSOperationQueueC10FoundationE17SchedulerTimeTypeV"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "SchedulerOptions",
+                "printedName": "SchedulerOptions",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SchedulerOptions",
+                    "printedName": "Foundation.OperationQueue.SchedulerOptions",
+                    "usr": "s:So16NSOperationQueueC10FoundationE16SchedulerOptionsV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7Combine9SchedulerP",
+            "mangledName": "$s7Combine9SchedulerP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
       }
     ],
     "json_format_version": 8
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/session-replay-1.1.3-build266\/CiscoCommon\/Sources\/AsyncStreamBroadcaster.swift",
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/AsyncStreamBroadcaster.swift",
       "kind": "Array",
-      "offset": 294,
+      "offset": 812,
       "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/BaseOperation.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1764,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/BaseOperation.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2411,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/BaseOperation.swift",
+      "kind": "StringLiteral",
+      "offset": 5511,
+      "length": 116,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/BaseOperation.swift",
+      "kind": "StringLiteral",
+      "offset": 5528,
+      "length": 7,
+      "value": "\" isReady=\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/BaseOperation.swift",
+      "kind": "StringLiteral",
+      "offset": 5547,
+      "length": 11,
+      "value": "\" isExecuting=\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/BaseOperation.swift",
+      "kind": "StringLiteral",
+      "offset": 5574,
+      "length": 11,
+      "value": "\" isCancelled=\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/BaseOperation.swift",
+      "kind": "StringLiteral",
+      "offset": 5601,
+      "length": 10,
+      "value": "\" isFinished=\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/BaseOperation.swift",
+      "kind": "StringLiteral",
+      "offset": 5626,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/ScreenGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 907,
+      "length": 14,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/ScreenGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 997,
+      "length": 18,
+      "value": "2"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/ScreenGeometry.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1095,
+      "length": 13,
+      "value": "3"
+    },
+    {
+      "filePath": "\/tmp\/smartlook-ios-sdk-private-release-2.6.0\/CiscoCommon\/Sources\/SynchronizedDictionary.swift",
+      "kind": "Dictionary",
+      "offset": 851,
+      "length": 3,
       "value": "[]"
     }
   ]

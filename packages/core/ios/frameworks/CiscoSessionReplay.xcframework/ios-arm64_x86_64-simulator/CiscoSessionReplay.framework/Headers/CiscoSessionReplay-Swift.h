@@ -346,7 +346,6 @@ extern "C" {
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
-@import Foundation;
 #endif
 
 #endif // defined(__OBJC__)
@@ -369,53 +368,6 @@ extern "C" {
 #endif
 
 #if defined(__OBJC__)
-
-/// Custom operation to be used in OperationQueue.
-/// https://developer.apple.com/documentation/foundation/operation
-/// As we replace both <code>main()</code> and <code>start()</code>, we have also explicitly control these states:
-/// <ul>
-///   <li>
-///     <code>isExecuting</code> - must be set <code>true</code> when the operation perfroms its work.
-///   </li>
-///   <li>
-///     <code>isFinished</code> -  must be set <code>true</code> after the execution ends, or when the operation is cancelled.
-///   </li>
-/// </ul>
-/// The operation work is to be written in overridden <code>perform()</code> method. Unless it <code>throws</code> an <code>Error</code>,
-/// <code>perform()</code> <em>must</em> call <code>endExecuting()</code> when the work is done.
-/// <code>endExecuting()</code> sets the <code>isFinished</code> state to <code>true</code>, too.
-/// Generally, <em>cancelling</em> handling is not mandatory for Operations. In <code>BaseOperation</code>,
-/// <em>cancelling</em> is handled by the <code>start()</code> method internally, operations cancelled
-/// before the execution starts do not call its <code>perform()</code> method.
-/// If a derived class handles <em>cancelling</em> in its <code>perform()</code> method, it <em>must</em> ensure <code>endExecution()</code>
-/// is called at the end.
-SWIFT_CLASS("_TtC18CiscoSessionReplay13BaseOperation")
-@interface BaseOperation : NSOperation
-- (nonnull instancetype)init SWIFT_UNAVAILABLE;
-+ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
-@property (nonatomic, readonly, getter=isFinished) BOOL finished;
-@property (nonatomic, readonly, getter=isExecuting) BOOL executing;
-/// Overriden <code>start()</code> implies explicit <code>isExecuting</code> and <code>isFinished</code> states control
-/// by this class or derived classes.
-- (void)start;
-/// <code>main()</code> is final, it handles opration cancelling and set <code>isExecuting</code> before
-/// calling <code>perform()</code> that should be overwritten to implementa the operation functionality.
-- (void)main;
-@end
-
-SWIFT_CLASS("_TtC18CiscoSessionReplay24AsyncScreenshotOperation")
-@interface AsyncScreenshotOperation : BaseOperation
-@end
-
-SWIFT_CLASS("_TtC18CiscoSessionReplay26AsyncViewSnapshotOperation")
-@interface AsyncViewSnapshotOperation : BaseOperation
-@end
-
-@class NSString;
-@interface BaseOperation (SWIFT_EXTENSION(CiscoSessionReplay))
-@property (nonatomic, readonly, copy) NSString * _Nonnull description;
-@property (nonatomic, readonly, copy) NSString * _Nonnull debugDescription;
-@end
 
 #endif // defined(__OBJC__)
 #if __has_attribute(external_source_symbol)
@@ -773,7 +725,6 @@ extern "C" {
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
-@import Foundation;
 #endif
 
 #endif // defined(__OBJC__)
@@ -796,53 +747,6 @@ extern "C" {
 #endif
 
 #if defined(__OBJC__)
-
-/// Custom operation to be used in OperationQueue.
-/// https://developer.apple.com/documentation/foundation/operation
-/// As we replace both <code>main()</code> and <code>start()</code>, we have also explicitly control these states:
-/// <ul>
-///   <li>
-///     <code>isExecuting</code> - must be set <code>true</code> when the operation perfroms its work.
-///   </li>
-///   <li>
-///     <code>isFinished</code> -  must be set <code>true</code> after the execution ends, or when the operation is cancelled.
-///   </li>
-/// </ul>
-/// The operation work is to be written in overridden <code>perform()</code> method. Unless it <code>throws</code> an <code>Error</code>,
-/// <code>perform()</code> <em>must</em> call <code>endExecuting()</code> when the work is done.
-/// <code>endExecuting()</code> sets the <code>isFinished</code> state to <code>true</code>, too.
-/// Generally, <em>cancelling</em> handling is not mandatory for Operations. In <code>BaseOperation</code>,
-/// <em>cancelling</em> is handled by the <code>start()</code> method internally, operations cancelled
-/// before the execution starts do not call its <code>perform()</code> method.
-/// If a derived class handles <em>cancelling</em> in its <code>perform()</code> method, it <em>must</em> ensure <code>endExecution()</code>
-/// is called at the end.
-SWIFT_CLASS("_TtC18CiscoSessionReplay13BaseOperation")
-@interface BaseOperation : NSOperation
-- (nonnull instancetype)init SWIFT_UNAVAILABLE;
-+ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
-@property (nonatomic, readonly, getter=isFinished) BOOL finished;
-@property (nonatomic, readonly, getter=isExecuting) BOOL executing;
-/// Overriden <code>start()</code> implies explicit <code>isExecuting</code> and <code>isFinished</code> states control
-/// by this class or derived classes.
-- (void)start;
-/// <code>main()</code> is final, it handles opration cancelling and set <code>isExecuting</code> before
-/// calling <code>perform()</code> that should be overwritten to implementa the operation functionality.
-- (void)main;
-@end
-
-SWIFT_CLASS("_TtC18CiscoSessionReplay24AsyncScreenshotOperation")
-@interface AsyncScreenshotOperation : BaseOperation
-@end
-
-SWIFT_CLASS("_TtC18CiscoSessionReplay26AsyncViewSnapshotOperation")
-@interface AsyncViewSnapshotOperation : BaseOperation
-@end
-
-@class NSString;
-@interface BaseOperation (SWIFT_EXTENSION(CiscoSessionReplay))
-@property (nonatomic, readonly, copy) NSString * _Nonnull description;
-@property (nonatomic, readonly, copy) NSString * _Nonnull debugDescription;
-@end
 
 #endif // defined(__OBJC__)
 #if __has_attribute(external_source_symbol)

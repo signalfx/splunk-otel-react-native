@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		CO887dAbisalYGexwD0IsivN4Mc=
+		gaR2IABdQ+E4vuif87fPb7ILRKI=
 		</data>
 		<key>Modules/SplunkAppState.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		BZgq3A31lvCE9Be3RMBdnO0kQig=
+		5RtHC+uGo9zemozueOjg9ICBfpA=
 		</data>
 		<key>Modules/SplunkAppState.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SplunkAppState.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		yA1VqqiFYqUHM2N2Mc3NeD7uABw=
+		VISnY+RBiQd4jPhgJRSkv6SFTo4=
 		</data>
 		<key>Modules/SplunkAppState.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		BZgq3A31lvCE9Be3RMBdnO0kQig=
+		5RtHC+uGo9zemozueOjg9ICBfpA=
 		</data>
 		<key>Modules/SplunkAppState.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/SplunkAppState.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		S9bvUCUkLLA5SPljI1gDYBAhr2Y=
+		KWwr41VM8Y/81B1oi0OcgSe24iY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2egB/P8vSKcYdeOUSsr64B8QMOLpECr8A+j+hrPM2vI=
+			xgUgAezZLmS6hNkKQt9p35xnAGHO3ehA0cruPa6FXvw=
 			</data>
 		</dict>
 		<key>Modules/SplunkAppState.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qvaXyLMPZwOhPob1DzBEr9YreNeJHjjA7SGXeED0ADY=
+			4TkI11BAQZtW39ZlWR6muS27zG5wM/0qfBWon1iwjLE=
 			</data>
 		</dict>
 		<key>Modules/SplunkAppState.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2egB/P8vSKcYdeOUSsr64B8QMOLpECr8A+j+hrPM2vI=
+			xgUgAezZLmS6hNkKQt9p35xnAGHO3ehA0cruPa6FXvw=
 			</data>
 		</dict>
 		<key>Modules/SplunkAppState.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			USuU1G5nJug9WTA8oOiTuZoeat5gdyH7KTntpR2yYbE=
+			pQWGdz+HEHFfOAEUnm6MR5RrBkvu0U5ZJBG29qcL4cg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

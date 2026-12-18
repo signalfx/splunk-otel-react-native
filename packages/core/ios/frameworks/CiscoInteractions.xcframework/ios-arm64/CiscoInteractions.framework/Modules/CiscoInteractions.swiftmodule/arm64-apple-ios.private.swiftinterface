@@ -31,6 +31,7 @@ public enum InteractionType : Swift::Sendable {
   case phoneButton
   case focus
   case softKeyboard
+  case sequenceCompleted
   public static func == (a: CiscoInteractions::InteractionType, b: CiscoInteractions::InteractionType) -> Swift::Bool
   public func hash(into hasher: inout Swift::Hasher)
   public var hashValue: Swift::Int {
@@ -65,6 +66,7 @@ public struct InteractionEvent : Swift::Sendable {
   public let id: Swift::String
   public let time: Foundation::Date
   public let type: CiscoInteractions::InteractionType
+  public let sequenceIDs: [Foundation::UUID]
   public let viewHierarchy: CiscoInteractions::InteractionViewNode?
   public let pointer: CiscoInteractions::InteractionPointer?
   public let gestureTap: CiscoInteractions::BaseInteraction?

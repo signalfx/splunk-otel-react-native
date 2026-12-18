@@ -22,7 +22,8 @@ extension SplunkAgent::MutableAttributes : Swift::Equatable {
   public static func == (lhs: SplunkAgent::MutableAttributes, rhs: SplunkAgent::MutableAttributes) -> Swift::Bool
 }
 @_spi(objc) extension SplunkAgent::SplunkRum {
-  @_spi(objc) public static func buildTestInstance(with configuration: SplunkAgent::AgentConfiguration, testNamed named: Swift::String? = nil) -> SplunkAgent::SplunkRum
+  @_spi(objc) public static func buildTestInstance(with configuration: SplunkAgent::AgentConfiguration, sessionReplay: (any SplunkAgent::SessionReplayModule)? = nil, testNamed named: Swift::String? = nil) -> SplunkAgent::SplunkRum
+  @_spi(objc) public static func buildTestSessionReplay() -> any SplunkAgent::SessionReplayModule
 }
 public struct AgentConfiguration : Swift::Codable, Swift::Equatable {
   public let endpoint: SplunkAgent::EndpointConfiguration?
@@ -196,8 +197,8 @@ extension SplunkAgent::SplunkRum {
   @available(*, deprecated, message: "This function will be removed in a later version.")
   public static func debugLog(_ msg: Swift::String)
 }
+@available(*, deprecated, renamed: "SplunkRum.shared.webView.integrateWithBrowserRum(_:)", message: "This method will be removed in a later version.")
 extension SplunkAgent::SplunkRum {
-  @available(*, deprecated, renamed: "SplunkRum.shared.webView.integrateWithBrowserRum(_:)", message: "This method will be removed in a later version.")
   public static func integrateWithBrowserRum(_ webView: WebKit::WKWebView)
 }
 @available(*, deprecated, message: "The SplunkRumBuilder class is no longer supported and will be removed in a later version.\nUse the `SplunkRum.install(with:moduleConfigurations:)` API instead.")
@@ -494,7 +495,8 @@ public protocol NavigationModulePreferences {
 public protocol NavigationModuleState {
   var isAutomatedTrackingEnabled: Swift::Bool { get }
 }
-@_hasMissingDesignatedInitializers final public class SessionReplayPreferences : SplunkAgent::SessionReplayModulePreferences, Swift::Codable {
+@_hasMissingDesignatedInitializers final public class SessionReplayPreferences : SplunkAgent::SessionReplayModulePreferences {
+  final public let interactionCapture: any SplunkAgent::SessionReplayModuleInteractionCapture
   final public var renderingMode: SplunkAgent::RenderingMode? {
     get
     set
@@ -502,8 +504,10 @@ public protocol NavigationModuleState {
   @discardableResult
   final public func renderingMode(_ renderingMode: SplunkAgent::RenderingMode?) -> any SplunkAgent::SessionReplayModulePreferences
   @objc deinit
+}
+extension SplunkAgent::SessionReplayPreferences : Swift::Codable {
+  convenience public init(from decoder: any Swift::Decoder) throws
   final public func encode(to encoder: any Swift::Encoder) throws
-  public init(from decoder: any Swift::Decoder) throws
 }
 extension SplunkAgent::SessionReplayPreferences {
   convenience public init(renderingMode: SplunkAgent::RenderingMode)
@@ -544,11 +548,26 @@ public protocol SessionReplayModuleCustomId : AnyObject {
   @discardableResult
   func set(_ view: UIKit::UIView, _ customId: Swift::String?) -> any SplunkAgent::SessionReplayModuleCustomId
 }
+public protocol SessionReplayModuleInteractionCapture : AnyObject {
+  var isKeyboardEnabled: Swift::Bool { get set }
+  var isTouchEnabled: Swift::Bool { get set }
+  var isGestureEnabled: Swift::Bool { get set }
+  var isFocusEnabled: Swift::Bool { get set }
+  var isRageTapEnabled: Swift::Bool { get set }
+  func enableAll()
+  func disableAll()
+}
 public protocol SessionReplayModulePreferences {
+  var interactionCapture: any SplunkAgent::SessionReplayModuleInteractionCapture { get }
   var renderingMode: SplunkAgent::RenderingMode? { get set }
   @discardableResult
   func renderingMode(_ renderingMode: SplunkAgent::RenderingMode?) -> any SplunkAgent::SessionReplayModulePreferences
   init(renderingMode: SplunkAgent::RenderingMode)
+}
+extension SplunkAgent::SessionReplayModulePreferences {
+  public var interactionCapture: any SplunkAgent::SessionReplayModuleInteractionCapture {
+    get
+  }
 }
 public protocol SessionReplayModuleSensitivity : AnyObject {
   subscript(_: UIKit::UIView) -> Swift::Bool? { get set }

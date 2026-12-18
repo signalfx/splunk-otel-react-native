@@ -1,0 +1,82 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CiscoScreenshot
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import CiscoCommon
+import CiscoLogger
+import CoreGraphics
+import Foundation
+import Swift
+import UIKit
+import UIKit
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+extension UIKit::UIWindowScene {
+  @_Concurrency::MainActor @preconcurrency public var sortedWindows: [CiscoCommon::PlatformWindow] {
+    get
+  }
+}
+final public class Screenshot {
+  final public let id: Swift::UInt
+  final public let time: Foundation::TimeInterval
+  final public let image: CiscoCommon::PlatformImage?
+  public init(id: Swift::UInt, time: Foundation::TimeInterval, image: CiscoCommon::PlatformImage? = nil)
+  @objc deinit
+}
+extension CiscoScreenshot::Screenshot : Swift::CustomStringConvertible {
+  final public var description: Swift::String {
+    get
+  }
+}
+public protocol ScreenshotCoordinating : AnyObject {
+  func addAsyncScreenshot(operation: CiscoScreenshot::AsyncScreenshotOperation)
+}
+final public class ImageRender {
+  public init()
+  final public func image(for layer: QuartzCore::CALayer, geometry: CiscoCommon::ScreenGeometry) -> CiscoCommon::PlatformImage?
+  final public func image(fromLayerOf view: CiscoCommon::PlatformView, size: CoreFoundation::CGSize, scale: CoreFoundation::CGFloat = 1.0) -> CiscoCommon::PlatformImage?
+  final public func image(for view: CiscoCommon::PlatformView, size: CoreFoundation::CGSize, scale: CoreFoundation::CGFloat = 1.0) -> CiscoCommon::PlatformImage?
+  final public func thumbnail(for image: CiscoCommon::PlatformImage, size: CoreFoundation::CGSize, scale: CoreFoundation::CGFloat = 1.0) -> CiscoCommon::PlatformImage?
+  @objc deinit
+}
+public struct LogicalSize {
+  public let longer: CoreFoundation::CGFloat
+  public let shorter: CoreFoundation::CGFloat
+  public var portraitSize: CoreFoundation::CGSize {
+    get
+  }
+  public var landscapeSize: CoreFoundation::CGSize {
+    get
+  }
+  public init(_ firstSide: CoreFoundation::CGFloat, _ secondSide: CoreFoundation::CGFloat)
+  public init(from size: CoreFoundation::CGSize)
+}
+public protocol ScreenCapturing {
+  var screenshotCoordinator: (any CiscoScreenshot::ScreenshotCoordinating)? { get }
+  func requestCaptureImage(for screen: Any?)
+  func requestCaptureImage(for scene: CiscoCommon::PlatformWindowScene, with geometry: CiscoCommon::ScreenGeometry, id: Swift::UInt)
+}
+extension CiscoScreenshot::ScreenCapturing {
+  public func requestCaptureImage(for scene: CiscoCommon::PlatformWindowScene, with geometry: CiscoCommon::ScreenGeometry, id: Swift::UInt)
+}
+@objc @_hasMissingDesignatedInitializers final public class AsyncScreenshotOperation : CiscoCommon::BaseOperation, @unchecked Swift::Sendable {
+  final public var screenshot: CiscoScreenshot::Screenshot? {
+    get
+  }
+  @objc deinit
+  override final public func perform()
+}
+final public class ApplicationScreenshot {
+  final public let id: Swift::UInt
+  final public var screens: [CiscoScreenshot::Screenshot]?
+  public init(id: Swift::UInt, screens: [CiscoScreenshot::Screenshot]? = nil)
+  final public func screenshot(for id: Swift::UInt) -> CiscoScreenshot::Screenshot?
+  @objc deinit
+}
+extension CiscoScreenshot::ApplicationScreenshot : Swift::CustomStringConvertible {
+  final public var description: Swift::String {
+    get
+  }
+}
