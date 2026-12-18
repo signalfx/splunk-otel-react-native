@@ -304,7 +304,7 @@ class AgentPreferencesMock {
   }
 }
 
-const SDK_VERSION = '1.4.0';
+const SDK_VERSION = '1.4.1';
 
 module.exports = {
   SplunkRum: SplunkRumMock,

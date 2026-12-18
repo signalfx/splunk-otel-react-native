@@ -4,6 +4,13 @@
 
 * TBD
 
+## 1.4.1
+
+### Changed
+* Version bump in sync with `@splunk/otel-react-native`.
+* Uses the native iOS RUM SDK `2.6.0`, provided through `@splunk/otel-react-native`.
+* Bumped the native Splunk Android session replay SDK to `2.5.0`.
+
 ## 1.4.0
 
 ### Changed
